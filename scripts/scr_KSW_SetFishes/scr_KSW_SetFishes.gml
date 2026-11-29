@@ -3148,7 +3148,7 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Thrash Duck",spr_KSW_Fish_Thrash_Duck,spr_KSW_Fish_Thrash_Duck_Pal,series_Deltarune,candy,2,androidPort,KSW_Phases.day,5750);
 	scr_KSW_AddFish("Heart Shaped Object",spr_KSW_Fish_HeartShapedObject,spr_KSW_Fish_HeartShapedObject_Pal,series_Deltarune,candy,0,hallowReen,KSW_Phases.none,50,-8,-7);
 	scr_KSW_AddFish("ENEMY_FISH",spr_KSW_Fish_FISH_ENEMY,spr_KSW_Fish_FISH_ENEMY_Pal,series_Deltarune,mage,0,androidPort,KSW_Phases.none,250,-7,-5);
-	scr_KSW_AddFish("Anglow",spr_KSW_Fish_Anglow,spr_KSW_Fish_Anglow_Pal,series_msm,mage,2,androidPort,KSW_Phases.night,4500,-31,-31,,snd_KSW_Fish_AnglowSound); //If there's ever a space area, this one would fit better there.
+	scr_KSW_AddFish("Anglow",spr_KSW_Fish_Anglow,spr_KSW_Fish_Anglow_Pal,series_msm,mage,2,androidPort,KSW_Phases.night,4500,-31,-31,,snd_KSW_Fish_AnglowSound); //Starry Shores
 	scr_KSW_AddFish("MissingNo.",spr_KSW_Fish_MissingNo,spr_KSW_Fish_MissingNo_Pal,series_Pokemon,legion,2,androidPort,KSW_Phases.none,404,-12,-26);
 	scr_KSW_AddFish("Wormwood",spr_KSW_Fish_Wormwood,spr_KSW_Fish_Wormwood_Pal,series_TheBindingOfIsaacRebirth,legion,3,serranoSprings,KSW_Phases.none,7500,-65,-76);
 	scr_KSW_AddFish("Purple Fish",spr_KSW_Fish_Purplefish,spr_KSW_Fish_Purplefish_Pal,series_FiveNightsAtFreddys,flux,0,hallowReen,KSW_Phases.none,650,-34,-16);
@@ -3208,13 +3208,13 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Fallen Throne",spr_KSW_Fish_Fallen_Throne,spr_KSW_Fish_Fallen_Throne_Pal,series_vampireSurvivors,glimmer,2,cloudyPark,KSW_Phases.day,7777,-24,-18);
 	scr_KSW_AddFish("Tri-Anchors",spr_KSW_Fish_Tri_Anchors,spr_KSW_Fish_Tri_Anchors_Pal,series_vampireSurvivors,mage,3,cloudyPark,KSW_Phases.night,8500,-24,-21);
 	scr_KSW_AddFish("Unknown",spr_KSW_Fish_Unknown,spr_KSW_Fish_Unknown_Pal,series_vampireSurvivors,candy,3,hallowReen,KSW_Phases.night,10500,-15,-16);
-	scr_KSW_AddFish("Brainoid",spr_KSW_Fish_Brainoid,spr_KSW_Fish_Brainoid_Pal,series_vampireSurvivors,glimmer,1,hallowReen,KSW_Phases.none,2000,-19,-10); //Another one that would fit the potential space area. Actually from here to "The Reaper" would. They come from the Among Us Vampire Survivors DLC
-	scr_KSW_AddFish("Coldellini",spr_KSW_Fish_Coldellini,spr_KSW_Fish_Coldellini_Pal,series_vampireSurvivors,legion,1,creamCrevasse,KSW_Phases.none,575,-12,-13);
-	scr_KSW_AddFish("Pinthot",spr_KSW_Fish_Pinthot,spr_KSW_Fish_Pinthot_Pal,series_vampireSurvivors,candy,1,serranoSprings,KSW_Phases.none,750,-12,-13);
-	scr_KSW_AddFish("Shapeunshifter",spr_KSW_Fish_Shapeunshifter,spr_KSW_Fish_Shapeunshifter_Pal,series_vampireSurvivors,mint,1,androidPort,KSW_Phases.night,850,-13,-13);
-	scr_KSW_AddFish("Brick Suspicio",spr_KSW_Fish_Brick_Suspicio,spr_KSW_Fish_Brick_Suspicio_Pal,series_vampireSurvivors,candy,0,androidPort,KSW_Phases.day,1,-13,-9);
-	scr_KSW_AddFish("Nugget Suspicio",spr_KSW_Fish_Nugget_Suspicio,spr_KSW_Fish_Nugget_Suspicio_Pal,series_vampireSurvivors,borange,0,androidPort,KSW_Phases.day,16,-11,-9);
-	scr_KSW_AddFish("Trashcan Suspicio",spr_KSW_Fish_Trashcan_Suspicio,spr_KSW_Fish_Trashcan_Suspicio_Pal,series_vampireSurvivors,candy,2,androidPort,KSW_Phases.day,9000,-13,-12);
+	scr_KSW_AddFish("Brainoid",spr_KSW_Fish_Brainoid,spr_KSW_Fish_Brainoid_Pal,series_vampireSurvivors,glimmer,1,hallowReen,KSW_Phases.none,2000,-19,-10); //Starry Shores
+	scr_KSW_AddFish("Coldellini",spr_KSW_Fish_Coldellini,spr_KSW_Fish_Coldellini_Pal,series_vampireSurvivors,legion,1,creamCrevasse,KSW_Phases.none,575,-12,-13); //Starry Shores
+	scr_KSW_AddFish("Pinthot",spr_KSW_Fish_Pinthot,spr_KSW_Fish_Pinthot_Pal,series_vampireSurvivors,candy,1,serranoSprings,KSW_Phases.none,750,-12,-13);//Starry Shores
+	scr_KSW_AddFish("Shapeunshifter",spr_KSW_Fish_Shapeunshifter,spr_KSW_Fish_Shapeunshifter_Pal,series_vampireSurvivors,mint,1,androidPort,KSW_Phases.night,850,-13,-13);//Starry Shores
+	scr_KSW_AddFish("Brick Suspicio",spr_KSW_Fish_Brick_Suspicio,spr_KSW_Fish_Brick_Suspicio_Pal,series_vampireSurvivors,candy,0,androidPort,KSW_Phases.day,1,-13,-9);//Starry Shores
+	scr_KSW_AddFish("Nugget Suspicio",spr_KSW_Fish_Nugget_Suspicio,spr_KSW_Fish_Nugget_Suspicio_Pal,series_vampireSurvivors,borange,0,androidPort,KSW_Phases.day,16,-11,-9);//Starry Shores
+	scr_KSW_AddFish("Trashcan Suspicio",spr_KSW_Fish_Trashcan_Suspicio,spr_KSW_Fish_Trashcan_Suspicio_Pal,series_vampireSurvivors,candy,2,androidPort,KSW_Phases.day,9000,-13,-12);//Starry Shores
 	scr_KSW_AddFish("The Reaper",spr_KSW_Fish_The_Reaper,spr_KSW_Fish_The_Reaper_Pal,series_vampireSurvivors,candy,3,hallowReen,KSW_Phases.night,12000,-21,-15);
 	scr_KSW_AddFish("The Drowner",spr_KSW_Fish_The_Drowner,spr_KSW_Fish_The_Drowner_Pal,series_vampireSurvivors,mage,3,creamCrevasse,KSW_Phases.night,12000,-21,-15);
 	scr_KSW_AddFish("The Maddener",spr_KSW_Fish_The_Maddener,spr_KSW_Fish_The_Maddener_Pal,series_vampireSurvivors,glimmer,3,cloudyPark,KSW_Phases.night,12000,-21,-15);
@@ -3548,7 +3548,7 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Fend",spr_KSW_Fish_Fend,spr_KSW_Fish_Fend_Pal,series_FiendFolio,glimmer,2,serranoSprings,KSW_Phases.afternoon,11000,-14,-13);
 	scr_KSW_AddFish("Frond",spr_KSW_Fish_Frond,spr_KSW_Fish_Frond_Pal,series_FiendFolio,flux,2,grassBeach,KSW_Phases.night,11000,-15,-13);
 	scr_KSW_AddFish("Fient",spr_KSW_Fish_Fient,spr_KSW_Fish_Fient_Pal,series_FiendFolio,borange,2,creamCrevasse,KSW_Phases.night,11000,-15,-13);
-	scr_KSW_AddFish("Mi",spr_KSW_Fish_Mi,spr_KSW_Fish_Mi_Pal,series_FiendFolio,flux,3,androidPort,KSW_Phases.none,14040,-14,-13);
+	scr_KSW_AddFish("Mi",spr_KSW_Fish_Mi,spr_KSW_Fish_Mi_Pal,series_FiendFolio,flux,3,androidPort,KSW_Phases.none,14040,-14,-13);//Starry Shores
 	scr_KSW_AddFish("Freezer Jr.",spr_KSW_Fish_Freezer_Jr,spr_KSW_Fish_Freezer_Jr_Pal,series_FiendFolio,mage,2,creamCrevasse,KSW_Phases.night,404,-14,-13);
 	scr_KSW_AddFish("Agnes Tachyon",spr_KSW_Fish_AgnesTachyon,spr_KSW_Fish_AgnesTachyon_Pal,series_Umamusume,mint,1,androidPort,KSW_Phases.afternoon,1590);
 	scr_KSW_AddFish("Air Groove",spr_KSW_Fish_AirGroove,spr_KSW_Fish_AirGroove_Pal,series_Umamusume,legion,2,cloudyPark,KSW_Phases.night,1650);
