@@ -195,6 +195,7 @@ function scr_KSW_SetFishes()
 	var series_FiendFolio = global.KSW_SeriesIDs[? "fiendFolio"];
 	var series_HalfLife = global.KSW_SeriesIDs[? "halfLife"];
 	var series_Danganronpa = global.KSW_SeriesIDs[? "danganronpa"];
+	var series_Frickbears = global.KSW_SeriesIDs[? "frickbears"];
 	#endregion
 	
 	#region Stages
@@ -3143,7 +3144,7 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Tripropellan",spr_KSW_Fish_Tripropellan,spr_KSW_Fish_Tripropellan_Pal,series_MegaMan,flux,0,cloudyPark,KSW_Phases.afternoon,700);
 	scr_KSW_AddFish("HannyaNED2",spr_KSW_Fish_HannyaNED2,spr_KSW_Fish_HannyaNED2_Pal,series_MegaMan,flux,3,cloudyPark,KSW_Phases.night,70000);
 	scr_KSW_AddFish("Wily Capsule",spr_KSW_Fish_WilyCapsule,spr_KSW_Fish_WilyCapsule_Pal,series_MegaMan,candy,3,cloudyPark,KSW_Phases.none,199500);
-	scr_KSW_AddFish("Baja Blast",spr_KSW_Fish_Baja_Blast,spr_KSW_Fish_Baja_Blast_Pal,series_Misc,mage,1,creamCrevasse,KSW_Phases.none,385,-25,-40); //If I've done any of these wrong, or they're not suitable for the game, or anything else, feel free to remove/change anything.
+	scr_KSW_AddFish("Baja Blast",spr_KSW_Fish_Baja_Blast,spr_KSW_Fish_Baja_Blast_Pal,series_Misc,mage,1,creamCrevasse,KSW_Phases.none,385,-25,-40);
 	scr_KSW_AddFish("Shadow Mantle Holder",spr_KSW_Fish_MantleHolder,spr_KSW_Fish_MantleHolder_Pal,series_Deltarune,candy,2,hallowReen,KSW_Phases.night,150,0,0,,snd_KSW_Fish_MantleLaugh);
 	scr_KSW_AddFish("Thrash Duck",spr_KSW_Fish_Thrash_Duck,spr_KSW_Fish_Thrash_Duck_Pal,series_Deltarune,candy,2,androidPort,KSW_Phases.day,5750);
 	scr_KSW_AddFish("Heart Shaped Object",spr_KSW_Fish_HeartShapedObject,spr_KSW_Fish_HeartShapedObject_Pal,series_Deltarune,candy,0,hallowReen,KSW_Phases.none,50,-8,-7);
@@ -3709,5 +3710,9 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Magic Snail",spr_KSW_Fish_MagicSnail,spr_KSW_Fish_MagicSnail_Pal,series_MotherEncore,candy,0,cloudyPark,KSW_Phases.day,100);
 	scr_KSW_AddFish("Eagle",spr_KSW_Fish_Eagle,spr_KSW_Fish_Eagle_Pal,series_MotherEncore,mint,1,cloudyPark,KSW_Phases.afternoon,1000);
 	scr_KSW_AddFish("The Fish",spr_KSW_Fish_TheFish,spr_KSW_Fish_TheFish_Pal,series_MotherEncore,flux,2,cloudyPark,KSW_Phases.night,10000);
+	scr_KSW_AddFish("Jeremy",spr_KSW_Fish_Jeremy,spr_KSW_Fish_Jeremy_Pal,series_Frickbears,mint,0,hallowReen,KSW_Phases.day,8000,-7,-7);
+	scr_KSW_AddFish("Mike (Frickbears)",spr_KSW_Fish_Mike_Frickbears,spr_KSW_Fish_Mike_Frickbears_Pal,series_Frickbears,mint,1,hallowReen,KSW_Phases.none,8500,-7,-7);
+	scr_KSW_AddFish("Vanessa",spr_KSW_Fish_Vanessa,spr_KSW_Fish_Vanessa_Pal,series_Frickbears,mint,2,hallowReen,KSW_Phases.none,9000,-8,-7);
+	scr_KSW_AddFish("Fritz",spr_KSW_Fish_Fritz,spr_KSW_Fish_Fritz_Pal,series_Frickbears,mint,3,hallowReen,KSW_Phases.night,10000,-8,-7);
 	#endregion
 	}#endregion
