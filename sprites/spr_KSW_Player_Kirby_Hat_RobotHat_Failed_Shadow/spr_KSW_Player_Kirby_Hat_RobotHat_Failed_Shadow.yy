@@ -8,11 +8,7 @@
   "bbox_top":11,
   "collisionKind":1,
   "collisionTolerance":0,
-  "ConfigValues":{
-    "DesktopDebug":{
-      "textureGroupId":"{ \"name\":\"SoftAndWet\", \"path\":\"texturegroups/SoftAndWet\" }",
-    },
-  },
+  "ConfigValues":{},
   "DynamicTexturePage":false,
   "edgeFiltering":false,
   "For3D":false,
@@ -31,7 +27,7 @@
   "origin":9,
   "parent":{
     "name":"Sprites",
-    "path":"folders/Kirby ~ Soft & Wet/Player/Hats/Hats/Kirby/RobotHat/Sprites.yy",
+    "path":"folders/Kirby ~ Soft & Wet/Player/Hats/Hats/Kirby/Robot Hat/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

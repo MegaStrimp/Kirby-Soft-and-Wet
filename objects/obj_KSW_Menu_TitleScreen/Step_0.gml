@@ -17,11 +17,25 @@ logoWave = sine_between(global.currentTimePausable / 100,1,-2,2);
 #endregion
 
 #region Debug Full Save
-if ((global.debug) and (keyboard_check_pressed(ord("L"))))
+if (global.debug)
 {
-	scr_PlaySfx(snd_KSW_Score);
-	
-	scr_KSW_LoadFullSave(!keyboard_check(vk_shift));
+	if (keyboard_check_pressed(ord("L")))
+	{
+		if (keyboard_check(vk_control))
+		{
+			scr_PlaySfx(snd_KSW_Score);
+		
+			global.fullSaveLoaded = true;
+			
+			global.KSW_ExModeActive = !global.KSW_ExModeActive;
+		}
+		else
+		{
+			scr_PlaySfx(snd_KSW_Score);
+			
+			scr_KSW_LoadFullSave(!keyboard_check(vk_shift));
+		}
+	}
 }
 #endregion
 
@@ -155,7 +169,7 @@ if (canSelect)
 			var targetRoom = rm_KSW_Menu_Aquarium;
 			if ((!global.KSW_EnteredAquariumAlt) and (global.KSW_EnteredAquarium))
 			{
-				var rng = irandom(33);
+				var rng = irandom(66);
 				if (rng == 0) targetRoom = rm_KSW_Menu_AquariumAlt;
 			}
 			scr_GoToRoom(targetRoom,false);

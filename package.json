@@ -1,0 +1,28 @@
+{
+  "name": "",
+  "version": "1.0.0",
+  "description": "",
+  "files": [
+    "-1.0.0.yymps"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "",
+  "gm": {
+    "destination": "",
+    "icon": {
+      "mime": "image/png",
+      "data": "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"
+    },
+    "displayName": "",
+    "shortDescription": "",
+    "visible": true,
+    "ide_versions": {
+      "LTS": ">=2026.1.1"
+    },
+    "supportedArchitecture": "any",
+    "removeDependenciesOnUninstall": "always",
+    "notifyOfUpdates": true,
+    "requiresRestart": false
+  }
+}

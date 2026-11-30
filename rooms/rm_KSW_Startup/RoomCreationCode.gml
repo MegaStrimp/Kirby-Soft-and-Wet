@@ -2,7 +2,8 @@
 
 #region Go To Next Room
 var targetRoom = rm_KSW_Menu_SplashScreen;
-if (!global.KSW_ShadersMenuSeen) targetRoom = rm_KSW_Menu_Shaders;
+if (global.isMobile) targetRoom = rm_KSW_Menu_PackageDisclaimer;
+//if (!global.KSW_ShadersMenuSeen) targetRoom = rm_KSW_Menu_Shaders;
 
 if (global.debug)
 {
