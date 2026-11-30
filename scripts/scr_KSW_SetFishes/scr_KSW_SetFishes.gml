@@ -195,6 +195,10 @@ function scr_KSW_SetFishes()
 	var series_FiendFolio = global.KSW_SeriesIDs[? "fiendFolio"];
 	var series_HalfLife = global.KSW_SeriesIDs[? "halfLife"];
 	var series_Danganronpa = global.KSW_SeriesIDs[? "danganronpa"];
+	var series_Gimmiko = global.KSW_SeriesIDs[? "gimmiko"];
+	var series_AwoofyRaceBetting = global.KSW_SeriesIDs[? "awoofyRaceBetting"];
+	var series_KillMagolorWithHammers = global.KSW_SeriesIDs[? "killMagolorWithHammers"];
+	var series_EvilSantaChristmasDungeon = global.KSW_SeriesIDs[? "evilSantaChristmasDungeon"];
 	#endregion
 	
 	#region Stages
@@ -3709,5 +3713,17 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Magic Snail",spr_KSW_Fish_MagicSnail,spr_KSW_Fish_MagicSnail_Pal,series_MotherEncore,candy,0,cloudyPark,KSW_Phases.day,100);
 	scr_KSW_AddFish("Eagle",spr_KSW_Fish_Eagle,spr_KSW_Fish_Eagle_Pal,series_MotherEncore,mint,1,cloudyPark,KSW_Phases.afternoon,1000);
 	scr_KSW_AddFish("The Fish",spr_KSW_Fish_TheFish,spr_KSW_Fish_TheFish_Pal,series_MotherEncore,flux,2,cloudyPark,KSW_Phases.night,10000);
+	scr_KSW_AddFish("Gimmiko",spr_KSW_Fish_Gimmiko,spr_KSW_Fish_Gimmiko_Pal,series_Gimmiko,candy,2,anyStage,KSW_Phases.night,3838);
+	scr_KSW_AddFish("Merci",spr_KSW_Fish_Merci,spr_KSW_Fish_Merci_Pal,series_Gimmiko,borange,2,anyStage,KSW_Phases.night,3838);
+	scr_KSW_AddFish("Zo",spr_KSW_Fish_Zo,spr_KSW_Fish_Zo_Pal,series_Gimmiko,flux,2,hallowReen,KSW_Phases.night,3838,0,-2);	
+	scr_KSW_AddFish("Monaka",spr_KSW_Fish_Monaka,spr_KSW_Fish_Monaka_Pal,series_Gimmiko,mint,2,androidPort,KSW_Phases.night,3838);
+	scr_KSW_AddFish("KMWH Magolor",spr_KSW_Fish_MagolorKMWH,spr_KSW_Fish_MagolorKMWH_Pal,series_KillMagolorWithHammers,mage,2,grassBeach,KSW_Phases.none,55951,0,3);
+	scr_KSW_AddFish("Racing Awoofy",spr_KSW_Fish_AwoofyTUARBG,spr_KSW_Fish_AwoofyTUARBG_Pal,series_AwoofyRaceBetting,borange,1,serranoSprings,KSW_Phases.none,3000,-4,-4);
+	scr_KSW_AddFish("Remocoroid XP",spr_KSW_Fish_RemocoroidXP,spr_KSW_Fish_RemocoroidXP_Pal,series_AwoofyRaceBetting,mage,2,androidPort,KSW_Phases.none,1337,0,-3);
+	scr_KSW_AddFish("Dealer Doo",spr_KSW_Fish_DealerDoo,spr_KSW_Fish_DealerDoo_Pal,series_AwoofyRaceBetting,flux,2,serranoSprings,KSW_Phases.night,5500);
+	scr_KSW_AddFish("Tim",spr_KSW_Fish_TimTUARBG,spr_KSW_Fish_TimTUARBG_Pal,series_AwoofyRaceBetting,glimmer,2,serranoSprings,KSW_Phases.none,5500,0,-5);
+	scr_KSW_AddFish("Evil Santa",spr_KSW_Fish_EvilSanta,spr_KSW_Fish_EvilSanta_Pal,series_EvilSantaChristmasDungeon,mint,2,creamCrevasse,KSW_Phases.none,2512,2,-3);
+	scr_KSW_AddFish("Mr. Stupid",spr_KSW_Fish_MrStupid,spr_KSW_Fish_MrStupid_Pal,series_EvilSantaChristmasDungeon,candy,2,creamCrevasse,KSW_Phases.none,1225,0,1);
+	scr_KSW_AddFish("Jacky Ice",spr_KSW_Fish_JackyIce,spr_KSW_Fish_JackyIce_Pal,series_EvilSantaChristmasDungeon,mage,2,creamCrevasse,KSW_Phases.none,14000,0,-1);
 	#endregion
 	}#endregion

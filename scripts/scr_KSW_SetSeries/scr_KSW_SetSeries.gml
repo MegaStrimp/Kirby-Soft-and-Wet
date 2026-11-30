@@ -192,5 +192,9 @@ function scr_KSW_SetSeries()
 	scr_KSW_AddSeries("fiendFolio","The Binding of Isaac: Fiend Folio");
 	scr_KSW_AddSeries("halfLife","Half-Life");
 	scr_KSW_AddSeries("danganronpa","Danganronpa");
+	scr_KSW_AddSeries("gimmiko","GIMMIKO");
+	scr_KSW_AddSeries("awoofyRaceBetting","The Unethical Awoofy Race Betting Game");
+	scr_KSW_AddSeries("killMagolorWithHammers","KILL MAGOLOR WITH HAMMERS");
+	scr_KSW_AddSeries("evilSantaChristmasDungeon","ESCAPE EVIL SANTA'S CHRISTMAS DUNGEON");
 	#endregion
 }
