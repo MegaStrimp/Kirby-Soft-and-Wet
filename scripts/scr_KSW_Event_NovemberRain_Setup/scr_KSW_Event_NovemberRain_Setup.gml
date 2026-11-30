@@ -10,7 +10,7 @@ function scr_KSW_Event_NovemberRain_Setup()
 		findFishTimerMax = floor(findFishTimerMinDefault * 3);
 		
 		failTimerMax = failTimerMaxDefault - 80;
-		failTimerMin = failTimerMinDefault;
+		failTimerMin = failTimerMinDefault + 10;
 		failTimerOffset = floor(failTimerOffsetDefault / 2.25);
 		
 		failBarBack = spr_KSW_Event_NovemberRain_FailBarBack;
