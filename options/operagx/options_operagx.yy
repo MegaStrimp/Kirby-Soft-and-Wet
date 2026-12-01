@@ -6,6 +6,10 @@
       "option_operagx_game_name":"Coconut Engine",
       "option_operagx_mod_game_name":"Coconut Engine",
     },
+    "Opera":{
+      "option_operagx_game_name":"Kirby - Soft & Wet",
+      "option_operagx_mod_game_name":"Kirby - Soft & Wet",
+    },
   },
   "name":"operagx",
   "option_operagx_display_cursor":false,
