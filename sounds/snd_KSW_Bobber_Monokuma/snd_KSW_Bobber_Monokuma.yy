@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":1.3931973,
+  "duration":1.0217007,
   "exportDir":"",
   "name":"snd_KSW_Bobber_Monokuma",
   "parent":{
@@ -22,5 +22,8 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"snd_KSW_Bobber_Monokuma.ogg",
-  "volume":0.5,
+  "tags":[
+    "Sound Effect",
+  ],
+  "volume":1.0,
 }
