@@ -155,6 +155,7 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("vortexfragment","Vortex Fragment",spr_KSW_Bobber_VortexFragment,spr_KSW_Bobber_VortexFragment_Pal,mint,75,,0,1);
 	scr_KSW_AddBobber("nebulafragment","Nebula Fragment",spr_KSW_Bobber_NebulaFragment,spr_KSW_Bobber_NebulaFragment_Pal,flux,75,,1,3);
 	scr_KSW_AddBobber("stardustfragment","Stardust Fragment",spr_KSW_Bobber_StardustFragment,spr_KSW_Bobber_StardustFragment_Pal,mage,75,,0,1);
+	scr_KSW_AddBobber("kingslime","King Slime",spr_KSW_Bobber_KingSlime,spr_KSW_Bobber_KingSlime_Pal,mage,75,,1,0);
 	
 	scr_KSW_AddBobber("star","Star",spr_KSW_Bobber_Star,spr_KSW_Bobber_Star_Pal,glimmer,0,snd_KSW_Bobber_Star,0,-4);
 	scr_KSW_AddBobber("darkMind","Dark Mind",spr_KSW_Bobber_DarkMind,spr_KSW_Bobber_DarkMind_Pal,borange,0,,0,-7);
@@ -163,6 +164,7 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("starry","Starry",spr_KSW_Bobber_Starry,spr_KSW_Bobber_Starry_Pal,mage,0,,0,-4);
 	scr_KSW_AddBobber("rainbowDrop","Rainbow Drop",spr_KSW_Bobber_RainbowDrop,spr_KSW_Bobber_RainbowDrop_Pal,glimmer,0,snd_KSW_Bobber_RainbowDrop,0,-4);
 	scr_KSW_AddBobber("darkMatter","Dark Matter",spr_KSW_Bobber_DarkMatter,spr_KSW_Bobber_DarkMatter_Pal,flux,0,,0,-7);
+	scr_KSW_AddBobber("spray","Spray Paint",spr_KSW_Bobber_Spray,spr_KSW_Bobber_Spray_Pal,glimmer,0,,1,-3);
 	scr_KSW_AddBobber("grassBeach","Grass Beach",spr_KSW_Bobber_GrassBeach,spr_KSW_Bobber_GrassBeach_Pal,mint,0,,0,-9);
 	scr_KSW_AddBobber("creamCrevasse","Cream Crevasse",spr_KSW_Bobber_CreamCrevasse,spr_KSW_Bobber_CreamCrevasse_Pal,candy,0,,0,-9);
 	scr_KSW_AddBobber("hallowReen","Hallow Reen",spr_KSW_Bobber_HallowReen,spr_KSW_Bobber_HallowReen_Pal,flux,0,,0,-6);

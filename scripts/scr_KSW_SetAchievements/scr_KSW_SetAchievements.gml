@@ -518,7 +518,7 @@ function scr_KSW_SetAchievements()
 		
 		return (unlockedSorayPaintCount >= floor(global.KSW_TotalSprayPaintCount));
 	};
-	scr_KSW_AddAchievement("collectSprayPaintsAll","Artistic Connosieur","Collect All Spray Paints",spr_KSW_Achievement_Icon_Default,achievementUnlockMethod);
+	scr_KSW_AddAchievement("collectSprayPaintsAll","Artistic Connosieur","Collect All Spray Paints",spr_KSW_Achievement_Icon_Default,achievementUnlockMethod,global.KSW_BobberIDs[? "spray"]);
 	#endregion
 	#endregion
 	
