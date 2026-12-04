@@ -208,8 +208,8 @@ global.fontSpriteDelfino = font_add_sprite_ext(spr_Font_SpriteDelfino,"ABCDEFGHI
 
 global.fontAdvance = font_add_sprite_ext(fnt_Advance,"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz.,-':;!?*()&" + chr(47) + chr(92) + "#~+÷{}[]" + chr(34) + "“”<>%_|`0123456789",true,0);
 global.fontAdvanceGray = font_add_sprite_ext(fnt_Advance_Gray,"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz.,-':;!?*()&" + chr(47) + chr(92) + "#~+÷{}[]" + chr(34) + "“”<>%_|`0123456789",true,0);
-global.fontAdvanceSmall = font_add_sprite_ext(fnt_Advance_Small,"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz.,-':;!?*()" + chr(47) + chr(92) + "~0123456789",true,0);
-global.fontAdvanceSmallGray = font_add_sprite_ext(fnt_Advance_Small_Gray,"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz.,-':;!?*()" + chr(47) + chr(92) + "~0123456789",true,0);
+global.fontAdvanceSmall = font_add_sprite_ext(fnt_Advance_Small,"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz.,-':;!?*()" + chr(47) + chr(92) + "~+0123456789",true,0);
+global.fontAdvanceSmallGray = font_add_sprite_ext(fnt_Advance_Small_Gray,"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz.,-':;!?*()" + chr(47) + chr(92) + "~+0123456789",true,0);
 
 draw_set_font(global.fontSpriteMain);
 #endregion
