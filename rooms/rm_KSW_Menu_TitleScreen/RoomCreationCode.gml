@@ -29,3 +29,7 @@ for (var i = 0; i < ds_map_size(global.KSW_AchievementIDs); i++)
 	if (global.KSW_AchievementList[i].unlockScript()) scr_KSW_ObtainAchievement(i);
 }
 #endregion
+
+#region STAR Failsafe
+if (global.KSW_EnteredAquariumAlt) scr_KSW_STAR_Obtain(global.KSW_STARIDs[? "aGift"]);
+#endregion

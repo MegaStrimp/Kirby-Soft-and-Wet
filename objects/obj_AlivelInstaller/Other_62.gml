@@ -46,7 +46,8 @@ if (async_load[? "id"] == requestVersionNumberId)
 	{
 		global.alivelInstaller_HasUpdate = true;
 		
-		if (global.isMobile)
+		//if (global.isMobile)
+		if (1) //STRIMPTODO Alivel is broken
 		{
 			room_goto(global.alivelInstaller_TargetRoom);
 		}
