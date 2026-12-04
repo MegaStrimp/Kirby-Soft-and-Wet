@@ -3712,7 +3712,7 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("IceShroom",spr_KSW_Fish_IceShroom,spr_KSW_Fish_IceShroom_Pal,series_PlantsVsZombies,mage,2,creamCrevasse,KSW_Phases.night,75);
 	scr_KSW_AddFish("Flying Gatling Pea",spr_KSW_Fish_FlyingGatlingPea,spr_KSW_Fish_FlyingGatlingPea_Pal,series_PlantsVsZombies,mint,3,cloudyPark,KSW_Phases.night,30000);
 	scr_KSW_AddFish("Garden Rake",spr_KSW_Fish_GardenRake,spr_KSW_Fish_GardenRake_Pal,series_PlantsVsZombies,legion,3,anyStage,KSW_Phases.none,200);
-	var dessGuitar = scr_KSW_AddFish("Dess Guitar",spr_KSW_Fish_DessGuitar,spr_KSW_Fish_DessGuitar_Pal,series_Deltarune,flux,3,anyStage,KSW_Phases.night,1225,0,0,0,snd_KSW_Fish_FindHer);
+	var dessGuitar = scr_KSW_AddFish("Dess Guitar",spr_KSW_Fish_DessGuitar,spr_KSW_Fish_DessGuitar_Pal,series_Deltarune,flux,3,anyStage,KSW_Phases.night,1225,0,0,,snd_KSW_Fish_FindHer);
 	dessGuitar.displayedName = "[wheel]Find Her.[/wheel]";
 	#endregion
 	}#endregion
