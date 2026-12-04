@@ -155,7 +155,6 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("vortexfragment","Vortex Fragment",spr_KSW_Bobber_VortexFragment,spr_KSW_Bobber_VortexFragment_Pal,mint,75,,0,1);
 	scr_KSW_AddBobber("nebulafragment","Nebula Fragment",spr_KSW_Bobber_NebulaFragment,spr_KSW_Bobber_NebulaFragment_Pal,flux,75,,1,3);
 	scr_KSW_AddBobber("stardustfragment","Stardust Fragment",spr_KSW_Bobber_StardustFragment,spr_KSW_Bobber_StardustFragment_Pal,mage,75,,0,1);
-	scr_KSW_AddBobber("kingslime","King Slime",spr_KSW_Bobber_KingSlime,spr_KSW_Bobber_KingSlime_Pal,mage,75,,1,0);
 	
 	scr_KSW_AddBobber("star","Star",spr_KSW_Bobber_Star,spr_KSW_Bobber_Star_Pal,glimmer,0,snd_KSW_Bobber_Star,0,-4);
 	scr_KSW_AddBobber("darkMind","Dark Mind",spr_KSW_Bobber_DarkMind,spr_KSW_Bobber_DarkMind_Pal,borange,0,,0,-7);
