@@ -13,16 +13,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"ce60a2f5-d4da-4649-a8ee-93749e7b92aa","name":"ce60a2f5-d4da-4649-a8ee-93749e7b92aa","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"4db4e63b-313a-400b-b8b7-d02bcf0c7fc4","name":"4db4e63b-313a-400b-b8b7-d02bcf0c7fc4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"15c04fa4-d878-4815-9088-23651f5ef28d","name":"15c04fa4-d878-4815-9088-23651f5ef28d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"88551d15-7a5e-4d03-9df2-cfcd6011cfec","name":"88551d15-7a5e-4d03-9df2-cfcd6011cfec","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e83f50d0-7980-49a2-bf87-030087f92daf","name":"e83f50d0-7980-49a2-bf87-030087f92daf","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6a056b02-b276-4e4f-bc29-89170192f49e","name":"6a056b02-b276-4e4f-bc29-89170192f49e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":49,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"1bc080d2-0a25-4248-9097-d9f33fc0c008","blendMode":0,"displayName":"default","isLocked":false,"name":"1bc080d2-0a25-4248-9097-d9f33fc0c008","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"aec6a142-659a-4e93-8f8a-9afc63a266c6","blendMode":0,"displayName":"default","isLocked":false,"name":"aec6a142-659a-4e93-8f8a-9afc63a266c6","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow",
   "nineSlice":null,
@@ -72,14 +72,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ce60a2f5-d4da-4649-a8ee-93749e7b92aa","path":"sprites/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"aae753d2-e23c-4e4e-b375-890b8e4b085d","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"88551d15-7a5e-4d03-9df2-cfcd6011cfec","path":"sprites/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"defebb1b-beb6-4789-8e63-ee2b605948ad","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4db4e63b-313a-400b-b8b7-d02bcf0c7fc4","path":"sprites/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"826b61c5-1e76-414a-80d1-515e9b1d8fd2","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e83f50d0-7980-49a2-bf87-030087f92daf","path":"sprites/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"cdccdb51-ec20-40f0-97f8-12174b984078","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"15c04fa4-d878-4815-9088-23651f5ef28d","path":"sprites/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"cc29d27e-6377-4d86-ac47-3f2d1056e28a","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6a056b02-b276-4e4f-bc29-89170192f49e","path":"sprites/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow/spr_KSW_Player_Kirby_Hat_Yarn_RightAnim_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"56566ddb-0610-4272-a9be-90427575e544","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
