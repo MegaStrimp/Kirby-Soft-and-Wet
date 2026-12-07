@@ -3714,5 +3714,11 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Garden Rake",spr_KSW_Fish_GardenRake,spr_KSW_Fish_GardenRake_Pal,series_PlantsVsZombies,legion,3,anyStage,KSW_Phases.none,200);
 	var dessGuitar = scr_KSW_AddFish("Dess Guitar",spr_KSW_Fish_DessGuitar,spr_KSW_Fish_DessGuitar_Pal,series_Deltarune,flux,3,anyStage,KSW_Phases.night,1225,0,0,0,snd_KSW_Fish_FindHer);
 	dessGuitar.displayedName = "[wheel]Find Her.[/wheel]";
+	scr_KSW_AddFish("Charles",spr_KSW_Fish_Charles,spr_KSW_Fish_Charles_Pal,series_doors,mint,2,androidPort,KSW_Phases.day,400);
+	scr_KSW_AddFish("Escape Button",spr_KSW_Fish_EscapeButton,spr_KSW_Fish_EscapeButton_Pal,series_Danganronpa,legion,3,androidPort,KSW_Phases.night,10000);
+	scr_KSW_AddFish("Snow Pea",spr_KSW_Fish_SnowPea,spr_KSW_Fish_SnowPea_Pal,series_PlantsVsZombies,mage,1,creamCrevasse,KSW_Phases.day,175);
+	scr_KSW_AddFish("Yayoi Akikawa",spr_KSW_Fish_YayoiAkikawa,spr_KSW_Fish_YayoiAkikawa_Pal,series_Umamusume,mage,2,grassBeach,KSW_Phases.afternoon,1400);
+	scr_KSW_AddFish("Tazuna Hayakawa",spr_KSW_Fish_TazunaHayakawa,spr_KSW_Fish_TazunaHayakawa_Pal,series_Umamusume,mint,3,grassBeach,KSW_Phases.day,1660);
+	scr_KSW_AddFish("Meisho Doto)",spr_KSW_Fish_MeishoDoto,spr_KSW_Fish_MeishoDoto_Pal,series_Umamusume,flux,2,creamCrevasse,KSW_Phases.night,1640,0,0,,snd_KSW_Fish_MeishoDoto);
 	#endregion
 	}#endregion
