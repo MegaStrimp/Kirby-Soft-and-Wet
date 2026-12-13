@@ -153,4 +153,18 @@ function scr_KSW_SetHats()
 	
 	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,glimmer,0,0,0,true);
 	#endregion
+	
+	#region Chilly
+	var playerID = "chilly";
+	
+	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,mage,0,0,0,true);
+	scr_KSW_AddHat(playerID + "_" + "Bald",playerID,"Bald",spr_KSW_Player_Chilly_Hat_Bald_Ready_Shadow,scr_KSW_Player_Chilly_Hat_Bald_SpriteSet(),mage,150,-1,3,,true);
+	scr_KSW_AddHat(playerID + "_" + "HeeHo",playerID,"Hee-Ho",spr_KSW_Player_Chilly_Hat_HeeHo_Ready,scr_KSW_Player_Chilly_Hat_HeeHo_SpriteSet(),mage,150,4,10);
+	#endregion
+	
+	#region King Dedede
+	var playerID = "kingDedede";
+	
+	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,candy,0,0,0,true);
+	#endregion
 }

@@ -196,5 +196,7 @@ function scr_KSW_SetSeries()
 	scr_KSW_AddSeries("awoofyRaceBetting","The Unethical Awoofy Race Betting Game");
 	scr_KSW_AddSeries("killMagolorWithHammers","KILL MAGOLOR WITH HAMMERS");
 	scr_KSW_AddSeries("evilSantaChristmasDungeon","ESCAPE EVIL SANTA'S CHRISTMAS DUNGEON");
+	scr_KSW_AddSeries("frickbears","Frickbear's 3");
+	scr_KSW_AddSeries("needyStreamerOverload","Needy Streamer Overload");
 	#endregion
 }

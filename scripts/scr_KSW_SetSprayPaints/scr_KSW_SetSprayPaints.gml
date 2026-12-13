@@ -446,6 +446,7 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "MissTheQuiet",playerID,"Miss the Quiet",spr_KSW_Player_Ybrik_SprayPaint_MissTheQuiet,mage,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "WhyBrick",playerID,"Why Brick",spr_KSW_Player_Ybrik_SprayPaint_WhyBrick,candy,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Lost",playerID,"Lost",spr_KSW_Player_Ybrik_SprayPaint_Lost,legion,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Plundarrgh",playerID,"Plundarrgh",spr_KSW_Player_Ybrik_SprayPaint_Plundarrgh,legion,100);
 	#endregion
 	
 	#region Chip
@@ -479,6 +480,7 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "Tabby",playerID,"Tabby",spr_KSW_Player_Chip_SprayPaint_Tabby,legion,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Hunter",playerID,"Hunter",spr_KSW_Player_Chip_SprayPaint_Hunter,flux,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Pochipta",playerID,"Po-Chip-Ta",spr_KSW_Player_Chip_SprayPaint_Pochipta,borange,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "SirOscar",playerID,"Sir Oscar",spr_KSW_Player_Chip_SprayPaint_SirOscar,legion,100);
 	#endregion
 	
 	#region Kracko
@@ -518,6 +520,7 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "Explosion",playerID,"Just an Explosion",spr_KSW_Player_Kracko_SprayPaint_Explosion,borange,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "KrackoPrime",playerID,"Kracko Prime",spr_KSW_Player_Kracko_SprayPaint_KrackoPrime,legion,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "WeatherGirl",playerID,"WeatherGirl",spr_KSW_Player_Kracko_SprayPaint_WeatherGirl,mage,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Aero",playerID,"Aero",spr_KSW_Player_Kracko_SprayPaint_Aero,mint,100);
 	#endregion
 	
 	#region N-Z
@@ -621,6 +624,18 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "MashedUp",playerID,"All Mashed Up",spr_KSW_Player_Starman_SprayPaint_MashedUp,mage,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "PastelDream",playerID,"Pastel Dream",spr_KSW_Player_Starman_SprayPaint_PastelDream,glimmer,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Voidstar",playerID,"Voidstar",spr_KSW_Player_Starman_SprayPaint_Voidstar,flux,100);
+	#endregion
+	
+	#region Chilly
+	var playerID = "chilly";
+	
+	scr_KSW_AddSprayPaint(playerID + "_" + "Freeze",playerID,"Freeze",spr_KSW_Player_Chilly_SprayPaint_Freeze,mage,0,true);
+	#endregion
+	
+	#region King Dedede
+	var playerID = "kingDedede";
+	
+	scr_KSW_AddSprayPaint(playerID + "_" + "Royal",playerID,"Royal",spr_KSW_Player_KingDedede_SprayPaint_Royal,candy,0,true); //STRIMPTODO Add Spray
 	#endregion
 	#endregion
 }

@@ -151,6 +151,15 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("soulofmight","Soul of Might",spr_KSW_Bobber_SoulOfMight,spr_KSW_Bobber_SoulOfMight_Pal,mage,75,,1,2);
 	scr_KSW_AddBobber("soulofsight","Soul of Sight",spr_KSW_Bobber_SoulOfSight,spr_KSW_Bobber_SoulOfSight_Pal,mint,75,,0,2);
 	scr_KSW_AddBobber("soulofblight","Soul of Blight",spr_KSW_Bobber_SoulOfBlight,spr_KSW_Bobber_SoulOfBlight_Pal,glimmer,75,,1,2);
+	scr_KSW_AddBobber("dashcrystal","Dash Crystal",spr_KSW_Bobber_DashCrystal,spr_KSW_Bobber_DashCrystal_Pal,mint,75,snd_KSW_Bobber_DashCrystal,0,0);
+	scr_KSW_AddBobber("catabomb","Cata-Bomb",spr_KSW_Bobber_CataBomb,spr_KSW_Bobber_CataBomb_Pal,borange,75,snd_KSW_Bobber_CataBomb,0,0);
+	scr_KSW_AddBobber("crankakaicapsule","Crank-a-kai Capsule",spr_KSW_Bobber_CrankAKaiCapsule,spr_KSW_Bobber_CrankAKaiCapsule_Pal,legion,75,snd_KSW_Bobber_CrankAKaiCapsule,0,0);
+	scr_KSW_AddBobber("soundoff?","Sound Off?",spr_KSW_Bobber_SoundOff,spr_KSW_Bobber_SoundOff_Pal,borange,75,snd_KSW_Bobber_SoundOff,0,0);
+	scr_KSW_AddBobber("solarfragment","Solar Fragment",spr_KSW_Bobber_SolarFragment,spr_KSW_Bobber_SolarFragment_Pal,borange,75,,0,0);
+	scr_KSW_AddBobber("vortexfragment","Vortex Fragment",spr_KSW_Bobber_VortexFragment,spr_KSW_Bobber_VortexFragment_Pal,mint,75,,0,1);
+	scr_KSW_AddBobber("nebulafragment","Nebula Fragment",spr_KSW_Bobber_NebulaFragment,spr_KSW_Bobber_NebulaFragment_Pal,flux,75,,1,3);
+	scr_KSW_AddBobber("stardustfragment","Stardust Fragment",spr_KSW_Bobber_StardustFragment,spr_KSW_Bobber_StardustFragment_Pal,mage,75,,0,1);
+	scr_KSW_AddBobber("aseprite","Aseprite",spr_KSW_Bobber_Aseprite,spr_KSW_Bobber_Aseprite_Pal,legion,75,,0,0);
 	
 	scr_KSW_AddBobber("star","Star",spr_KSW_Bobber_Star,spr_KSW_Bobber_Star_Pal,glimmer,0,snd_KSW_Bobber_Star,0,-4);
 	scr_KSW_AddBobber("darkMind","Dark Mind",spr_KSW_Bobber_DarkMind,spr_KSW_Bobber_DarkMind_Pal,borange,0,,0,-7);
@@ -159,6 +168,7 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("starry","Starry",spr_KSW_Bobber_Starry,spr_KSW_Bobber_Starry_Pal,mage,0,,0,-4);
 	scr_KSW_AddBobber("rainbowDrop","Rainbow Drop",spr_KSW_Bobber_RainbowDrop,spr_KSW_Bobber_RainbowDrop_Pal,glimmer,0,snd_KSW_Bobber_RainbowDrop,0,-4);
 	scr_KSW_AddBobber("darkMatter","Dark Matter",spr_KSW_Bobber_DarkMatter,spr_KSW_Bobber_DarkMatter_Pal,flux,0,,0,-7);
+	scr_KSW_AddBobber("spray","Spray Paint",spr_KSW_Bobber_Spray,spr_KSW_Bobber_Spray_Pal,glimmer,0,,1,-3);
 	scr_KSW_AddBobber("grassBeach","Grass Beach",spr_KSW_Bobber_GrassBeach,spr_KSW_Bobber_GrassBeach_Pal,mint,0,,0,-9);
 	scr_KSW_AddBobber("creamCrevasse","Cream Crevasse",spr_KSW_Bobber_CreamCrevasse,spr_KSW_Bobber_CreamCrevasse_Pal,candy,0,,0,-9);
 	scr_KSW_AddBobber("hallowReen","Hallow Reen",spr_KSW_Bobber_HallowReen,spr_KSW_Bobber_HallowReen_Pal,flux,0,,0,-6);
