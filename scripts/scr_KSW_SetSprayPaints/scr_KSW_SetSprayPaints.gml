@@ -383,7 +383,8 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "BlizzardSister",playerID,"Blizzard Sister",spr_KSW_Player_Susie_SprayPaint_BlizzardSister,mage,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "PyroSister",playerID,"Pyro Sister",spr_KSW_Player_Susie_SprayPaint_PyroSister,borange,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Lexa",playerID,"Lexa",spr_KSW_Player_Susie_SprayPaint_Lexa,candy,100);
-	scr_KSW_AddSprayPaint(playerID + "_" + "Detective",playerID,"Detective",spr_KSW_Player_Susie_Spraypaint_Detective,flux,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "UltimateDetective",playerID,"Ultimate Detective",spr_KSW_Player_Susie_Spraypaint_UltimateDetective,flux,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "UltimateGamer",playerID,"Ultimate Gamer",spr_KSW_Player_Susie_SprayPaint_UltimateGamer,glimmer,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Beatrix",playerID,"Beatrix",spr_KSW_Player_Susie_SprayPaint_Beatrix,legion,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Rei",playerID,"Rei",spr_KSW_Player_Susie_SprayPaint_Rei,borange,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "AppleGirlington",playerID,"Apple Girlington",spr_KSW_Player_Susie_SprayPaint_AppleGirlington,mint,100);
@@ -516,6 +517,7 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "Trans",playerID,"Trans Pride",spr_KSW_Player_Kracko_SprayPaint_Trans,glimmer,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Explosion",playerID,"Just an Explosion",spr_KSW_Player_Kracko_SprayPaint_Explosion,borange,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "KrackoPrime",playerID,"Kracko Prime",spr_KSW_Player_Kracko_SprayPaint_KrackoPrime,legion,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "WeatherGirl",playerID,"WeatherGirl",spr_KSW_Player_Kracko_SprayPaint_WeatherGirl,mage,100);
 	#endregion
 	
 	#region N-Z

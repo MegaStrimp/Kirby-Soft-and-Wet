@@ -74,6 +74,7 @@ function scr_KSW_SetHats()
 	
 	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,flux,0,0,0,true);
 	scr_KSW_AddHat(playerID + "_" + "AngelAndDevil",playerID,"Angel and Devil",spr_KSW_Player_Marx_Hat_AngelAndDevil_Ready,scr_KSW_Player_Marx_Hat_AngelAndDevil_SpriteSet(),legion,150,3,23);
+	scr_KSW_AddHat(playerID + "_" + "Bald",playerID,"Bald",spr_KSW_Player_Marx_Hat_Bald_Ready_Shadow,scr_KSW_Player_Marx_Hat_Bald_SpriteSet(),flux,150,3,1,,true);
 	#endregion
 	
 	#region Waddle Dee
@@ -143,7 +144,8 @@ function scr_KSW_SetHats()
 	
 	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,borange,0,0,0,true);
 	scr_KSW_AddHat(playerID + "_" + "Hurt",playerID,"Hurt",spr_KSW_Player_Kabula_Hat_Hurt_Ready_Shadow,scr_KSW_Player_Kabula_Hat_Hurt_SpriteSet(),borange,150,6,65);
-	scr_KSW_AddHat(playerID + "_" + "AirRider",playerID,"Air Rider",spr_KSW_Player_Kabula_Hat_AirRider_Ready_Shadow,scr_KSW_Player_Kabula_Hat_AirRider_SpriteSet(),borange,150,-7,44);
+	scr_KSW_AddHat(playerID + "_" + "AirRider",playerID,"Air Rider",spr_KSW_Player_Kabula_Hat_AirRider_Ready,scr_KSW_Player_Kabula_Hat_AirRider_SpriteSet(),borange,150,-7,44);
+	scr_KSW_AddHat(playerID + "_" + "MiniMe",playerID,"Mini Me",spr_KSW_Player_Kabula_Hat_MiniMe_Ready_Shadow,scr_KSW_Player_Kabula_Hat_MiniMe_SpriteSet(),borange,150,45,-26);
 	#endregion
 	
 	#region Starman
