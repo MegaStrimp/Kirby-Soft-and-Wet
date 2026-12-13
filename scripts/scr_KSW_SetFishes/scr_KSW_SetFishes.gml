@@ -3809,5 +3809,20 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Seeking The Pearl",spr_KSW_Fish_SeekingThePearl,spr_KSW_Fish_SeekingThePearl_Pal,series_Umamusume,glimmer,2,creamCrevasse,KSW_Phases.night,1680);
 	scr_KSW_AddFish("Winter Melon",spr_KSW_Fish_WinterMelon,spr_KSW_Fish_WinterMelon_Pal,series_PlantsVsZombies,mage,2,creamCrevasse,KSW_Phases.afternoon,2000);
 	scr_KSW_AddFish("KAngel",spr_KSW_Fish_KAngel,spr_KSW_Fish_KAngel_Pal,series_needyStreamerOverload,glimmer,3,androidPort,KSW_Phases.none,9999);
+	scr_KSW_AddFish("Wooden Stick",spr_KSW_Fish_WoodenStick,spr_KSW_Fish_WoodenStick_Pal,series_Danganronpa,mint,0,grassBeach,KSW_Phases.day,100);
+	scr_KSW_AddFish("Usami Strap",spr_KSW_Fish_UsamiStrap,spr_KSW_Fish_UsamiStrap_Pal,series_Danganronpa,glimmer,1,creamCrevasse,KSW_Phases.day,600);
+	scr_KSW_AddFish("Danganronpa IF",spr_KSW_Fish_DanganronpaIF,spr_KSW_Fish_DanganronpaIF_Pal,series_Danganronpa,legion,2,hallowReen,KSW_Phases.afternoon,600);
+	scr_KSW_AddFish("Fosho Broken Wand",spr_KSW_Fish_FoshoBrokenWand,spr_KSW_Fish_FoshoBrokenWand_Pal,series_Danganronpa,glimmer,1,creamCrevasse,KSW_Phases.day,100);
+	scr_KSW_AddFish("3 Star Badge",spr_KSW_Fish_3StarBadge,spr_KSW_Fish_3StarBadge_Pal,series_Danganronpa,borange,1,serranoSprings,KSW_Phases.day,1000);
+	scr_KSW_AddFish("Black Dragon Blade",spr_KSW_Fish_BlackDragonBlade,spr_KSW_Fish_BlackDragonBlade_Pal,series_Danganronpa,legion,2,serranoSprings,KSW_Phases.night,2000);
+	scr_KSW_AddFish("Nurse's Apron",spr_KSW_Fish_NurseApron,spr_KSW_Fish_NurseApron_Pal,series_Danganronpa,mage,2,creamCrevasse,KSW_Phases.day,3000);
+	scr_KSW_AddFish("Hell Hound Earring",spr_KSW_Fish_HellHoundEarring,spr_KSW_Fish_HellHoundEarring_Pal,series_Danganronpa,flux,2,hallowReen,KSW_Phases.night,4000);
+	scr_KSW_AddFish("Gamer's Backpack",spr_KSW_Fish_GamerBackpack,spr_KSW_Fish_GamerBackpack_Pal,series_Danganronpa,glimmer,3,androidPort,KSW_Phases.day,5000);
+	scr_KSW_AddFish("Giant Cell Phone",spr_KSW_Fish_GiantCellPhone,spr_KSW_Fish_GiantCellPhone_Pal,series_Danganronpa,glimmer,3,androidPort,KSW_Phases.night,6000);
+	scr_KSW_AddFish("Easter Egg (DR2)",spr_KSW_Fish_EasterEggDR2,spr_KSW_Fish_EasterEggDR2,series_Danganronpa,flux,3,hallowReen,KSW_Phases.night,7000);
+	scr_KSW_AddFish("Chibimi",spr_KSW_Fish_Chibimi,spr_KSW_Fish_Chibimi_Pal,series_Danganronpa,glimmer,0,creamCrevasse,KSW_Phases.none,10,-1,3);
+	scr_KSW_AddFish("Gorimi",spr_KSW_Fish_Gorimi,spr_KSW_Fish_Gorimi_Pak,series_Danganronpa,flux,2,grassBeach,KSW_Phases.afternoon,200);
+	scr_KSW_AddFish("Pigimi",spr_KSW_Fish_Pigimi,spr_KSW_Fish_Pigimi_Pal,series_Danganronpa,glimmer,2,grassBeach,KSW_Phases.day,150);
+	scr_KSW_AddFish("Snakemi",spr_KSW_Fish_Snakemi,spr_KSW_Fish_Snakemi_Pal,series_Danganronpa,mint,1,hallowReen,KSW_Phases.day,50);
 	#endregion
 	}#endregion
