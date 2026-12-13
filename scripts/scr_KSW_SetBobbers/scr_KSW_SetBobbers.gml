@@ -151,6 +151,10 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("soulofmight","Soul of Might",spr_KSW_Bobber_SoulOfMight,spr_KSW_Bobber_SoulOfMight_Pal,mage,75,,1,2);
 	scr_KSW_AddBobber("soulofsight","Soul of Sight",spr_KSW_Bobber_SoulOfSight,spr_KSW_Bobber_SoulOfSight_Pal,mint,75,,0,2);
 	scr_KSW_AddBobber("soulofblight","Soul of Blight",spr_KSW_Bobber_SoulOfBlight,spr_KSW_Bobber_SoulOfBlight_Pal,glimmer,75,,1,2);
+	scr_KSW_AddBobber("dashcrystal","Dash Crystal",spr_KSW_Bobber_DashCrystal,spr_KSW_Bobber_DashCrystal_Pal,mint,75,snd_KSW_Bobber_DashCrystal,0,0);
+	scr_KSW_AddBobber("catabomb","Cata-Bomb",spr_KSW_Bobber_CataBomb,spr_KSW_Bobber_CataBomb_Pal,borange,75,snd_KSW_Bobber_CataBomb,0,0);
+	scr_KSW_AddBobber("crankakaicapsule","Crank-a-kai Capsule",spr_KSW_Bobber_CrankAKaiCapsule,spr_KSW_Bobber_CrankAKaiCapsule_Pal,legion,75,snd_KSW_Bobber_CrankAKaiCapsule,0,0);
+	scr_KSW_AddBobber("soundoff?","Sound Off?",spr_KSW_Bobber_SoundOff,spr_KSW_Bobber_SoundOff_Pal,borange,75,snd_KSW_Bobber_SoundOff,0,0);
 	scr_KSW_AddBobber("solarfragment","Solar Fragment",spr_KSW_Bobber_SolarFragment,spr_KSW_Bobber_SolarFragment_Pal,borange,75,,0,0);
 	scr_KSW_AddBobber("vortexfragment","Vortex Fragment",spr_KSW_Bobber_VortexFragment,spr_KSW_Bobber_VortexFragment_Pal,mint,75,,0,1);
 	scr_KSW_AddBobber("nebulafragment","Nebula Fragment",spr_KSW_Bobber_NebulaFragment,spr_KSW_Bobber_NebulaFragment_Pal,flux,75,,1,3);
