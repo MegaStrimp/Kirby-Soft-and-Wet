@@ -391,6 +391,7 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "Shiki",playerID,"Shiki",spr_KSW_Player_Susie_SprayPaint_Shiki,candy,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "GameOver",playerID,"Game Over",spr_KSW_Player_Susie_SprayPaint_GameOver,borange,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Outcore",playerID,"Outcore",spr_KSW_Player_Susie_SprayPaint_Outcore,mage,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Vivian",playerID,"Vivian",spr_KSW_Player_Susie_SprayPaint_Vivian,flux,100);
 	#endregion
 	
 	#region Ybrik

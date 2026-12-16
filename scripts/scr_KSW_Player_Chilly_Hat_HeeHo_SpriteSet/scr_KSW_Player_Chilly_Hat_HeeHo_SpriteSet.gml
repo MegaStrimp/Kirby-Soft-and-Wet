@@ -1,4 +1,4 @@
-///@description KSW - Player - Chilly - Hat - HeeHo - Sprite Set
+///@description KSW - Player - Chilly - Hat - Hee-Ho - Sprite Set
 
 function scr_KSW_Player_Chilly_Hat_HeeHo_SpriteSet()
 {

@@ -56,12 +56,21 @@ if (canSelect)
 			var boxX = 49 + (75 * (i % pageColumns));
 			var boxY = 14 + (75 * floor((i - page * pageSelectionCount) / pageColumns));
 			
-			if ((scr_MouseIsInbetween(boxX,boxY,boxX + 28,boxY + 28)) and (mouse_check_button_pressed(mb_left)))
+			if ((scr_MouseIsInbetween(boxX - 2,boxY - 2,boxX + 70,boxY + 70)) and (mouse_check_button_pressed(mb_left)))
 			{
-				scr_PlaySfx(snd_KSW_ButtonYes);
-				
-				isZoomed = true;
-				selectionImageIndex = 0;
+				if ((selection == i) and (global.KSW_FishList[ds_list_find_value(selectionList,selection)].isCaught != 0))
+				{
+					scr_PlaySfx(snd_KSW_ButtonYes);
+					
+					isZoomed = true;
+					selectionImageIndex = 0;
+				}
+				else
+				{
+					scr_PlaySfx(snd_KSW_BossHealth);
+					
+					selection = i;
+				}
 			}
 		}
 		

@@ -40,6 +40,10 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "Meta",playerID,"Meta",spr_KSW_Player_Kirby_Hat_Meta_Shop,scr_KSW_Player_Kirby_Hat_Meta_SpriteSet(),mage,150,0,0);
 	scr_KSW_AddHat(playerID + "_" + "Dealmaker",playerID,"Dealmaker",spr_KSW_Player_Kirby_Hat_Dealmaker_Ready,scr_KSW_Player_Kirby_Hat_Dealmaker_SpriteSet(),glimmer,150,0,5);
 	scr_KSW_AddHat(playerID + "_" + "Yarn",playerID,"Yarn",spr_KSW_Player_Kirby_Hat_Yarn_Ready_Shadow,scr_KSW_Player_Kirby_Hat_Yarn_SpriteSet(),glimmer,150,0,1,,true);
+	scr_KSW_AddHat(playerID + "_" + "Beanie",playerID,"Beanie",spr_KSW_Player_Kirby_Hat_Beanie_Ready,scr_KSW_Player_Kirby_Hat_Beanie_SpriteSet(),glimmer,150,0,5);
+	scr_KSW_AddHat(playerID + "_" + "Earmuffs",playerID,"Earmuffs",spr_KSW_Player_Kirby_Hat_Earmuffs_Ready,scr_KSW_Player_Kirby_Hat_Earmuffs_SpriteSet(),glimmer,150,0,5);
+	scr_KSW_AddHat(playerID + "_" + "Eggnog",playerID,"Eggnog",spr_KSW_Player_Kirby_Hat_Eggnog_Ready,scr_KSW_Player_Kirby_Hat_Eggnog_SpriteSet(),glimmer,150,0,5);
+	scr_KSW_AddHat(playerID + "_" + "MiniSanta",playerID,"Mini Santa",spr_KSW_Player_Kirby_Hat_MiniSanta_Ready,scr_KSW_Player_Kirby_Hat_MiniSanta_SpriteSet(),glimmer,150,0,5);
 	#endregion
 	
 	#region Gooey
@@ -56,6 +60,8 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "Pikmin",playerID,"Pikmin",spr_KSW_Player_Gooey_Hat_Pikmin_Shop,scr_KSW_Player_Gooey_Hat_Pikmin_SpriteSet(),mint,150,3,12);
 	scr_KSW_AddHat(playerID + "_" + "Puddle",playerID,"Puddle",spr_KSW_Player_Gooey_Hat_Puddle_Ready,scr_KSW_Player_Gooey_Hat_Puddle_SpriteSet(),borange,150,-7,8);
 	scr_KSW_AddHat(playerID + "_" + "Rock",playerID,"Rock",spr_KSW_Player_Gooey_Hat_Rock_Ready,scr_KSW_Player_Gooey_Hat_Rock_SpriteSet(),legion,150,-2,2);
+	scr_KSW_AddHat(playerID + "_" + "Mistletoe",playerID,"Mistletoe",spr_KSW_Player_Gooey_Hat_Mistletoe_Ready,scr_KSW_Player_Gooey_Hat_Mistletoe_SpriteSet(),legion,150,-2,2);
+	scr_KSW_AddHat(playerID + "_" + "Present",playerID,"Present",spr_KSW_Player_Gooey_Hat_Present_Ready,scr_KSW_Player_Gooey_Hat_Present_SpriteSet(),legion,150,-2,2);
 	#endregion
 	
 	#region Elfilin
@@ -75,6 +81,8 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,flux,0,0,0,true);
 	scr_KSW_AddHat(playerID + "_" + "AngelAndDevil",playerID,"Angel and Devil",spr_KSW_Player_Marx_Hat_AngelAndDevil_Ready,scr_KSW_Player_Marx_Hat_AngelAndDevil_SpriteSet(),legion,150,3,23);
 	scr_KSW_AddHat(playerID + "_" + "Bald",playerID,"Bald",spr_KSW_Player_Marx_Hat_Bald_Ready_Shadow,scr_KSW_Player_Marx_Hat_Bald_SpriteSet(),flux,150,3,1,,true);
+	scr_KSW_AddHat(playerID + "_" + "CatBeanie",playerID,"Cat Beanie",spr_KSW_Player_Marx_Hat_CatBeanie_Ready,scr_KSW_Player_Marx_Hat_CatBeanie_SpriteSet(),legion,150,3,23);
+	scr_KSW_AddHat(playerID + "_" + "Ushanka",playerID,"Ushanka",spr_KSW_Player_Marx_Hat_Ushanka_Ready,scr_KSW_Player_Marx_Hat_Ushanka_SpriteSet(),legion,150,3,23);
 	#endregion
 	
 	#region Waddle Dee
@@ -86,6 +94,9 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "Raldee",playerID,"Raldee",spr_KSW_Player_WaddleDee_Hat_Raldee_Ready,scr_KSW_Player_WaddleDee_Hat_Raldee_SpriteSet(),mint,150,3,8);
 	scr_KSW_AddHat(playerID + "_" + "Doo",playerID,"Doo",spr_KSW_Player_WaddleDee_Hat_Doo_Ready,scr_KSW_Player_WaddleDee_Hat_Doo_SpriteSet(),borange,150,1,3);
 	scr_KSW_AddHat(playerID + "_" + "Yarn",playerID,"Yarn",spr_KSW_Player_WaddleDee_Hat_Yarn_Ready_Shadow,scr_KSW_Player_WaddleDee_Hat_Yarn_SpriteSet(),borange,150,1,1,,true);
+	scr_KSW_AddHat(playerID + "_" + "Beanie",playerID,"Beanie",spr_KSW_Player_WaddleDee_Hat_Beanie_Ready,scr_KSW_Player_WaddleDee_Hat_Beanie_SpriteSet(),borange,150,1,3);
+	scr_KSW_AddHat(playerID + "_" + "Earmuffs",playerID,"Earmuffs",spr_KSW_Player_WaddleDee_Hat_Earmuffs_Ready,scr_KSW_Player_WaddleDee_Hat_Earmuffs_SpriteSet(),borange,150,1,3);
+	scr_KSW_AddHat(playerID + "_" + "MiniElf",playerID,"Mini Elf",spr_KSW_Player_WaddleDee_Hat_MiniElf_Ready,scr_KSW_Player_WaddleDee_Hat_MiniElf_SpriteSet(),borange,150,1,3);
 	#endregion
 	
 	#region Susie
@@ -96,6 +107,8 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "Doctor",playerID,"Doctor",spr_KSW_Player_Susie_Hat_Doctor_Ready,scr_KSW_Player_Susie_Hat_Doctor_SpriteSet(),mage,150,-1,14);
 	scr_KSW_AddHat(playerID + "_" + "DisasterOfPassion",playerID,"Disaster of Passion",spr_KSW_Player_Susie_Hat_DisasterOfPassion_Ready,scr_KSW_Player_Susie_Hat_DisasterOfPassion_SpriteSet(),borange,150,-1,20);
 	scr_KSW_AddHat(playerID + "_" + "Samus",playerID,"Samus",spr_KSW_Player_Susie_Hat_Samus_Ready,scr_KSW_Player_Susie_Hat_Samus_SpriteSet(),candy,150,1,13);
+	scr_KSW_AddHat(playerID + "_" + "FreeHair",playerID,"Free-Hair",spr_KSW_Player_Susie_Hat_FreeHair_Ready,scr_KSW_Player_Susie_Hat_FreeHair_SpriteSet(),candy,150,1,13);
+	scr_KSW_AddHat(playerID + "_" + "Vivian",playerID,"Vivian",spr_KSW_Player_Susie_Hat_Vivian_Ready,scr_KSW_Player_Susie_Hat_Vivian_SpriteSet(),candy,150,1,13);
 	#endregion
 	
 	#region Ybrik
@@ -129,6 +142,7 @@ function scr_KSW_SetHats()
 	
 	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,mage,0,0,0,true);
 	scr_KSW_AddHat(playerID + "_" + "Dekofloof",playerID,"Dekofloof",spr_KSW_Player_Kracko_Hat_Dekofloof_Ready,scr_KSW_Player_Kracko_Hat_Dekofloof_SpriteSet(),borange,150,1,37);
+	scr_KSW_AddHat(playerID + "_" + "Claus",playerID,"Claus",spr_KSW_Player_Kracko_Hat_Claus_Ready,scr_KSW_Player_Kracko_Hat_Claus_SpriteSet(),borange,150,1,37);
 	#endregion
 	
 	#region N-Z
@@ -146,12 +160,19 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "Hurt",playerID,"Hurt",spr_KSW_Player_Kabula_Hat_Hurt_Ready_Shadow,scr_KSW_Player_Kabula_Hat_Hurt_SpriteSet(),borange,150,6,65);
 	scr_KSW_AddHat(playerID + "_" + "AirRider",playerID,"Air Rider",spr_KSW_Player_Kabula_Hat_AirRider_Ready,scr_KSW_Player_Kabula_Hat_AirRider_SpriteSet(),borange,150,-7,44);
 	scr_KSW_AddHat(playerID + "_" + "MiniMe",playerID,"Mini Me",spr_KSW_Player_Kabula_Hat_MiniMe_Ready_Shadow,scr_KSW_Player_Kabula_Hat_MiniMe_SpriteSet(),borange,150,45,-26);
+	scr_KSW_AddHat(playerID + "_" + "Bullet",playerID,"Bullet",spr_KSW_Player_Kabula_Hat_Bullet_Ready,scr_KSW_Player_Kabula_Hat_Bullet_SpriteSet(),borange,150,-7,44);
+	scr_KSW_AddHat(playerID + "_" + "Christmas",playerID,"Christmas",spr_KSW_Player_Kabula_Hat_Christmas_Ready,scr_KSW_Player_Kabula_Hat_Christmas_SpriteSet(),borange,150,-7,44);
+	scr_KSW_AddHat(playerID + "_" + "RoyalKeychain",playerID,"Royal Keychain",spr_KSW_Player_Kabula_Hat_RoyalKeychain_Ready,scr_KSW_Player_Kabula_Hat_RoyalKeychain_SpriteSet(),borange,150,45,-26);
 	#endregion
 	
 	#region Starman
 	var playerID = "starman";
 	
 	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,glimmer,0,0,0,true);
+	scr_KSW_AddHat(playerID + "_" + "LoveMessenger",playerID,"Love Messenger",spr_KSW_Player_Starman_Hat_LoveMessenger_Ready,scr_KSW_Player_Starman_Hat_LoveMessenger_SpriteSet(),borange,150,45,-26);
+	scr_KSW_AddHat(playerID + "_" + "Beanie",playerID,"Beanie",spr_KSW_Player_Starman_Hat_Beanie_Ready,scr_KSW_Player_Starman_Hat_Beanie_SpriteSet(),borange,150,45,-26);
+	scr_KSW_AddHat(playerID + "_" + "Elf",playerID,"Elf",spr_KSW_Player_Starman_Hat_Elf_Ready,scr_KSW_Player_Starman_Hat_Elf_SpriteSet(),borange,150,45,-26);
+	scr_KSW_AddHat(playerID + "_" + "Gingerbread",playerID,"Gingerbread",spr_KSW_Player_Starman_Hat_Gingerbread_Ready,scr_KSW_Player_Starman_Hat_Gingerbread_SpriteSet(),borange,150,45,-26);
 	#endregion
 	
 	#region Chilly
@@ -160,6 +181,15 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "None",playerID,"None",spr_KSW_UI_Shared_None,undefined,mage,0,0,0,true);
 	scr_KSW_AddHat(playerID + "_" + "Bald",playerID,"Bald",spr_KSW_Player_Chilly_Hat_Bald_Ready_Shadow,scr_KSW_Player_Chilly_Hat_Bald_SpriteSet(),mage,150,-1,3,,true);
 	scr_KSW_AddHat(playerID + "_" + "HeeHo",playerID,"Hee-Ho",spr_KSW_Player_Chilly_Hat_HeeHo_Ready,scr_KSW_Player_Chilly_Hat_HeeHo_SpriteSet(),mage,150,4,10);
+	scr_KSW_AddHat(playerID + "_" + "Bucket",playerID,"Bucket",spr_KSW_Player_Chilly_Hat_Bucket_Ready,scr_KSW_Player_Chilly_Hat_Bucket_SpriteSet(),mage,150,4,10);
+	scr_KSW_AddHat(playerID + "_" + "RoyalCrown",playerID,"Royal Crown",spr_KSW_Player_Chilly_Hat_RoyalCrown_Ready,scr_KSW_Player_Chilly_Hat_RoyalCrown_SpriteSet(),mage,150,4,10);
+	scr_KSW_AddHat(playerID + "_" + "Frosty",playerID,"Frosty",spr_KSW_Player_Chilly_Hat_Frosty_Ready,scr_KSW_Player_Chilly_Hat_Frosty_SpriteSet(),mage,150,4,10);
+	scr_KSW_AddHat(playerID + "_" + "IceCream",playerID,"Ice Cream",spr_KSW_Player_Chilly_Hat_IceCream_Ready,scr_KSW_Player_Chilly_Hat_IceCream_SpriteSet(),mage,150,4,10);
+	scr_KSW_AddHat(playerID + "_" + "Pumpkin",playerID,"Pumpkin",spr_KSW_Player_Chilly_Hat_Pumpkin_Ready,scr_KSW_Player_Chilly_Hat_Pumpkin_SpriteSet(),mage,150,4,10);
+	scr_KSW_AddHat(playerID + "_" + "Rudolph",playerID,"Rudolph",spr_KSW_Player_Chilly_Hat_Rudolph_Ready,scr_KSW_Player_Chilly_Hat_Rudolph_SpriteSet(),mage,150,4,10);
+	scr_KSW_AddHat(playerID + "_" + "Santa",playerID,"Santa",spr_KSW_Player_Chilly_Hat_Santa_Ready,scr_KSW_Player_Chilly_Hat_Santa_SpriteSet(),mage,150,4,10);
+	scr_KSW_AddHat(playerID + "_" + "SnowGolem",playerID,"Snow Golem",spr_KSW_Player_Chilly_Hat_SnowGolem_Ready,scr_KSW_Player_Chilly_Hat_SnowGolem_SpriteSet(),mage,150,4,10);
+	scr_KSW_AddHat(playerID + "_" + "WhippedCream",playerID,"Whipped Cream",spr_KSW_Player_Chilly_Hat_WhippedCream_Ready,scr_KSW_Player_Chilly_Hat_WhippedCream_SpriteSet(),mage,150,4,10);
 	#endregion
 	
 	#region King Dedede
