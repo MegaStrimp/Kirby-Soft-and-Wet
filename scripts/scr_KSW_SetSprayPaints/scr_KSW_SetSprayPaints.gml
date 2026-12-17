@@ -448,6 +448,7 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "WhyBrick",playerID,"Why Brick",spr_KSW_Player_Ybrik_SprayPaint_WhyBrick,candy,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Lost",playerID,"Lost",spr_KSW_Player_Ybrik_SprayPaint_Lost,legion,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Plundarrgh",playerID,"Plundarrgh",spr_KSW_Player_Ybrik_SprayPaint_Plundarrgh,legion,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Delirious",playerID,"Delirious",spr_KSW_Player_Ybrik_SprayPaint_Delirious,glimmer,100);
 	#endregion
 	
 	#region Chip
@@ -637,6 +638,16 @@ function scr_KSW_SetSprayPaints()
 	var playerID = "kingDedede";
 	
 	scr_KSW_AddSprayPaint(playerID + "_" + "Royal",playerID,"Royal",spr_KSW_Player_KingDedede_SprayPaint_Royal,candy,0,true); //STRIMPTODO Add Spray
+	scr_KSW_AddSprayPaint(playerID + "_" + "Red",playerID,"Red",spr_KSW_Player_KingDedede_SprayPaint_Red,candy,100,true);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Orange",playerID,"Orange",spr_KSW_Player_KingDedede_SprayPaint_Orange,borange,100,true);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Yellow",playerID,"Yellow",spr_KSW_Player_KingDedede_SprayPaint_Yellow,glimmer,100,true);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Green",playerID,"Green",spr_KSW_Player_KingDedede_SprayPaint_Green,mint,100,true);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Teal",playerID,"Teal",spr_KSW_Player_KingDedede_SprayPaint_Teal,mage,100,true);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Light Blue",playerID,"Light Blue",spr_KSW_Player_KingDedede_SprayPaint_LightBlue,mage,100,true);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Dark Blue",playerID,"Dark Blue",spr_KSW_Player_KingDedede_SprayPaint_DarkBlue,mage,100,true);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Purple",playerID,"Purple",spr_KSW_Player_KingDedede_SprayPaint_Purple,flux,100,true);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Pink",playerID,"Pink",spr_KSW_Player_KingDedede_SprayPaint_Pink,candy,100,true);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Delirious",playerID,"Delirious",spr_KSW_Player_KingDedede_SprayPaint_Delirious,glimmer,100,true);
 	#endregion
 	#endregion
 }

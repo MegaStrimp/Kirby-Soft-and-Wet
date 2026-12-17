@@ -160,6 +160,11 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("nebulafragment","Nebula Fragment",spr_KSW_Bobber_NebulaFragment,spr_KSW_Bobber_NebulaFragment_Pal,flux,75,,1,3);
 	scr_KSW_AddBobber("stardustfragment","Stardust Fragment",spr_KSW_Bobber_StardustFragment,spr_KSW_Bobber_StardustFragment_Pal,mage,75,,0,1);
 	scr_KSW_AddBobber("aseprite","Aseprite",spr_KSW_Bobber_Aseprite,spr_KSW_Bobber_Aseprite_Pal,legion,75,,0,0);
+	scr_KSW_AddBobber("semibothead","Semibot Head",spr_KSW_Bobber_SemibotHead,spr_KSW_Bobber_SemibotHead_Pal,glimmer,75,snd_KSW_Bobber_SemibotHead,0,0);
+	scr_KSW_AddBobber("hocotateship","Hocotate Ship",spr_KSW_Bobber_HocotateShip,spr_KSW_Bobber_HocotateShip_Pal,candy,75,snd_KSW_Bobber_HocotateShip,0,0);
+	scr_KSW_AddBobber("linecaster","Linecaster Lure",spr_KSW_Bobber_Linecaster,spr_KSW_Bobber_Linecaster_Pal,borange,75,,0,-3);
+	scr_KSW_AddBobber("lava","Lava Lure",spr_KSW_Bobber_Lava,spr_KSW_Bobber_Lava_Pal,candy,75,,0,-3);
+	scr_KSW_AddBobber("lifeblood","Lifeblood Lure",spr_KSW_Bobber_Lifeblood,spr_KSW_Bobber_Lifeblood_Pal,mage,75,,0,-3);
 	
 	scr_KSW_AddBobber("star","Star",spr_KSW_Bobber_Star,spr_KSW_Bobber_Star_Pal,glimmer,0,snd_KSW_Bobber_Star,0,-4);
 	scr_KSW_AddBobber("darkMind","Dark Mind",spr_KSW_Bobber_DarkMind,spr_KSW_Bobber_DarkMind_Pal,borange,0,,0,-7);
