@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Chilly_Hat_WhippedCream_Success",
   "bboxMode":0,
-  "bbox_bottom":43,
-  "bbox_left":11,
-  "bbox_right":31,
-  "bbox_top":23,
+  "bbox_bottom":40,
+  "bbox_left":7,
+  "bbox_right":35,
+  "bbox_top":11,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,18 +17,25 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"41313aa6-60e8-4a54-9e1d-4fb831b3cf02","name":"41313aa6-60e8-4a54-9e1d-4fb831b3cf02","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6239e9d1-e648-4743-8342-56faae5cb5ce","name":"6239e9d1-e648-4743-8342-56faae5cb5ce","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"842ecbbd-1cde-49c5-986f-c762a5c11a05","name":"842ecbbd-1cde-49c5-986f-c762a5c11a05","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"3f704a11-84f1-4929-b065-a8634c71f3c9","name":"3f704a11-84f1-4929-b065-a8634c71f3c9","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e2b29c42-d0eb-4c26-be74-766b2de6c213","name":"e2b29c42-d0eb-4c26-be74-766b2de6c213","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"97ffdc3e-7079-40c0-ba2b-b46a51387b86","name":"97ffdc3e-7079-40c0-ba2b-b46a51387b86","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"d7f1d986-e66e-4af2-ad63-d28a35b8150a","name":"d7f1d986-e66e-4af2-ad63-d28a35b8150a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"3a506c80-df14-47e2-a66a-8586666d599f","name":"3a506c80-df14-47e2-a66a-8586666d599f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7585173d-06e7-480c-8f33-a5a6f877a7db","name":"7585173d-06e7-480c-8f33-a5a6f877a7db","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"5900ad42-6145-4636-9a52-2b2b316f6c8e","name":"5900ad42-6145-4636-9a52-2b2b316f6c8e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"58f5253e-0511-40ee-9fd0-b0a3c3caf19f","name":"58f5253e-0511-40ee-9fd0-b0a3c3caf19f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ff31318b-3d18-45d0-b1d8-da359ae8be46","name":"ff31318b-3d18-45d0-b1d8-da359ae8be46","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":46,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"14c28dd1-a784-4c66-ad86-9df1837b6911","blendMode":0,"displayName":"default","isLocked":false,"name":"14c28dd1-a784-4c66-ad86-9df1837b6911","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"25c5b53d-0163-40fa-8163-5114000f5f48","blendMode":0,"displayName":"default","isLocked":false,"name":"25c5b53d-0163-40fa-8163-5114000f5f48","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Chilly_Hat_WhippedCream_Success",
   "nineSlice":null,
@@ -58,7 +65,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":5.0,
+    "length":12.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -78,20 +85,41 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"921a53d7-ffc5-455f-af9a-8629e891f51c","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"41313aa6-60e8-4a54-9e1d-4fb831b3cf02","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"9bd89084-6847-4808-bab4-d93afabae950","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"bad9593d-1edd-42b7-aed3-5cd1b79c878e","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6239e9d1-e648-4743-8342-56faae5cb5ce","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"4c22b079-441b-436f-9af1-020e65d81b3c","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"3364b29b-ab7a-49df-bbb4-4da762502990","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"842ecbbd-1cde-49c5-986f-c762a5c11a05","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"81d1fbf2-3263-41ce-8eb2-74714b22bd18","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"b1d80321-433a-423c-a129-fe1ac266b7cb","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3f704a11-84f1-4929-b065-a8634c71f3c9","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"dd4196c7-69b1-4eca-8371-456805a7683a","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"df107683-9513-4117-ae1c-0d8d7f0c66d7","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e2b29c42-d0eb-4c26-be74-766b2de6c213","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"5952c91b-39f5-40c9-a30e-86dbe253e686","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"97ffdc3e-7079-40c0-ba2b-b46a51387b86","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"c8254c0d-0cc5-40ea-a557-a6bba6a8ed9e","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d7f1d986-e66e-4af2-ad63-d28a35b8150a","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"850a06ef-363b-4469-b8c2-968dbc041dc5","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3a506c80-df14-47e2-a66a-8586666d599f","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ad955f94-8674-402d-8173-919c15c99b07","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7585173d-06e7-480c-8f33-a5a6f877a7db","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e04b59eb-7e92-45ef-a691-ab948c894c5d","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5900ad42-6145-4636-9a52-2b2b316f6c8e","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"c98b0c11-e486-43e8-a991-4634b2b357c6","IsCreationKey":false,"Key":9.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"58f5253e-0511-40ee-9fd0-b0a3c3caf19f","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"2c0934a0-7ed7-44f3-bda4-52763ab9a51d","IsCreationKey":false,"Key":10.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ff31318b-3d18-45d0-b1d8-da359ae8be46","path":"sprites/spr_KSW_Player_Chilly_Hat_WhippedCream_Success/spr_KSW_Player_Chilly_Hat_WhippedCream_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"1daa1d50-eef5-4040-891c-66d47e46a55b","IsCreationKey":false,"Key":11.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Chilly_Hat_IceCream_Throw",
   "bboxMode":0,
-  "bbox_bottom":43,
-  "bbox_left":11,
-  "bbox_right":31,
-  "bbox_top":23,
+  "bbox_bottom":41,
+  "bbox_left":3,
+  "bbox_right":38,
+  "bbox_top":18,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,18 +17,19 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"096ecec7-7ece-4f60-a041-60a851127c90","name":"096ecec7-7ece-4f60-a041-60a851127c90","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0851ed50-b17f-489f-936e-c4428b68f724","name":"0851ed50-b17f-489f-936e-c4428b68f724","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"506c7ff2-63c7-4426-b926-9fe6d9ae7505","name":"506c7ff2-63c7-4426-b926-9fe6d9ae7505","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"44e748b2-54ba-4923-9f4d-6d30763379ab","name":"44e748b2-54ba-4923-9f4d-6d30763379ab","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f3b2a8b9-f6cb-4a17-81c5-3bfe59311107","name":"f3b2a8b9-f6cb-4a17-81c5-3bfe59311107","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1081f785-9bfa-4daf-984b-f7f5e26aaaa2","name":"1081f785-9bfa-4daf-984b-f7f5e26aaaa2","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":46,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"14c28dd1-a784-4c66-ad86-9df1837b6911","blendMode":0,"displayName":"default","isLocked":false,"name":"14c28dd1-a784-4c66-ad86-9df1837b6911","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"887772e3-97dd-45be-a1be-4d838ebff021","blendMode":0,"displayName":"default","isLocked":false,"name":"887772e3-97dd-45be-a1be-4d838ebff021","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Chilly_Hat_IceCream_Throw",
   "nineSlice":null,
@@ -58,7 +59,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":5.0,
+    "length":6.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -78,20 +79,23 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","path":"sprites/spr_KSW_Player_Chilly_Hat_IceCream_Throw/spr_KSW_Player_Chilly_Hat_IceCream_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"921a53d7-ffc5-455f-af9a-8629e891f51c","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"096ecec7-7ece-4f60-a041-60a851127c90","path":"sprites/spr_KSW_Player_Chilly_Hat_IceCream_Throw/spr_KSW_Player_Chilly_Hat_IceCream_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"c10a1041-5ec2-46b4-ba82-f66f36e124e1","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","path":"sprites/spr_KSW_Player_Chilly_Hat_IceCream_Throw/spr_KSW_Player_Chilly_Hat_IceCream_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"bad9593d-1edd-42b7-aed3-5cd1b79c878e","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0851ed50-b17f-489f-936e-c4428b68f724","path":"sprites/spr_KSW_Player_Chilly_Hat_IceCream_Throw/spr_KSW_Player_Chilly_Hat_IceCream_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"f7307ff4-56ff-461d-94c7-b1e7e9861d27","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","path":"sprites/spr_KSW_Player_Chilly_Hat_IceCream_Throw/spr_KSW_Player_Chilly_Hat_IceCream_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"3364b29b-ab7a-49df-bbb4-4da762502990","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"506c7ff2-63c7-4426-b926-9fe6d9ae7505","path":"sprites/spr_KSW_Player_Chilly_Hat_IceCream_Throw/spr_KSW_Player_Chilly_Hat_IceCream_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"2fa1a793-dcd0-4137-b452-9c6ab8257c89","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","path":"sprites/spr_KSW_Player_Chilly_Hat_IceCream_Throw/spr_KSW_Player_Chilly_Hat_IceCream_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"b1d80321-433a-423c-a129-fe1ac266b7cb","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"44e748b2-54ba-4923-9f4d-6d30763379ab","path":"sprites/spr_KSW_Player_Chilly_Hat_IceCream_Throw/spr_KSW_Player_Chilly_Hat_IceCream_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"54347881-87d4-46a5-a3c2-41f00a65a0ee","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","path":"sprites/spr_KSW_Player_Chilly_Hat_IceCream_Throw/spr_KSW_Player_Chilly_Hat_IceCream_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"df107683-9513-4117-ae1c-0d8d7f0c66d7","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f3b2a8b9-f6cb-4a17-81c5-3bfe59311107","path":"sprites/spr_KSW_Player_Chilly_Hat_IceCream_Throw/spr_KSW_Player_Chilly_Hat_IceCream_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"507da1db-acd6-4279-bd81-d2c9a822e73f","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1081f785-9bfa-4daf-984b-f7f5e26aaaa2","path":"sprites/spr_KSW_Player_Chilly_Hat_IceCream_Throw/spr_KSW_Player_Chilly_Hat_IceCream_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"24b9cb22-ae2c-46dc-bd24-4d2ebe7ef614","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

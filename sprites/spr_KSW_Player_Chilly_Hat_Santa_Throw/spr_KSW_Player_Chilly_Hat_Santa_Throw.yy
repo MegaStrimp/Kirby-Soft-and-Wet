@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Chilly_Hat_Santa_Throw",
   "bboxMode":0,
-  "bbox_bottom":43,
-  "bbox_left":11,
-  "bbox_right":31,
-  "bbox_top":23,
+  "bbox_bottom":44,
+  "bbox_left":8,
+  "bbox_right":33,
+  "bbox_top":16,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,18 +17,19 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"32c3a824-9561-4532-9f6e-7e1cfba917ac","name":"32c3a824-9561-4532-9f6e-7e1cfba917ac","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"4ab646ea-a2f9-484b-b42e-0e407cf7048b","name":"4ab646ea-a2f9-484b-b42e-0e407cf7048b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"dc0528f1-f765-454b-b840-04f88eb082a5","name":"dc0528f1-f765-454b-b840-04f88eb082a5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0d49af21-1860-4a39-aed9-de7aa0092b61","name":"0d49af21-1860-4a39-aed9-de7aa0092b61","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"57bbfcf4-d8bb-4aef-8da9-117edfa7f23b","name":"57bbfcf4-d8bb-4aef-8da9-117edfa7f23b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"dca46c61-ee18-4f4f-82be-eade619b4374","name":"dca46c61-ee18-4f4f-82be-eade619b4374","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":46,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"14c28dd1-a784-4c66-ad86-9df1837b6911","blendMode":0,"displayName":"default","isLocked":false,"name":"14c28dd1-a784-4c66-ad86-9df1837b6911","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"1cf65382-e19a-4af4-a97d-a781d356be3b","blendMode":0,"displayName":"default","isLocked":false,"name":"1cf65382-e19a-4af4-a97d-a781d356be3b","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Chilly_Hat_Santa_Throw",
   "nineSlice":null,
@@ -58,7 +59,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":5.0,
+    "length":6.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -78,20 +79,23 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","path":"sprites/spr_KSW_Player_Chilly_Hat_Santa_Throw/spr_KSW_Player_Chilly_Hat_Santa_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"921a53d7-ffc5-455f-af9a-8629e891f51c","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"32c3a824-9561-4532-9f6e-7e1cfba917ac","path":"sprites/spr_KSW_Player_Chilly_Hat_Santa_Throw/spr_KSW_Player_Chilly_Hat_Santa_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"a3fda100-8b83-47c0-ae38-c2f69ba20790","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","path":"sprites/spr_KSW_Player_Chilly_Hat_Santa_Throw/spr_KSW_Player_Chilly_Hat_Santa_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"bad9593d-1edd-42b7-aed3-5cd1b79c878e","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4ab646ea-a2f9-484b-b42e-0e407cf7048b","path":"sprites/spr_KSW_Player_Chilly_Hat_Santa_Throw/spr_KSW_Player_Chilly_Hat_Santa_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b9e4d33d-19c0-4506-b0de-45c55f3a1920","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","path":"sprites/spr_KSW_Player_Chilly_Hat_Santa_Throw/spr_KSW_Player_Chilly_Hat_Santa_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"3364b29b-ab7a-49df-bbb4-4da762502990","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"dc0528f1-f765-454b-b840-04f88eb082a5","path":"sprites/spr_KSW_Player_Chilly_Hat_Santa_Throw/spr_KSW_Player_Chilly_Hat_Santa_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"911f7521-3df6-473e-bcab-817face35607","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","path":"sprites/spr_KSW_Player_Chilly_Hat_Santa_Throw/spr_KSW_Player_Chilly_Hat_Santa_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"b1d80321-433a-423c-a129-fe1ac266b7cb","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0d49af21-1860-4a39-aed9-de7aa0092b61","path":"sprites/spr_KSW_Player_Chilly_Hat_Santa_Throw/spr_KSW_Player_Chilly_Hat_Santa_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"178fc45e-fc04-424a-9358-c6060a64590e","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","path":"sprites/spr_KSW_Player_Chilly_Hat_Santa_Throw/spr_KSW_Player_Chilly_Hat_Santa_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"df107683-9513-4117-ae1c-0d8d7f0c66d7","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"57bbfcf4-d8bb-4aef-8da9-117edfa7f23b","path":"sprites/spr_KSW_Player_Chilly_Hat_Santa_Throw/spr_KSW_Player_Chilly_Hat_Santa_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"4b9884f0-83d0-4838-9ac3-8314344e2e0e","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"dca46c61-ee18-4f4f-82be-eade619b4374","path":"sprites/spr_KSW_Player_Chilly_Hat_Santa_Throw/spr_KSW_Player_Chilly_Hat_Santa_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"a8043232-48ed-48bc-9b98-53f5128e9f54","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

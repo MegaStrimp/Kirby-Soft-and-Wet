@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Chilly_Hat_Rudolph_Throw",
   "bboxMode":0,
-  "bbox_bottom":43,
-  "bbox_left":11,
-  "bbox_right":31,
-  "bbox_top":23,
+  "bbox_bottom":38,
+  "bbox_left":7,
+  "bbox_right":37,
+  "bbox_top":16,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,18 +17,19 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"c970513d-5086-4b0a-9c39-50efeb98ff94","name":"c970513d-5086-4b0a-9c39-50efeb98ff94","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"cd197fc2-cd8c-4465-936f-d125d756e5e8","name":"cd197fc2-cd8c-4465-936f-d125d756e5e8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7662318e-5e55-4a16-b3ca-aad1dd40382d","name":"7662318e-5e55-4a16-b3ca-aad1dd40382d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e86e04cb-1494-40ce-a540-62434bb9716d","name":"e86e04cb-1494-40ce-a540-62434bb9716d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"de91c9c9-e75d-4490-bce5-91376dd07a35","name":"de91c9c9-e75d-4490-bce5-91376dd07a35","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"aedfdf2c-1fd9-425e-b976-5a6932f515b1","name":"aedfdf2c-1fd9-425e-b976-5a6932f515b1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":46,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"14c28dd1-a784-4c66-ad86-9df1837b6911","blendMode":0,"displayName":"default","isLocked":false,"name":"14c28dd1-a784-4c66-ad86-9df1837b6911","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"88a9fff1-bd71-430c-95e7-354b729c2f06","blendMode":0,"displayName":"default","isLocked":false,"name":"88a9fff1-bd71-430c-95e7-354b729c2f06","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Chilly_Hat_Rudolph_Throw",
   "nineSlice":null,
@@ -58,7 +59,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":5.0,
+    "length":6.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -78,20 +79,23 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"921bbe01-2643-4ed2-837d-c8fd2a0e28eb","path":"sprites/spr_KSW_Player_Chilly_Hat_Rudolph_Throw/spr_KSW_Player_Chilly_Hat_Rudolph_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"921a53d7-ffc5-455f-af9a-8629e891f51c","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c970513d-5086-4b0a-9c39-50efeb98ff94","path":"sprites/spr_KSW_Player_Chilly_Hat_Rudolph_Throw/spr_KSW_Player_Chilly_Hat_Rudolph_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"5a59aede-83f9-4fef-9a31-3d073346742a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"366bf39a-cc0c-4164-9390-db00ca2bb72a","path":"sprites/spr_KSW_Player_Chilly_Hat_Rudolph_Throw/spr_KSW_Player_Chilly_Hat_Rudolph_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"bad9593d-1edd-42b7-aed3-5cd1b79c878e","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cd197fc2-cd8c-4465-936f-d125d756e5e8","path":"sprites/spr_KSW_Player_Chilly_Hat_Rudolph_Throw/spr_KSW_Player_Chilly_Hat_Rudolph_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"7d131c9d-0c33-4657-a9cb-2a8054e7f684","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1afe4b10-5bd2-4488-95f8-04b032f44a6f","path":"sprites/spr_KSW_Player_Chilly_Hat_Rudolph_Throw/spr_KSW_Player_Chilly_Hat_Rudolph_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"3364b29b-ab7a-49df-bbb4-4da762502990","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7662318e-5e55-4a16-b3ca-aad1dd40382d","path":"sprites/spr_KSW_Player_Chilly_Hat_Rudolph_Throw/spr_KSW_Player_Chilly_Hat_Rudolph_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"562d08cc-dd64-4bab-a1a4-fbc128cea493","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cb71f45e-247c-4ee0-af1a-56a61ea5dd65","path":"sprites/spr_KSW_Player_Chilly_Hat_Rudolph_Throw/spr_KSW_Player_Chilly_Hat_Rudolph_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"b1d80321-433a-423c-a129-fe1ac266b7cb","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e86e04cb-1494-40ce-a540-62434bb9716d","path":"sprites/spr_KSW_Player_Chilly_Hat_Rudolph_Throw/spr_KSW_Player_Chilly_Hat_Rudolph_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0908aed8-3d57-41e9-9192-daa8e3770066","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"41174aa4-3cc7-4c0c-b618-db6f5d333ad4","path":"sprites/spr_KSW_Player_Chilly_Hat_Rudolph_Throw/spr_KSW_Player_Chilly_Hat_Rudolph_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"df107683-9513-4117-ae1c-0d8d7f0c66d7","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"de91c9c9-e75d-4490-bce5-91376dd07a35","path":"sprites/spr_KSW_Player_Chilly_Hat_Rudolph_Throw/spr_KSW_Player_Chilly_Hat_Rudolph_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"a5bbe8ce-d6de-47e3-8c9a-747cbc8a1a4d","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"aedfdf2c-1fd9-425e-b976-5a6932f515b1","path":"sprites/spr_KSW_Player_Chilly_Hat_Rudolph_Throw/spr_KSW_Player_Chilly_Hat_Rudolph_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"5f66f41e-77eb-498e-956c-d2c170fcb17e","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

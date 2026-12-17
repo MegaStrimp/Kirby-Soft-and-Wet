@@ -107,7 +107,7 @@ function scr_KSW_SetHats()
 	scr_KSW_AddHat(playerID + "_" + "Doctor",playerID,"Doctor",spr_KSW_Player_Susie_Hat_Doctor_Ready,scr_KSW_Player_Susie_Hat_Doctor_SpriteSet(),mage,150,-1,14);
 	scr_KSW_AddHat(playerID + "_" + "DisasterOfPassion",playerID,"Disaster of Passion",spr_KSW_Player_Susie_Hat_DisasterOfPassion_Ready,scr_KSW_Player_Susie_Hat_DisasterOfPassion_SpriteSet(),borange,150,-1,20);
 	scr_KSW_AddHat(playerID + "_" + "Samus",playerID,"Samus",spr_KSW_Player_Susie_Hat_Samus_Ready,scr_KSW_Player_Susie_Hat_Samus_SpriteSet(),candy,150,1,13);
-	scr_KSW_AddHat(playerID + "_" + "FreeHair",playerID,"Free-Hair",spr_KSW_Player_Susie_Hat_FreeHair_Ready,scr_KSW_Player_Susie_Hat_FreeHair_SpriteSet(),candy,150,1,13);
+	scr_KSW_AddHat(playerID + "_" + "FreeHair",playerID,"Free-Hair",spr_KSW_Player_Susie_Hat_FreeHair_Ready_Shadow,scr_KSW_Player_Susie_Hat_FreeHair_SpriteSet(),candy,150,1,13);
 	scr_KSW_AddHat(playerID + "_" + "Vivian",playerID,"Vivian",spr_KSW_Player_Susie_Hat_Vivian_Ready,scr_KSW_Player_Susie_Hat_Vivian_SpriteSet(),candy,150,1,13);
 	#endregion
 	
