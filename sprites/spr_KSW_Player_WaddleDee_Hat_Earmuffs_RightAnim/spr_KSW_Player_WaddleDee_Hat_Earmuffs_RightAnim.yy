@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_WaddleDee_Hat_Earmuffs_RightAnim",
   "bboxMode":0,
-  "bbox_bottom":45,
+  "bbox_bottom":40,
   "bbox_left":8,
   "bbox_right":27,
-  "bbox_top":29,
+  "bbox_top":23,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"36715f48-39b4-48f0-beb3-c659c10fce48","name":"36715f48-39b4-48f0-beb3-c659c10fce48","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"21c81dcb-06eb-4036-9dad-e6dad3c1d2ab","name":"21c81dcb-06eb-4036-9dad-e6dad3c1d2ab","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1ce96407-fcf6-4be9-b1cb-20bc0c2e4231","name":"1ce96407-fcf6-4be9-b1cb-20bc0c2e4231","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":48,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"985a533d-d2f9-4833-85dd-0cec39042f48","blendMode":0,"displayName":"default","isLocked":false,"name":"985a533d-d2f9-4833-85dd-0cec39042f48","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"09f7fcdf-1350-442d-9a06-981561aba414","blendMode":0,"displayName":"default","isLocked":false,"name":"09f7fcdf-1350-442d-9a06-981561aba414","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_WaddleDee_Hat_Earmuffs_RightAnim",
   "nineSlice":null,
@@ -54,7 +56,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":3.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +76,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_RightAnim/spr_KSW_Player_WaddleDee_Hat_Earmuffs_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"f274b8e8-6e04-42eb-88db-232413253475","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"36715f48-39b4-48f0-beb3-c659c10fce48","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_RightAnim/spr_KSW_Player_WaddleDee_Hat_Earmuffs_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"9e8cfb69-594f-45c4-8ac9-47eb29977ce5","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"21c81dcb-06eb-4036-9dad-e6dad3c1d2ab","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_RightAnim/spr_KSW_Player_WaddleDee_Hat_Earmuffs_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"9c312140-987d-4e37-8a3a-5c01a53b096b","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1ce96407-fcf6-4be9-b1cb-20bc0c2e4231","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_RightAnim/spr_KSW_Player_WaddleDee_Hat_Earmuffs_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8209459c-551a-499c-9773-c120cdcb729c","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

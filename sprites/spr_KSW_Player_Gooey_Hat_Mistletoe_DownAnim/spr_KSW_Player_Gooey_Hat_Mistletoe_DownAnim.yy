@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Gooey_Hat_Mistletoe_DownAnim",
   "bboxMode":0,
-  "bbox_bottom":30,
-  "bbox_left":13,
-  "bbox_right":34,
+  "bbox_bottom":25,
+  "bbox_left":7,
+  "bbox_right":24,
   "bbox_top":15,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -17,14 +17,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"89a10efb-45b4-4833-a4b5-4416e2aaceff","name":"89a10efb-45b4-4833-a4b5-4416e2aaceff","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"85d63c56-550a-4d39-ab58-7b4a738ade91","name":"85d63c56-550a-4d39-ab58-7b4a738ade91","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"fd96bbd6-525b-4d05-a37f-8915596dd4cd","name":"fd96bbd6-525b-4d05-a37f-8915596dd4cd","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":32,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"fcc15515-6746-4ce2-85a8-dceea70edc81","blendMode":0,"displayName":"default","isLocked":false,"name":"fcc15515-6746-4ce2-85a8-dceea70edc81","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"cb76e5ef-b618-427a-a714-31935ccdb7fd","blendMode":0,"displayName":"default","isLocked":false,"name":"cb76e5ef-b618-427a-a714-31935ccdb7fd","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Gooey_Hat_Mistletoe_DownAnim",
   "nineSlice":null,
@@ -54,7 +56,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":3.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -76,8 +78,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_DownAnim/spr_KSW_Player_Gooey_Hat_Mistletoe_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"d2e65ba0-a4c0-4660-9ed1-b8196198bc7a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"89a10efb-45b4-4833-a4b5-4416e2aaceff","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_DownAnim/spr_KSW_Player_Gooey_Hat_Mistletoe_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"2ae0cda4-7f96-4016-8fc3-d45c64576260","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"85d63c56-550a-4d39-ab58-7b4a738ade91","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_DownAnim/spr_KSW_Player_Gooey_Hat_Mistletoe_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8628273c-d383-48d4-b306-db5f068765d8","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"fd96bbd6-525b-4d05-a37f-8915596dd4cd","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_DownAnim/spr_KSW_Player_Gooey_Hat_Mistletoe_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"1e8804aa-2447-4b17-a03d-211e355a476f","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Kirby_Hat_MiniSanta_Throw",
   "bboxMode":0,
-  "bbox_bottom":47,
-  "bbox_left":5,
-  "bbox_right":27,
-  "bbox_top":29,
+  "bbox_bottom":36,
+  "bbox_left":3,
+  "bbox_right":21,
+  "bbox_top":20,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,21 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"09c7764d-31b8-47e4-a54b-1081ea9b58a2","name":"09c7764d-31b8-47e4-a54b-1081ea9b58a2","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"a8a0c52d-ec36-4c87-8506-ad776c753310","name":"a8a0c52d-ec36-4c87-8506-ad776c753310","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"9ae13e33-14c7-4b2f-bede-99aca419af3a","name":"9ae13e33-14c7-4b2f-bede-99aca419af3a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"49f366b7-4c73-4136-b22d-ec48f60399df","name":"49f366b7-4c73-4136-b22d-ec48f60399df","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"78dc1133-83d6-4015-b719-4b07263e674b","name":"78dc1133-83d6-4015-b719-4b07263e674b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"49545352-dabd-43c8-a3d5-a09ce9338bb4","name":"49545352-dabd-43c8-a3d5-a09ce9338bb4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e73abdd2-41d6-4fd5-8a99-d999c2b4b880","name":"e73abdd2-41d6-4fd5-8a99-d999c2b4b880","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"69b04ef0-5c17-457e-ab1d-a007d9fdcfcd","name":"69b04ef0-5c17-457e-ab1d-a007d9fdcfcd","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":49,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","blendMode":0,"displayName":"default","isLocked":false,"name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"507bece9-8394-4a71-9570-dbf55380307b","blendMode":0,"displayName":"default","isLocked":false,"name":"507bece9-8394-4a71-9570-dbf55380307b","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Kirby_Hat_MiniSanta_Throw",
   "nineSlice":null,
@@ -54,7 +61,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":8.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +81,29 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","path":"sprites/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"dc32dee9-d07d-4fb1-8bcb-908e1a3a05d6","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"09c7764d-31b8-47e4-a54b-1081ea9b58a2","path":"sprites/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"be659d4f-ed6d-4d22-8e6f-7253353ffbc5","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a8a0c52d-ec36-4c87-8506-ad776c753310","path":"sprites/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6a427132-670c-47ad-a5bb-017296df315f","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9ae13e33-14c7-4b2f-bede-99aca419af3a","path":"sprites/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ba57d14f-aa7f-4a48-9df3-04895ae01287","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"49f366b7-4c73-4136-b22d-ec48f60399df","path":"sprites/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"7ca2a050-5f6b-4f67-9b39-92fcfbe8b8ce","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"78dc1133-83d6-4015-b719-4b07263e674b","path":"sprites/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"f3c57c4f-8a6b-48c3-97ff-1e0edd215c82","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"49545352-dabd-43c8-a3d5-a09ce9338bb4","path":"sprites/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d72326d8-9d9f-44c8-a9de-8159fa4e266c","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e73abdd2-41d6-4fd5-8a99-d999c2b4b880","path":"sprites/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"7f396168-e8b5-4aec-970d-a607869721b4","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"69b04ef0-5c17-457e-ab1d-a007d9fdcfcd","path":"sprites/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw/spr_KSW_Player_Kirby_Hat_MiniSanta_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"1d7eba21-d459-42ef-9b57-6babea3689fa","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

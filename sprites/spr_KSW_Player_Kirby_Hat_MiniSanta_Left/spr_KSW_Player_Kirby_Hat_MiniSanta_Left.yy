@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Kirby_Hat_MiniSanta_Left",
   "bboxMode":0,
-  "bbox_bottom":47,
-  "bbox_left":5,
-  "bbox_right":27,
-  "bbox_top":29,
+  "bbox_bottom":35,
+  "bbox_left":4,
+  "bbox_right":19,
+  "bbox_top":21,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"9beac7b7-6c2e-4331-83a9-624508375c81","name":"9beac7b7-6c2e-4331-83a9-624508375c81","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":49,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","blendMode":0,"displayName":"default","isLocked":false,"name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"1d4fcb02-2f2c-4ac2-82e0-78c2a85ab330","blendMode":0,"displayName":"default","isLocked":false,"name":"1d4fcb02-2f2c-4ac2-82e0-78c2a85ab330","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Kirby_Hat_MiniSanta_Left",
   "nineSlice":null,
@@ -74,8 +74,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","path":"sprites/spr_KSW_Player_Kirby_Hat_MiniSanta_Left/spr_KSW_Player_Kirby_Hat_MiniSanta_Left.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"dc32dee9-d07d-4fb1-8bcb-908e1a3a05d6","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9beac7b7-6c2e-4331-83a9-624508375c81","path":"sprites/spr_KSW_Player_Kirby_Hat_MiniSanta_Left/spr_KSW_Player_Kirby_Hat_MiniSanta_Left.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"01a3e7bd-95e2-4c8d-84ed-bda116f1e8bf","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

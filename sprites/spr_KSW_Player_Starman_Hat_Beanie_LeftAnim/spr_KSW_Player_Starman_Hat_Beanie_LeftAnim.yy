@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Starman_Hat_Beanie_LeftAnim",
   "bboxMode":0,
-  "bbox_bottom":55,
-  "bbox_left":17,
-  "bbox_right":37,
-  "bbox_top":36,
+  "bbox_bottom":50,
+  "bbox_left":12,
+  "bbox_right":28,
+  "bbox_top":31,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,19 +17,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"9161434a-ada1-4486-9a88-31df237c7efc","name":"9161434a-ada1-4486-9a88-31df237c7efc","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"b0d0fa28-0f8e-49f7-9255-aeebd2bdf8f8","name":"b0d0fa28-0f8e-49f7-9255-aeebd2bdf8f8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"6e61ca1e-c121-468c-b781-da06e43e9358","name":"6e61ca1e-c121-468c-b781-da06e43e9358","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"24a22038-45b5-4e8e-81e9-3bc823a53313","name":"24a22038-45b5-4e8e-81e9-3bc823a53313","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"332308a0-54ce-40f2-a698-4046e1056ec5","name":"332308a0-54ce-40f2-a698-4046e1056ec5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"ce0a0e49-64ec-487e-a1a6-9e5e5c0c5f6f","name":"ce0a0e49-64ec-487e-a1a6-9e5e5c0c5f6f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f269caf1-77b0-46ac-bf63-2b9a0ef4d1fd","name":"f269caf1-77b0-46ac-bf63-2b9a0ef4d1fd","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e168d85d-3695-4bf2-8fa7-73bc7aa8c5a8","name":"e168d85d-3695-4bf2-8fa7-73bc7aa8c5a8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7158e6a4-c6ab-4075-a89a-999cc2b7ed6d","name":"7158e6a4-c6ab-4075-a89a-999cc2b7ed6d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":56,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"5e73c35e-f465-484b-b572-cf538b53e682","blendMode":0,"displayName":"default","isLocked":false,"name":"5e73c35e-f465-484b-b572-cf538b53e682","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"ed6a98b9-22f0-4ee7-9e5a-ef1ddd3159c5","blendMode":0,"displayName":"default","isLocked":false,"name":"ed6a98b9-22f0-4ee7-9e5a-ef1ddd3159c5","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Starman_Hat_Beanie_LeftAnim",
   "nineSlice":null,
@@ -59,7 +56,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":6.0,
+    "length":3.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -69,7 +66,7 @@
     },
     "name":"spr_KSW_Player_Starman_Hat_Beanie_LeftAnim",
     "playback":1,
-    "playbackSpeed":6.0,
+    "playbackSpeed":10.0,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",
@@ -79,23 +76,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9161434a-ada1-4486-9a88-31df237c7efc","path":"sprites/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"fb700d96-ae6c-4a32-a8ab-eebbcee209dc","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f269caf1-77b0-46ac-bf63-2b9a0ef4d1fd","path":"sprites/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"95db7e2f-1833-41a0-87ff-5c5ff70b6b4a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b0d0fa28-0f8e-49f7-9255-aeebd2bdf8f8","path":"sprites/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"2e5c2715-9bdb-4fa0-8a11-db685df14d59","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e168d85d-3695-4bf2-8fa7-73bc7aa8c5a8","path":"sprites/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"202ca9da-d567-46ce-9ab3-119ce957199e","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6e61ca1e-c121-468c-b781-da06e43e9358","path":"sprites/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"8aeba36e-393f-4a2b-a926-163e2509d27e","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"24a22038-45b5-4e8e-81e9-3bc823a53313","path":"sprites/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"37b64d92-1311-41d2-8943-9f999447e2f1","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"332308a0-54ce-40f2-a698-4046e1056ec5","path":"sprites/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"d12754b7-e2ca-4f14-8918-9514aed79002","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ce0a0e49-64ec-487e-a1a6-9e5e5c0c5f6f","path":"sprites/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"91f7408f-f1f3-42e9-9000-68d310bfbc3a","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7158e6a4-c6ab-4075-a89a-999cc2b7ed6d","path":"sprites/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim/spr_KSW_Player_Starman_Hat_Beanie_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"908c7378-7062-4a9b-897d-d805a3b210c8","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

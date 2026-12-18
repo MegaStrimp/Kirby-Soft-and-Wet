@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_WaddleDee_Hat_MiniElf_RightAnim",
   "bboxMode":0,
-  "bbox_bottom":45,
+  "bbox_bottom":34,
   "bbox_left":8,
-  "bbox_right":27,
-  "bbox_top":29,
+  "bbox_right":25,
+  "bbox_top":19,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"61a502ca-8b5e-4c52-b2f4-a1979a2eedae","name":"61a502ca-8b5e-4c52-b2f4-a1979a2eedae","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1c57e353-24bc-42c7-b038-dd01e8071bdd","name":"1c57e353-24bc-42c7-b038-dd01e8071bdd","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"a5e20fe6-b5af-457b-a79a-3a8efa73bf21","name":"a5e20fe6-b5af-457b-a79a-3a8efa73bf21","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":48,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"985a533d-d2f9-4833-85dd-0cec39042f48","blendMode":0,"displayName":"default","isLocked":false,"name":"985a533d-d2f9-4833-85dd-0cec39042f48","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"eb720d5c-c7ea-4841-bb38-55bac478314e","blendMode":0,"displayName":"default","isLocked":false,"name":"eb720d5c-c7ea-4841-bb38-55bac478314e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_WaddleDee_Hat_MiniElf_RightAnim",
   "nineSlice":null,
@@ -54,7 +56,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":3.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +76,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_RightAnim/spr_KSW_Player_WaddleDee_Hat_MiniElf_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"f274b8e8-6e04-42eb-88db-232413253475","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"61a502ca-8b5e-4c52-b2f4-a1979a2eedae","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_RightAnim/spr_KSW_Player_WaddleDee_Hat_MiniElf_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"32903b4a-cad2-431c-9500-1259d46fde31","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1c57e353-24bc-42c7-b038-dd01e8071bdd","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_RightAnim/spr_KSW_Player_WaddleDee_Hat_MiniElf_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"2c3332f0-11f6-49e1-8e32-fffdf34e3bcd","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a5e20fe6-b5af-457b-a79a-3a8efa73bf21","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_RightAnim/spr_KSW_Player_WaddleDee_Hat_MiniElf_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"aa467320-f1b2-49c9-a039-1723046cf34e","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

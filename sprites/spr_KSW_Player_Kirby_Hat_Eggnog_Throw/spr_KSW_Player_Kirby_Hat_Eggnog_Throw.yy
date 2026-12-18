@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Kirby_Hat_Eggnog_Throw",
   "bboxMode":0,
-  "bbox_bottom":47,
-  "bbox_left":5,
-  "bbox_right":27,
-  "bbox_top":29,
+  "bbox_bottom":37,
+  "bbox_left":3,
+  "bbox_right":23,
+  "bbox_top":18,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,21 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f48d8139-e6b0-45bb-9be1-8c16fda71b3a","name":"f48d8139-e6b0-45bb-9be1-8c16fda71b3a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"23cb4b0b-5cec-4cb1-a3aa-0ad3849caaf1","name":"23cb4b0b-5cec-4cb1-a3aa-0ad3849caaf1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ecc74cdd-944d-43f5-a028-bba4b3cc3a92","name":"ecc74cdd-944d-43f5-a028-bba4b3cc3a92","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0b808d6b-b0a9-4283-8870-f2af0cbbda45","name":"0b808d6b-b0a9-4283-8870-f2af0cbbda45","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"19b68d9b-ea37-470b-8fa0-34353c0265cf","name":"19b68d9b-ea37-470b-8fa0-34353c0265cf","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6c7aa8e9-e292-499c-a310-827742ce7f70","name":"6c7aa8e9-e292-499c-a310-827742ce7f70","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f36a813e-a4e9-4b9a-9f27-66ba9fc17199","name":"f36a813e-a4e9-4b9a-9f27-66ba9fc17199","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"aefd3fd2-9d26-46f8-96cb-08b6d5db4eb2","name":"aefd3fd2-9d26-46f8-96cb-08b6d5db4eb2","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":49,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","blendMode":0,"displayName":"default","isLocked":false,"name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"8b3488b0-63c4-450c-bba6-23b3bb1e890a","blendMode":0,"displayName":"default","isLocked":false,"name":"8b3488b0-63c4-450c-bba6-23b3bb1e890a","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Kirby_Hat_Eggnog_Throw",
   "nineSlice":null,
@@ -54,7 +61,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":8.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +81,29 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Throw/spr_KSW_Player_Kirby_Hat_Eggnog_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"dc32dee9-d07d-4fb1-8bcb-908e1a3a05d6","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f48d8139-e6b0-45bb-9be1-8c16fda71b3a","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Throw/spr_KSW_Player_Kirby_Hat_Eggnog_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"622dd1d2-dee7-4ae1-8230-67a8960d2fe0","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"23cb4b0b-5cec-4cb1-a3aa-0ad3849caaf1","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Throw/spr_KSW_Player_Kirby_Hat_Eggnog_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"48e2d2fb-890e-4cfd-b57f-f02d45810482","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ecc74cdd-944d-43f5-a028-bba4b3cc3a92","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Throw/spr_KSW_Player_Kirby_Hat_Eggnog_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b07b30f0-6cab-4215-8582-1b5c2d306898","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0b808d6b-b0a9-4283-8870-f2af0cbbda45","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Throw/spr_KSW_Player_Kirby_Hat_Eggnog_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"65e41a08-2c02-467d-b51b-0e3d94101e97","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"19b68d9b-ea37-470b-8fa0-34353c0265cf","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Throw/spr_KSW_Player_Kirby_Hat_Eggnog_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"c600f8a1-eace-45ff-bfae-55da898e2699","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6c7aa8e9-e292-499c-a310-827742ce7f70","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Throw/spr_KSW_Player_Kirby_Hat_Eggnog_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"aaae7b7a-db81-4e8f-bf44-f9d28a0a130b","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f36a813e-a4e9-4b9a-9f27-66ba9fc17199","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Throw/spr_KSW_Player_Kirby_Hat_Eggnog_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"52e17e3d-de43-4020-b642-0bea39a661c8","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"aefd3fd2-9d26-46f8-96cb-08b6d5db4eb2","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Throw/spr_KSW_Player_Kirby_Hat_Eggnog_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"1c0995ec-03e7-4e67-b51d-bebffa5838b2","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

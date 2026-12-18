@@ -13,14 +13,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"541d94a3-7173-432a-847f-b7d2fe315ac5","name":"541d94a3-7173-432a-847f-b7d2fe315ac5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"3e725d41-a8ce-45d3-ae70-73ce77514fc7","name":"3e725d41-a8ce-45d3-ae70-73ce77514fc7","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":63,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"9510cd7f-2b8c-45b3-aaf6-db338b1813f0","blendMode":0,"displayName":"default","isLocked":false,"name":"9510cd7f-2b8c-45b3-aaf6-db338b1813f0","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"7dc08f5b-da1e-4b52-b6c0-d5e09d1c70e2","blendMode":0,"displayName":"default","isLocked":false,"name":"7dc08f5b-da1e-4b52-b6c0-d5e09d1c70e2","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Susie_Hat_Samus_Left",
   "nineSlice":null,
@@ -70,8 +70,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"541d94a3-7173-432a-847f-b7d2fe315ac5","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Left/spr_KSW_Player_Susie_Hat_Samus_Left.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"2ab2921d-fc7a-41ce-bc81-10f318770c86","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3e725d41-a8ce-45d3-ae70-73ce77514fc7","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Left/spr_KSW_Player_Susie_Hat_Samus_Left.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3d5b0005-d824-49d4-8e67-7d22dfe13bdd","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

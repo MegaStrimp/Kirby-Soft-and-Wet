@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_WaddleDee_Hat_Beanie_UpAnim",
   "bboxMode":0,
-  "bbox_bottom":45,
-  "bbox_left":8,
-  "bbox_right":27,
-  "bbox_top":29,
+  "bbox_bottom":41,
+  "bbox_left":9,
+  "bbox_right":32,
+  "bbox_top":19,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1d49bc15-de83-41f8-92c4-86e7a782d946","name":"1d49bc15-de83-41f8-92c4-86e7a782d946","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"260adc51-70ba-4c17-8255-a5474c632d13","name":"260adc51-70ba-4c17-8255-a5474c632d13","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"aa5df8c6-4f22-46e1-aa49-bde93d660ce9","name":"aa5df8c6-4f22-46e1-aa49-bde93d660ce9","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":48,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"985a533d-d2f9-4833-85dd-0cec39042f48","blendMode":0,"displayName":"default","isLocked":false,"name":"985a533d-d2f9-4833-85dd-0cec39042f48","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"764fc80e-320c-4f7b-a0ee-7ccbbe2c7e19","blendMode":0,"displayName":"default","isLocked":false,"name":"764fc80e-320c-4f7b-a0ee-7ccbbe2c7e19","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_WaddleDee_Hat_Beanie_UpAnim",
   "nineSlice":null,
@@ -54,7 +56,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":3.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +76,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_UpAnim/spr_KSW_Player_WaddleDee_Hat_Beanie_UpAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"f274b8e8-6e04-42eb-88db-232413253475","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1d49bc15-de83-41f8-92c4-86e7a782d946","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_UpAnim/spr_KSW_Player_WaddleDee_Hat_Beanie_UpAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"371ee8bd-e02d-4dca-8f47-70efb66b7fe5","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"260adc51-70ba-4c17-8255-a5474c632d13","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_UpAnim/spr_KSW_Player_WaddleDee_Hat_Beanie_UpAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"5a7b1e4e-ba7a-4beb-9d66-d9f55f22a911","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"aa5df8c6-4f22-46e1-aa49-bde93d660ce9","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_UpAnim/spr_KSW_Player_WaddleDee_Hat_Beanie_UpAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"2b4d634b-3a65-41bf-a5d3-e444e25016ec","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

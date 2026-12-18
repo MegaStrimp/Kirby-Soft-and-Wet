@@ -13,16 +13,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"c8c5edeb-a49a-4b66-9b78-1374b24a96a5","name":"c8c5edeb-a49a-4b66-9b78-1374b24a96a5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"7371811a-ea52-4f64-ad9c-93d37738ba3c","name":"7371811a-ea52-4f64-ad9c-93d37738ba3c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"434119a0-2363-4ea6-ace4-801d9d87d354","name":"434119a0-2363-4ea6-ace4-801d9d87d354","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"9ffa5af9-3823-4ac3-83d3-67467e39c4d9","name":"9ffa5af9-3823-4ac3-83d3-67467e39c4d9","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"796f249b-6474-4af9-933f-dcb56057b6b3","name":"796f249b-6474-4af9-933f-dcb56057b6b3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"18fc381d-d6b3-4e5a-b073-2d28ac4f9ea8","name":"18fc381d-d6b3-4e5a-b073-2d28ac4f9ea8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":63,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"22fe7827-f899-4db9-af50-f2e74f4ccdbc","blendMode":0,"displayName":"default","isLocked":false,"name":"22fe7827-f899-4db9-af50-f2e74f4ccdbc","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"cb801285-6892-4767-8e27-d8e6c2ac8309","blendMode":0,"displayName":"default","isLocked":false,"name":"cb801285-6892-4767-8e27-d8e6c2ac8309","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Susie_Hat_Samus_LeftAnim",
   "nineSlice":null,
@@ -72,14 +72,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c8c5edeb-a49a-4b66-9b78-1374b24a96a5","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_LeftAnim/spr_KSW_Player_Susie_Hat_Samus_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"4e1e7062-e7a9-4037-bb2d-4679ccd6d845","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9ffa5af9-3823-4ac3-83d3-67467e39c4d9","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_LeftAnim/spr_KSW_Player_Susie_Hat_Samus_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e5e9ceb2-af70-44cf-a7a9-58ff6370aa2f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7371811a-ea52-4f64-ad9c-93d37738ba3c","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_LeftAnim/spr_KSW_Player_Susie_Hat_Samus_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"ba21ee66-f305-4424-a787-ef24e8c6986c","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"796f249b-6474-4af9-933f-dcb56057b6b3","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_LeftAnim/spr_KSW_Player_Susie_Hat_Samus_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"391caad8-c415-42fe-8655-a3eca9f785b8","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"434119a0-2363-4ea6-ace4-801d9d87d354","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_LeftAnim/spr_KSW_Player_Susie_Hat_Samus_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"a12b2ca4-51b1-4b87-b7d3-f962e2d1fe3f","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"18fc381d-d6b3-4e5a-b073-2d28ac4f9ea8","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_LeftAnim/spr_KSW_Player_Susie_Hat_Samus_LeftAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"1ccc8ad2-a2fb-4d2a-bd42-8e14feae18aa","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

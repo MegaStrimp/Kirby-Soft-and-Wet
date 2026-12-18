@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Gooey_Hat_Mistletoe_RightAnim",
   "bboxMode":0,
-  "bbox_bottom":30,
-  "bbox_left":13,
+  "bbox_bottom":24,
+  "bbox_left":19,
   "bbox_right":34,
-  "bbox_top":15,
+  "bbox_top":13,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"b57488ad-358a-4111-86cc-e3c7dccc1453","name":"b57488ad-358a-4111-86cc-e3c7dccc1453","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6497232e-49b4-4b32-8541-7a2c335dce8d","name":"6497232e-49b4-4b32-8541-7a2c335dce8d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"b45094d3-ee35-478c-b48b-b948f363a5d3","name":"b45094d3-ee35-478c-b48b-b948f363a5d3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":32,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"fcc15515-6746-4ce2-85a8-dceea70edc81","blendMode":0,"displayName":"default","isLocked":false,"name":"fcc15515-6746-4ce2-85a8-dceea70edc81","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"7b8e6a5e-19a1-4fd4-88c7-d4ddf440f190","blendMode":0,"displayName":"default","isLocked":false,"name":"7b8e6a5e-19a1-4fd4-88c7-d4ddf440f190","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Gooey_Hat_Mistletoe_RightAnim",
   "nineSlice":null,
@@ -54,7 +56,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":3.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -76,8 +78,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_RightAnim/spr_KSW_Player_Gooey_Hat_Mistletoe_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"d2e65ba0-a4c0-4660-9ed1-b8196198bc7a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b57488ad-358a-4111-86cc-e3c7dccc1453","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_RightAnim/spr_KSW_Player_Gooey_Hat_Mistletoe_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"428f3f77-77cd-42e9-9a7e-0c0b4160b97e","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6497232e-49b4-4b32-8541-7a2c335dce8d","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_RightAnim/spr_KSW_Player_Gooey_Hat_Mistletoe_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"469a7781-e9fa-42a4-af8a-e35d0703ea78","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b45094d3-ee35-478c-b48b-b948f363a5d3","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_RightAnim/spr_KSW_Player_Gooey_Hat_Mistletoe_RightAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d7986693-2d09-4023-88c2-8d4e42df1cab","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

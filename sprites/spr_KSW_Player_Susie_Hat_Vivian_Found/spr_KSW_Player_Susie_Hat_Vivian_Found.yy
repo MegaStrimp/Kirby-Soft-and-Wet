@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Susie_Hat_Vivian_Found",
   "bboxMode":0,
-  "bbox_bottom":47,
-  "bbox_left":11,
-  "bbox_right":38,
-  "bbox_top":25,
+  "bbox_bottom":40,
+  "bbox_left":12,
+  "bbox_right":40,
+  "bbox_top":20,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,15 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"7af13aa8-550a-4abd-ad5b-55268d082526","name":"7af13aa8-550a-4abd-ad5b-55268d082526","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f405ad69-ad54-4ee9-9da1-1f0ddad2adde","name":"f405ad69-ad54-4ee9-9da1-1f0ddad2adde","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"9f34e007-4dd0-4c57-8301-321d93ba358a","name":"9f34e007-4dd0-4c57-8301-321d93ba358a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":63,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"8a86f928-12aa-4f61-9eb3-02cd241ebc88","blendMode":0,"displayName":"default","isLocked":false,"name":"8a86f928-12aa-4f61-9eb3-02cd241ebc88","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"b68f18e1-89c9-4912-a229-ef76f617f60f","blendMode":0,"displayName":"default","isLocked":false,"name":"b68f18e1-89c9-4912-a229-ef76f617f60f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Susie_Hat_Vivian_Found",
   "nineSlice":null,
@@ -54,7 +55,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":2.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +75,11 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7af13aa8-550a-4abd-ad5b-55268d082526","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Found/spr_KSW_Player_Susie_Hat_Vivian_Found.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"162cd016-05b1-4dcb-b041-6fff1a589b7f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f405ad69-ad54-4ee9-9da1-1f0ddad2adde","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Found/spr_KSW_Player_Susie_Hat_Vivian_Found.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"4ee4ddb7-24c5-46b5-90cf-c97811f40dcf","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9f34e007-4dd0-4c57-8301-321d93ba358a","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Found/spr_KSW_Player_Susie_Hat_Vivian_Found.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"c4b0aa3d-77ed-4162-97ff-32e266b3c29a","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

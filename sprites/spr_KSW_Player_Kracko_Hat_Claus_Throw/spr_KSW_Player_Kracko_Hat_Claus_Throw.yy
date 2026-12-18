@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Kracko_Hat_Claus_Throw",
   "bboxMode":0,
-  "bbox_bottom":83,
-  "bbox_left":7,
-  "bbox_right":86,
-  "bbox_top":20,
+  "bbox_bottom":88,
+  "bbox_left":9,
+  "bbox_right":85,
+  "bbox_top":9,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,18 +17,21 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"2ba63203-499c-4de0-81cf-043edde4a870","name":"2ba63203-499c-4de0-81cf-043edde4a870","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"de9cdb11-8ac0-4e8f-b8aa-34e21f04ec1e","name":"de9cdb11-8ac0-4e8f-b8aa-34e21f04ec1e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"56834146-6a4a-49ff-9a1b-2a72a99099a0","name":"56834146-6a4a-49ff-9a1b-2a72a99099a0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"4340d70b-43e4-4ca9-be1d-1587cf26e78d","name":"4340d70b-43e4-4ca9-be1d-1587cf26e78d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"15bb5c92-cc92-4911-8e4c-a555c42b8652","name":"15bb5c92-cc92-4911-8e4c-a555c42b8652","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"23c59917-d5ab-4137-bc98-5770f3df1cfc","name":"23c59917-d5ab-4137-bc98-5770f3df1cfc","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"dafe6dc6-0acf-4eda-a140-65f0d8d50a1d","name":"dafe6dc6-0acf-4eda-a140-65f0d8d50a1d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"c565d5c8-393f-4996-989f-357ec8580473","name":"c565d5c8-393f-4996-989f-357ec8580473","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"20ef7529-d500-4c6c-8b83-e821aee5601b","name":"20ef7529-d500-4c6c-8b83-e821aee5601b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"c89a2103-4881-487d-82c4-917e67423a24","name":"c89a2103-4881-487d-82c4-917e67423a24","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"29e3e912-cb81-4431-819c-d88c36451a31","name":"29e3e912-cb81-4431-819c-d88c36451a31","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"a44471de-b20f-4f60-80fc-5ee3677228b8","name":"a44471de-b20f-4f60-80fc-5ee3677228b8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"17de9f5c-7c2e-4438-b4f6-990574aa46b6","name":"17de9f5c-7c2e-4438-b4f6-990574aa46b6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":89,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"ce9b3c34-28da-4138-a40b-9d064b76b941","blendMode":0,"displayName":"default","isLocked":false,"name":"ce9b3c34-28da-4138-a40b-9d064b76b941","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"c544c5cd-b4e1-4350-b9d6-28e5b063c634","blendMode":0,"displayName":"default","isLocked":false,"name":"c544c5cd-b4e1-4350-b9d6-28e5b063c634","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Kracko_Hat_Claus_Throw",
   "nineSlice":null,
@@ -58,7 +61,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":5.0,
+    "length":8.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -78,20 +81,29 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2ba63203-499c-4de0-81cf-043edde4a870","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"20af6b60-f83f-433c-ba94-bef71f36f44c","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"23c59917-d5ab-4137-bc98-5770f3df1cfc","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"02b8e34d-8ec5-4ca5-9403-62f0dbdbc8ab","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"de9cdb11-8ac0-4e8f-b8aa-34e21f04ec1e","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"4e5216e2-2e78-4b8f-a289-9828f9253fc3","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"dafe6dc6-0acf-4eda-a140-65f0d8d50a1d","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"4b4e3751-bf90-4d25-9f1f-228b5220f44e","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"56834146-6a4a-49ff-9a1b-2a72a99099a0","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"2c351ca9-0d25-4c18-a4c0-35674f3216dd","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c565d5c8-393f-4996-989f-357ec8580473","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b56f217e-445a-4af5-9fb6-bb7b2fd9a2f3","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4340d70b-43e4-4ca9-be1d-1587cf26e78d","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"1aace45c-ff32-4930-9888-00cc914c2af5","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"20ef7529-d500-4c6c-8b83-e821aee5601b","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3271dfe3-07b7-43cc-a4bd-00a62fea756d","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"15bb5c92-cc92-4911-8e4c-a555c42b8652","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"ae906edc-d310-46f5-9758-e4e279a45f91","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c89a2103-4881-487d-82c4-917e67423a24","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"48f99216-7fe2-4471-89d4-15a68f6ee1a4","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"29e3e912-cb81-4431-819c-d88c36451a31","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"189ced74-0b49-4c38-9e4a-5d0b1a9488ec","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a44471de-b20f-4f60-80fc-5ee3677228b8","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3296715e-4f20-4ee8-af36-bf88e69b7a99","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"17de9f5c-7c2e-4438-b4f6-990574aa46b6","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_Throw/spr_KSW_Player_Kracko_Hat_Claus_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8fbfd5f9-de44-44c8-95ea-6f8bcbc8cd46","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

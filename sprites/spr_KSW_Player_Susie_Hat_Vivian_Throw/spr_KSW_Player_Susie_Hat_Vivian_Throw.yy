@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Susie_Hat_Vivian_Throw",
   "bboxMode":0,
-  "bbox_bottom":47,
-  "bbox_left":11,
-  "bbox_right":38,
-  "bbox_top":25,
+  "bbox_bottom":41,
+  "bbox_left":12,
+  "bbox_right":40,
+  "bbox_top":20,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,21 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"7af13aa8-550a-4abd-ad5b-55268d082526","name":"7af13aa8-550a-4abd-ad5b-55268d082526","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"76a7c72d-ea95-4fc5-aa93-f21763ba3fc6","name":"76a7c72d-ea95-4fc5-aa93-f21763ba3fc6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"bfc8fa88-8191-47f5-b6dd-cd4e1397abd6","name":"bfc8fa88-8191-47f5-b6dd-cd4e1397abd6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e8c99d58-6c4e-43d8-bac6-03a7093cffa7","name":"e8c99d58-6c4e-43d8-bac6-03a7093cffa7","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"959be9e6-b139-4f8a-b594-abc0a18d85f2","name":"959be9e6-b139-4f8a-b594-abc0a18d85f2","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7e567c80-7499-4547-a8e3-9e5898e6e121","name":"7e567c80-7499-4547-a8e3-9e5898e6e121","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"4b133eed-e850-46c7-8715-60514d28f1ce","name":"4b133eed-e850-46c7-8715-60514d28f1ce","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"c7224514-98e8-4213-9867-47f14f0b1382","name":"c7224514-98e8-4213-9867-47f14f0b1382","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"cfcc3537-b1a5-4f29-a6f8-de9713e75609","name":"cfcc3537-b1a5-4f29-a6f8-de9713e75609","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":63,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"8a86f928-12aa-4f61-9eb3-02cd241ebc88","blendMode":0,"displayName":"default","isLocked":false,"name":"8a86f928-12aa-4f61-9eb3-02cd241ebc88","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"70bf5bdf-99c2-4af4-a376-bb061856b3d0","blendMode":0,"displayName":"default","isLocked":false,"name":"70bf5bdf-99c2-4af4-a376-bb061856b3d0","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Susie_Hat_Vivian_Throw",
   "nineSlice":null,
@@ -54,7 +61,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":8.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +81,29 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7af13aa8-550a-4abd-ad5b-55268d082526","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Throw/spr_KSW_Player_Susie_Hat_Vivian_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"162cd016-05b1-4dcb-b041-6fff1a589b7f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"76a7c72d-ea95-4fc5-aa93-f21763ba3fc6","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Throw/spr_KSW_Player_Susie_Hat_Vivian_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d7543a84-e49c-44b3-b39c-4d13b060c411","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"bfc8fa88-8191-47f5-b6dd-cd4e1397abd6","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Throw/spr_KSW_Player_Susie_Hat_Vivian_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"51332a11-32ba-43a5-9288-4309b2e251e4","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e8c99d58-6c4e-43d8-bac6-03a7093cffa7","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Throw/spr_KSW_Player_Susie_Hat_Vivian_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"c294345d-009d-4d89-ba1e-09aa15631093","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"959be9e6-b139-4f8a-b594-abc0a18d85f2","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Throw/spr_KSW_Player_Susie_Hat_Vivian_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e83d6285-9537-42c7-b0bd-e7af9b351b20","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7e567c80-7499-4547-a8e3-9e5898e6e121","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Throw/spr_KSW_Player_Susie_Hat_Vivian_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8ef0aac3-5411-4e0a-b9b2-236a6a9facc0","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4b133eed-e850-46c7-8715-60514d28f1ce","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Throw/spr_KSW_Player_Susie_Hat_Vivian_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8ee4959e-4e5c-4009-b631-d7fafbae6e5d","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c7224514-98e8-4213-9867-47f14f0b1382","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Throw/spr_KSW_Player_Susie_Hat_Vivian_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b8c83ff7-cab1-465b-8e1f-1f222e46bc30","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cfcc3537-b1a5-4f29-a6f8-de9713e75609","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Throw/spr_KSW_Player_Susie_Hat_Vivian_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"aba2e9e6-4dd3-4451-9e20-1ecaf36607b0","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

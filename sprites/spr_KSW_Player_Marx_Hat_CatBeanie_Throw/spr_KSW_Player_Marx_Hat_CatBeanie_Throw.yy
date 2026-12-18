@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Marx_Hat_CatBeanie_Throw",
   "bboxMode":0,
-  "bbox_bottom":43,
-  "bbox_left":18,
-  "bbox_right":38,
-  "bbox_top":21,
+  "bbox_bottom":35,
+  "bbox_left":14,
+  "bbox_right":40,
+  "bbox_top":15,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,20 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"574c261c-f49b-4aa0-97cf-5bbf908e7198","name":"574c261c-f49b-4aa0-97cf-5bbf908e7198","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"066ce487-e4c9-4bb4-a06f-224596372dca","name":"066ce487-e4c9-4bb4-a06f-224596372dca","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"755eaa0f-7c8b-4fba-9ba8-b38f672b8f74","name":"755eaa0f-7c8b-4fba-9ba8-b38f672b8f74","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"cf635dd8-434f-400a-aded-ad82e604b3fb","name":"cf635dd8-434f-400a-aded-ad82e604b3fb","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"4d95bcfb-3c25-41e5-9471-146588def6ae","name":"4d95bcfb-3c25-41e5-9471-146588def6ae","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1a8c57b6-5e90-40b8-bed8-a8d21834c8b4","name":"1a8c57b6-5e90-40b8-bed8-a8d21834c8b4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"b872df37-98e6-4968-9c33-6ab94170aad5","name":"b872df37-98e6-4968-9c33-6ab94170aad5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"5cd3c16f-6861-4c6b-b620-3c208e133114","name":"5cd3c16f-6861-4c6b-b620-3c208e133114","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":49,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"8bd66ddc-f856-48af-ab57-2dcb6f7c1a5e","blendMode":0,"displayName":"default","isLocked":false,"name":"8bd66ddc-f856-48af-ab57-2dcb6f7c1a5e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"167d2d83-4030-4d2c-81bf-07d623014e09","blendMode":0,"displayName":"default","isLocked":false,"name":"167d2d83-4030-4d2c-81bf-07d623014e09","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Marx_Hat_CatBeanie_Throw",
   "nineSlice":null,
@@ -54,7 +60,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":7.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +80,26 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"574c261c-f49b-4aa0-97cf-5bbf908e7198","path":"sprites/spr_KSW_Player_Marx_Hat_CatBeanie_Throw/spr_KSW_Player_Marx_Hat_CatBeanie_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"3ea3789d-a411-4168-a9e1-e20a4c3d6e72","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"066ce487-e4c9-4bb4-a06f-224596372dca","path":"sprites/spr_KSW_Player_Marx_Hat_CatBeanie_Throw/spr_KSW_Player_Marx_Hat_CatBeanie_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"aee2bc98-de2d-4756-a68a-1951e0fcfacc","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"755eaa0f-7c8b-4fba-9ba8-b38f672b8f74","path":"sprites/spr_KSW_Player_Marx_Hat_CatBeanie_Throw/spr_KSW_Player_Marx_Hat_CatBeanie_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"34195bc9-8a8d-4949-a609-b7cd4ab4e1d8","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cf635dd8-434f-400a-aded-ad82e604b3fb","path":"sprites/spr_KSW_Player_Marx_Hat_CatBeanie_Throw/spr_KSW_Player_Marx_Hat_CatBeanie_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b9d8bcda-6b18-4f1e-993d-669e2761a58c","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4d95bcfb-3c25-41e5-9471-146588def6ae","path":"sprites/spr_KSW_Player_Marx_Hat_CatBeanie_Throw/spr_KSW_Player_Marx_Hat_CatBeanie_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"574b6a81-c133-4f31-b39c-8cfe89b0f883","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1a8c57b6-5e90-40b8-bed8-a8d21834c8b4","path":"sprites/spr_KSW_Player_Marx_Hat_CatBeanie_Throw/spr_KSW_Player_Marx_Hat_CatBeanie_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"02365e1e-7655-42fe-8af0-f25214d2782a","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b872df37-98e6-4968-9c33-6ab94170aad5","path":"sprites/spr_KSW_Player_Marx_Hat_CatBeanie_Throw/spr_KSW_Player_Marx_Hat_CatBeanie_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"1e7dbdd0-cb7f-4901-97f1-47c7ba2597fa","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5cd3c16f-6861-4c6b-b620-3c208e133114","path":"sprites/spr_KSW_Player_Marx_Hat_CatBeanie_Throw/spr_KSW_Player_Marx_Hat_CatBeanie_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e705bbf9-987e-49a7-af97-b39309c31fa2","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

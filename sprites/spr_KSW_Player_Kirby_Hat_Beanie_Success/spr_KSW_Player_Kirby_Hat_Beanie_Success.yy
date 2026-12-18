@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Kirby_Hat_Beanie_Success",
   "bboxMode":0,
-  "bbox_bottom":47,
-  "bbox_left":5,
-  "bbox_right":27,
-  "bbox_top":29,
+  "bbox_bottom":42,
+  "bbox_left":7,
+  "bbox_right":32,
+  "bbox_top":18,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,23 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0363f960-174e-4718-ba84-73b9b77a414b","name":"0363f960-174e-4718-ba84-73b9b77a414b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7ab053e1-08ff-4535-8970-0ebfa70a3f8a","name":"7ab053e1-08ff-4535-8970-0ebfa70a3f8a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e9faedf8-9e5f-4f3a-8f85-107c455b3dd1","name":"e9faedf8-9e5f-4f3a-8f85-107c455b3dd1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"3554a2aa-abf6-431c-9c85-1e8e35464777","name":"3554a2aa-abf6-431c-9c85-1e8e35464777","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7ee85a82-6b34-4f00-90ec-ca744f7518a1","name":"7ee85a82-6b34-4f00-90ec-ca744f7518a1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"59cb74ea-fc32-4751-99d6-4b14fd73c2ed","name":"59cb74ea-fc32-4751-99d6-4b14fd73c2ed","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0ed9fb3e-7916-481c-9552-4679b2362904","name":"0ed9fb3e-7916-481c-9552-4679b2362904","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"bd481dfa-9ec8-4e21-b576-c660735ad995","name":"bd481dfa-9ec8-4e21-b576-c660735ad995","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e55f12b5-ffaa-4d1c-9cca-5f61554d4277","name":"e55f12b5-ffaa-4d1c-9cca-5f61554d4277","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7ef50aa2-3e8f-4440-b162-b798172e1bdc","name":"7ef50aa2-3e8f-4440-b162-b798172e1bdc","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":49,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","blendMode":0,"displayName":"default","isLocked":false,"name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"c3ac770d-b3e6-4a96-8c4c-e3d166620175","blendMode":0,"displayName":"default","isLocked":false,"name":"c3ac770d-b3e6-4a96-8c4c-e3d166620175","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Kirby_Hat_Beanie_Success",
   "nineSlice":null,
@@ -54,7 +63,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":10.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +83,35 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","path":"sprites/spr_KSW_Player_Kirby_Hat_Beanie_Success/spr_KSW_Player_Kirby_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"dc32dee9-d07d-4fb1-8bcb-908e1a3a05d6","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0363f960-174e-4718-ba84-73b9b77a414b","path":"sprites/spr_KSW_Player_Kirby_Hat_Beanie_Success/spr_KSW_Player_Kirby_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"31c3a61a-5957-46c9-a1e0-57e944c1e448","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7ab053e1-08ff-4535-8970-0ebfa70a3f8a","path":"sprites/spr_KSW_Player_Kirby_Hat_Beanie_Success/spr_KSW_Player_Kirby_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"7b28b7ed-6ae4-4e61-8705-625d75a116b3","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e9faedf8-9e5f-4f3a-8f85-107c455b3dd1","path":"sprites/spr_KSW_Player_Kirby_Hat_Beanie_Success/spr_KSW_Player_Kirby_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"cc8eb551-a729-4ece-821c-d232c6881e16","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3554a2aa-abf6-431c-9c85-1e8e35464777","path":"sprites/spr_KSW_Player_Kirby_Hat_Beanie_Success/spr_KSW_Player_Kirby_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"fc6a7c6d-4258-49ae-a1bc-c672c9d1a172","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7ee85a82-6b34-4f00-90ec-ca744f7518a1","path":"sprites/spr_KSW_Player_Kirby_Hat_Beanie_Success/spr_KSW_Player_Kirby_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b97fffdc-ea3c-4ac8-87a4-7efb54f8ea6d","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"59cb74ea-fc32-4751-99d6-4b14fd73c2ed","path":"sprites/spr_KSW_Player_Kirby_Hat_Beanie_Success/spr_KSW_Player_Kirby_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e40e4992-b143-4bd5-bbde-2a6bfabb8f80","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0ed9fb3e-7916-481c-9552-4679b2362904","path":"sprites/spr_KSW_Player_Kirby_Hat_Beanie_Success/spr_KSW_Player_Kirby_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8d2e4a9a-03e4-4b96-8adb-b62788864d23","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"bd481dfa-9ec8-4e21-b576-c660735ad995","path":"sprites/spr_KSW_Player_Kirby_Hat_Beanie_Success/spr_KSW_Player_Kirby_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"70b2376b-693e-4d80-84e3-e4ec16723f8b","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e55f12b5-ffaa-4d1c-9cca-5f61554d4277","path":"sprites/spr_KSW_Player_Kirby_Hat_Beanie_Success/spr_KSW_Player_Kirby_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3a7ba54e-7364-4638-88ba-02ca0e4b20f7","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7ef50aa2-3e8f-4440-b162-b798172e1bdc","path":"sprites/spr_KSW_Player_Kirby_Hat_Beanie_Success/spr_KSW_Player_Kirby_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"822b8757-bb0c-4d82-a641-cc6b80c5af43","IsCreationKey":false,"Key":9.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success",
   "bboxMode":0,
-  "bbox_bottom":45,
-  "bbox_left":8,
-  "bbox_right":27,
-  "bbox_top":29,
+  "bbox_bottom":40,
+  "bbox_left":1,
+  "bbox_right":35,
+  "bbox_top":21,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,25 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ec25d34c-1a9b-4282-9d7b-1a490a246b09","name":"ec25d34c-1a9b-4282-9d7b-1a490a246b09","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f3f927cd-5218-4f2f-a79a-435ab4fb9709","name":"f3f927cd-5218-4f2f-a79a-435ab4fb9709","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"655ee1c9-aeb2-4c36-9ce8-efdf8dc3e698","name":"655ee1c9-aeb2-4c36-9ce8-efdf8dc3e698","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"dd342e3a-364c-4caa-bdac-50b348c14691","name":"dd342e3a-364c-4caa-bdac-50b348c14691","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"a9c5f77d-6d2f-4afb-a135-7764f2a7cfe3","name":"a9c5f77d-6d2f-4afb-a135-7764f2a7cfe3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"64cbdc46-5c67-4b03-966a-af9abac3e4e3","name":"64cbdc46-5c67-4b03-966a-af9abac3e4e3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"5893350a-4462-4883-a48b-7343ed730eaa","name":"5893350a-4462-4883-a48b-7343ed730eaa","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"a778ac03-012a-4f84-adf1-08bebea2328e","name":"a778ac03-012a-4f84-adf1-08bebea2328e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"624685c3-c2b8-4586-b996-5960dd6cc19f","name":"624685c3-c2b8-4586-b996-5960dd6cc19f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"711d607f-7339-49e8-a7c5-881e666e97d0","name":"711d607f-7339-49e8-a7c5-881e666e97d0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ddfabb13-b0c4-418e-9eda-9a21d0b9d32e","name":"ddfabb13-b0c4-418e-9eda-9a21d0b9d32e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"5d5d813c-9f9a-430e-82c3-33ff658d9fd0","name":"5d5d813c-9f9a-430e-82c3-33ff658d9fd0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":48,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"985a533d-d2f9-4833-85dd-0cec39042f48","blendMode":0,"displayName":"default","isLocked":false,"name":"985a533d-d2f9-4833-85dd-0cec39042f48","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"00b77e82-26d4-4a39-99d6-37cece9c316e","blendMode":0,"displayName":"default","isLocked":false,"name":"00b77e82-26d4-4a39-99d6-37cece9c316e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success",
   "nineSlice":null,
@@ -54,7 +65,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":12.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +85,41 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"f274b8e8-6e04-42eb-88db-232413253475","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ec25d34c-1a9b-4282-9d7b-1a490a246b09","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"a7802fdf-455f-4a7a-b493-ed67a1adfce0","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f3f927cd-5218-4f2f-a79a-435ab4fb9709","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8aaf60d2-c3ed-44f7-8a59-c2bdf7b2b7b9","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"655ee1c9-aeb2-4c36-9ce8-efdf8dc3e698","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"409413e2-3a06-4fa6-b5e2-f65a57752963","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"dd342e3a-364c-4caa-bdac-50b348c14691","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8b7bbff9-069e-4ef2-9b40-edbd42c608ad","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a9c5f77d-6d2f-4afb-a135-7764f2a7cfe3","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"f9a3a43c-b25f-46d3-9938-3c615999f22d","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"64cbdc46-5c67-4b03-966a-af9abac3e4e3","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"67bf421b-2ace-49a2-b2a8-e626a22f51ae","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5893350a-4462-4883-a48b-7343ed730eaa","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"722a6fb7-86ec-42d0-b156-3e44ec297971","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a778ac03-012a-4f84-adf1-08bebea2328e","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6bfd5c11-367f-48c7-b82d-a42c9ba5c52e","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"624685c3-c2b8-4586-b996-5960dd6cc19f","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e5cbfca0-0a68-40ff-8a85-f3100b45e5cf","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"711d607f-7339-49e8-a7c5-881e666e97d0","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"74625f11-3d35-4882-8ce1-9c0863399fdb","IsCreationKey":false,"Key":9.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ddfabb13-b0c4-418e-9eda-9a21d0b9d32e","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"be8da8ad-604f-4f88-9e07-722d3a692e4a","IsCreationKey":false,"Key":10.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5d5d813c-9f9a-430e-82c3-33ff658d9fd0","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success/spr_KSW_Player_WaddleDee_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"29acad90-c665-41d5-a7e2-e66310077a97","IsCreationKey":false,"Key":11.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

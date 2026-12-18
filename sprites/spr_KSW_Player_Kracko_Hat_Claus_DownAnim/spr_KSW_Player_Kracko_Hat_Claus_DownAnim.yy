@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Kracko_Hat_Claus_DownAnim",
   "bboxMode":0,
-  "bbox_bottom":83,
-  "bbox_left":7,
-  "bbox_right":86,
-  "bbox_top":20,
+  "bbox_bottom":88,
+  "bbox_left":9,
+  "bbox_right":85,
+  "bbox_top":9,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,18 +17,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"2ba63203-499c-4de0-81cf-043edde4a870","name":"2ba63203-499c-4de0-81cf-043edde4a870","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"de9cdb11-8ac0-4e8f-b8aa-34e21f04ec1e","name":"de9cdb11-8ac0-4e8f-b8aa-34e21f04ec1e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"56834146-6a4a-49ff-9a1b-2a72a99099a0","name":"56834146-6a4a-49ff-9a1b-2a72a99099a0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"4340d70b-43e4-4ca9-be1d-1587cf26e78d","name":"4340d70b-43e4-4ca9-be1d-1587cf26e78d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"15bb5c92-cc92-4911-8e4c-a555c42b8652","name":"15bb5c92-cc92-4911-8e4c-a555c42b8652","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"876124bd-4c91-4cfb-8ff7-30a2ef62a791","name":"876124bd-4c91-4cfb-8ff7-30a2ef62a791","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"9b5dd758-8dc6-4dbe-aeb9-2a2af67e735b","name":"9b5dd758-8dc6-4dbe-aeb9-2a2af67e735b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"308b43a6-4b28-44fc-9448-ce1f76ad0de2","name":"308b43a6-4b28-44fc-9448-ce1f76ad0de2","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":89,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"ce9b3c34-28da-4138-a40b-9d064b76b941","blendMode":0,"displayName":"default","isLocked":false,"name":"ce9b3c34-28da-4138-a40b-9d064b76b941","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"d9de3a22-4ac7-4484-8267-6b9936b799dd","blendMode":0,"displayName":"default","isLocked":false,"name":"d9de3a22-4ac7-4484-8267-6b9936b799dd","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Kracko_Hat_Claus_DownAnim",
   "nineSlice":null,
@@ -58,7 +56,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":5.0,
+    "length":3.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -78,20 +76,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2ba63203-499c-4de0-81cf-043edde4a870","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_DownAnim/spr_KSW_Player_Kracko_Hat_Claus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"20af6b60-f83f-433c-ba94-bef71f36f44c","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"876124bd-4c91-4cfb-8ff7-30a2ef62a791","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_DownAnim/spr_KSW_Player_Kracko_Hat_Claus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"cf5e0e5f-1654-4386-8add-5f7f5bdf20d6","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"de9cdb11-8ac0-4e8f-b8aa-34e21f04ec1e","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_DownAnim/spr_KSW_Player_Kracko_Hat_Claus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"4e5216e2-2e78-4b8f-a289-9828f9253fc3","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9b5dd758-8dc6-4dbe-aeb9-2a2af67e735b","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_DownAnim/spr_KSW_Player_Kracko_Hat_Claus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"edb7d5cf-d1bf-4327-b3da-ab796fe412a7","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"56834146-6a4a-49ff-9a1b-2a72a99099a0","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_DownAnim/spr_KSW_Player_Kracko_Hat_Claus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"2c351ca9-0d25-4c18-a4c0-35674f3216dd","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4340d70b-43e4-4ca9-be1d-1587cf26e78d","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_DownAnim/spr_KSW_Player_Kracko_Hat_Claus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"1aace45c-ff32-4930-9888-00cc914c2af5","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"15bb5c92-cc92-4911-8e4c-a555c42b8652","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_DownAnim/spr_KSW_Player_Kracko_Hat_Claus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"ae906edc-d310-46f5-9758-e4e279a45f91","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"308b43a6-4b28-44fc-9448-ce1f76ad0de2","path":"sprites/spr_KSW_Player_Kracko_Hat_Claus_DownAnim/spr_KSW_Player_Kracko_Hat_Claus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b1b57d21-5170-4671-b93a-2e8d4c50a66a","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

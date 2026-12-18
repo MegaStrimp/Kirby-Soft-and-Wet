@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw",
   "bboxMode":0,
-  "bbox_bottom":45,
-  "bbox_left":8,
-  "bbox_right":27,
-  "bbox_top":29,
+  "bbox_bottom":36,
+  "bbox_left":4,
+  "bbox_right":23,
+  "bbox_top":20,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,21 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e033eb71-9d18-426a-83d5-049b2b66ee69","name":"e033eb71-9d18-426a-83d5-049b2b66ee69","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"76d3be83-d8b5-4d88-91f8-b7ab50ad547a","name":"76d3be83-d8b5-4d88-91f8-b7ab50ad547a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"4b7b9311-a1ec-4a8c-ba05-1fd7978c99ae","name":"4b7b9311-a1ec-4a8c-ba05-1fd7978c99ae","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"3d26c03c-f26d-40df-89af-dcba57b8bfee","name":"3d26c03c-f26d-40df-89af-dcba57b8bfee","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"8a50e8e0-e478-435a-8240-7443e68fe498","name":"8a50e8e0-e478-435a-8240-7443e68fe498","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"22e8889f-21cb-4e86-b7de-9d8a38612259","name":"22e8889f-21cb-4e86-b7de-9d8a38612259","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"43a5b1ac-3bd8-4e87-8de2-e907046fba67","name":"43a5b1ac-3bd8-4e87-8de2-e907046fba67","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"9a8d9c72-c743-4812-85b4-00013258c55f","name":"9a8d9c72-c743-4812-85b4-00013258c55f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":48,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"985a533d-d2f9-4833-85dd-0cec39042f48","blendMode":0,"displayName":"default","isLocked":false,"name":"985a533d-d2f9-4833-85dd-0cec39042f48","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"2294d177-4ac1-4602-990e-457397ab7882","blendMode":0,"displayName":"default","isLocked":false,"name":"2294d177-4ac1-4602-990e-457397ab7882","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw",
   "nineSlice":null,
@@ -54,7 +61,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":8.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +81,29 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"f274b8e8-6e04-42eb-88db-232413253475","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e033eb71-9d18-426a-83d5-049b2b66ee69","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"c3900055-9ad7-4ce5-bf44-a543cc774c55","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"76d3be83-d8b5-4d88-91f8-b7ab50ad547a","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"837a08c9-8c57-467f-83a2-ed0cb6a89710","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4b7b9311-a1ec-4a8c-ba05-1fd7978c99ae","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"33d2e255-a81f-4f67-bfc5-4fdf9539ea2b","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3d26c03c-f26d-40df-89af-dcba57b8bfee","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"031141a4-7829-4694-854d-6693f7aba81a","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8a50e8e0-e478-435a-8240-7443e68fe498","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"f1d1fd4f-4e2c-4b6a-a17f-4bb63028761c","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"22e8889f-21cb-4e86-b7de-9d8a38612259","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"9c4b4372-c128-4633-9c2b-8539368bf389","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"43a5b1ac-3bd8-4e87-8de2-e907046fba67","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"a63f685a-a6b0-4fac-8448-61f5406d72a0","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9a8d9c72-c743-4812-85b4-00013258c55f","path":"sprites/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw/spr_KSW_Player_WaddleDee_Hat_MiniElf_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6c55e784-e2a6-4f55-a48d-8d9f72a20fbf","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

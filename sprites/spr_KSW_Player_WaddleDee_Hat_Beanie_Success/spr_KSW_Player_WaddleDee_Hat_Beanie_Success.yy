@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_WaddleDee_Hat_Beanie_Success",
   "bboxMode":0,
-  "bbox_bottom":45,
-  "bbox_left":8,
-  "bbox_right":27,
-  "bbox_top":29,
+  "bbox_bottom":42,
+  "bbox_left":3,
+  "bbox_right":35,
+  "bbox_top":19,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,25 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e45cba87-2aa8-439d-94a9-5244f86bebb4","name":"e45cba87-2aa8-439d-94a9-5244f86bebb4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"8c1e7640-e960-4199-889f-07ac28501f36","name":"8c1e7640-e960-4199-889f-07ac28501f36","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7215ba48-d748-4aa3-8771-1b5c186fd5d6","name":"7215ba48-d748-4aa3-8771-1b5c186fd5d6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"451f723d-f691-42d0-b80d-3401af1ca72e","name":"451f723d-f691-42d0-b80d-3401af1ca72e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"e534ad5d-8b2f-46b7-924f-e78aba7cab08","name":"e534ad5d-8b2f-46b7-924f-e78aba7cab08","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f1255e1c-37b4-4498-8cb3-fa92d0c04734","name":"f1255e1c-37b4-4498-8cb3-fa92d0c04734","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"c47a2b4c-ee4d-4e20-a1b6-a24bdfc4f31c","name":"c47a2b4c-ee4d-4e20-a1b6-a24bdfc4f31c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"c83c6439-d6f2-4c53-9ae3-983dd4763b50","name":"c83c6439-d6f2-4c53-9ae3-983dd4763b50","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"36f4fb5b-735e-4593-896d-022d23c1ed71","name":"36f4fb5b-735e-4593-896d-022d23c1ed71","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"17cbc4ee-d1d0-4f88-aa08-30e444a11a60","name":"17cbc4ee-d1d0-4f88-aa08-30e444a11a60","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"51c6bf26-c1a5-4be0-acba-18b1ef8b23aa","name":"51c6bf26-c1a5-4be0-acba-18b1ef8b23aa","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"50b8c9e3-0141-4bc5-996c-5fed9fe9783f","name":"50b8c9e3-0141-4bc5-996c-5fed9fe9783f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":48,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"985a533d-d2f9-4833-85dd-0cec39042f48","blendMode":0,"displayName":"default","isLocked":false,"name":"985a533d-d2f9-4833-85dd-0cec39042f48","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"0ec71667-7473-44e6-8d3a-d714b5c284c0","blendMode":0,"displayName":"default","isLocked":false,"name":"0ec71667-7473-44e6-8d3a-d714b5c284c0","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_WaddleDee_Hat_Beanie_Success",
   "nineSlice":null,
@@ -54,7 +65,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":12.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +85,41 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f60c9a6f-c958-4e40-9f48-e15278e37cd4","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"f274b8e8-6e04-42eb-88db-232413253475","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e45cba87-2aa8-439d-94a9-5244f86bebb4","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"4af1fc22-f06a-4760-a479-4577e9e63a84","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8c1e7640-e960-4199-889f-07ac28501f36","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"843be4a6-814f-4041-b0bc-23b0a3f8f6e2","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7215ba48-d748-4aa3-8771-1b5c186fd5d6","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"69ee7f67-e5df-400f-b94d-54904d099a3b","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"451f723d-f691-42d0-b80d-3401af1ca72e","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"88255201-527d-489f-9833-140059ae90ea","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"e534ad5d-8b2f-46b7-924f-e78aba7cab08","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0adf4970-dc09-47f3-994d-3c47ce43691b","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f1255e1c-37b4-4498-8cb3-fa92d0c04734","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0e28f698-27b9-4752-b946-91ca06cf373e","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c47a2b4c-ee4d-4e20-a1b6-a24bdfc4f31c","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"34578d05-e416-460a-902a-7e7635dcaee9","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c83c6439-d6f2-4c53-9ae3-983dd4763b50","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"69c7ebd5-03de-4058-a559-2855243f2108","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"36f4fb5b-735e-4593-896d-022d23c1ed71","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"93b7b4f2-90fe-4702-9fbd-017315bcf8f1","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"17cbc4ee-d1d0-4f88-aa08-30e444a11a60","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"22c5e39f-014f-4cf1-8c23-3efc5d67a362","IsCreationKey":false,"Key":9.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"51c6bf26-c1a5-4be0-acba-18b1ef8b23aa","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"72358405-3772-4e96-b3ab-95383759c59c","IsCreationKey":false,"Key":10.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"50b8c9e3-0141-4bc5-996c-5fed9fe9783f","path":"sprites/spr_KSW_Player_WaddleDee_Hat_Beanie_Success/spr_KSW_Player_WaddleDee_Hat_Beanie_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"5fc79e31-51de-4f1b-b516-3382b3d20748","IsCreationKey":false,"Key":11.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

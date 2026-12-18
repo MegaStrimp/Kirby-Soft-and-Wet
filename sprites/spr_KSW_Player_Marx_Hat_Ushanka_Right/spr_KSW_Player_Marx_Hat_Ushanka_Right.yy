@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Marx_Hat_Ushanka_Right",
   "bboxMode":0,
-  "bbox_bottom":43,
-  "bbox_left":18,
-  "bbox_right":38,
-  "bbox_top":21,
+  "bbox_bottom":41,
+  "bbox_left":22,
+  "bbox_right":43,
+  "bbox_top":18,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"574c261c-f49b-4aa0-97cf-5bbf908e7198","name":"574c261c-f49b-4aa0-97cf-5bbf908e7198","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"bd975193-ed8f-4431-b6c9-d3ac4221c93b","name":"bd975193-ed8f-4431-b6c9-d3ac4221c93b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":49,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"8bd66ddc-f856-48af-ab57-2dcb6f7c1a5e","blendMode":0,"displayName":"default","isLocked":false,"name":"8bd66ddc-f856-48af-ab57-2dcb6f7c1a5e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"5c3a58c7-4ec0-410e-b9f0-b9dc1b7c4181","blendMode":0,"displayName":"default","isLocked":false,"name":"5c3a58c7-4ec0-410e-b9f0-b9dc1b7c4181","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Marx_Hat_Ushanka_Right",
   "nineSlice":null,
@@ -74,8 +74,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"574c261c-f49b-4aa0-97cf-5bbf908e7198","path":"sprites/spr_KSW_Player_Marx_Hat_Ushanka_Right/spr_KSW_Player_Marx_Hat_Ushanka_Right.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"3ea3789d-a411-4168-a9e1-e20a4c3d6e72","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"bd975193-ed8f-4431-b6c9-d3ac4221c93b","path":"sprites/spr_KSW_Player_Marx_Hat_Ushanka_Right/spr_KSW_Player_Marx_Hat_Ushanka_Right.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"2f773236-e9e5-4fb0-b802-381f96c94ae0","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

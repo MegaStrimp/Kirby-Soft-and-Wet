@@ -13,15 +13,15 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"8cc06c6e-f5fd-411a-9aca-d8834fcf3e8e","name":"8cc06c6e-f5fd-411a-9aca-d8834fcf3e8e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"0025160d-ca3f-4a2f-bea0-234f9dc051b6","name":"0025160d-ca3f-4a2f-bea0-234f9dc051b6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"13822697-fbb3-4ecc-aabc-452529370d16","name":"13822697-fbb3-4ecc-aabc-452529370d16","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"8dc8f4f1-62be-4130-92fd-f75478841ef9","name":"8dc8f4f1-62be-4130-92fd-f75478841ef9","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":63,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"1481e9f1-1a3d-4153-8708-940fde8f5778","blendMode":0,"displayName":"default","isLocked":false,"name":"1481e9f1-1a3d-4153-8708-940fde8f5778","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"b8aa7172-ff32-4792-91dd-c9ecb838e195","blendMode":0,"displayName":"default","isLocked":false,"name":"b8aa7172-ff32-4792-91dd-c9ecb838e195","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Susie_Hat_Samus_Found",
   "nineSlice":null,
@@ -71,11 +71,11 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8cc06c6e-f5fd-411a-9aca-d8834fcf3e8e","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Found/spr_KSW_Player_Susie_Hat_Samus_Found.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"74f611d7-0464-43a0-bfc0-32291b2dc324","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"13822697-fbb3-4ecc-aabc-452529370d16","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Found/spr_KSW_Player_Susie_Hat_Samus_Found.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d4723467-ae42-4168-a480-e61930ce657d","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0025160d-ca3f-4a2f-bea0-234f9dc051b6","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Found/spr_KSW_Player_Susie_Hat_Samus_Found.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"2e7f3fb4-2f96-4aa5-a025-2313a6b6c4ae","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8dc8f4f1-62be-4130-92fd-f75478841ef9","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Found/spr_KSW_Player_Susie_Hat_Samus_Found.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"16f886b9-eb2d-41a4-a980-c6202135afeb","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

@@ -13,14 +13,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"41b66d87-9cbd-4a80-b819-d280c6f4524b","name":"41b66d87-9cbd-4a80-b819-d280c6f4524b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"bcde3a81-4f20-4e8f-8bbc-65dbd507d55b","name":"bcde3a81-4f20-4e8f-8bbc-65dbd507d55b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":63,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"4024cee6-9d40-439c-b243-ce7fd49cb39c","blendMode":0,"displayName":"default","isLocked":false,"name":"4024cee6-9d40-439c-b243-ce7fd49cb39c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"0e1f7acf-23c7-404a-9503-a5457b0e5575","blendMode":0,"displayName":"default","isLocked":false,"name":"0e1f7acf-23c7-404a-9503-a5457b0e5575","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Susie_Hat_Samus_Wait",
   "nineSlice":null,
@@ -70,8 +70,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"41b66d87-9cbd-4a80-b819-d280c6f4524b","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Wait/spr_KSW_Player_Susie_Hat_Samus_Wait.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"60329bcb-ca2e-4be9-b8bd-0ff19cb77380","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"bcde3a81-4f20-4e8f-8bbc-65dbd507d55b","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Wait/spr_KSW_Player_Susie_Hat_Samus_Wait.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"dd2c5f6f-b87d-4c86-8704-90cf02060c95","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

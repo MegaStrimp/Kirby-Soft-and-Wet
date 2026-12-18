@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Kirby_Hat_Earmuffs_Success",
   "bboxMode":0,
-  "bbox_bottom":47,
-  "bbox_left":5,
-  "bbox_right":27,
-  "bbox_top":29,
+  "bbox_bottom":41,
+  "bbox_left":6,
+  "bbox_right":29,
+  "bbox_top":22,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,23 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"fadf0cdc-b09f-447b-aae1-b43cd88a6735","name":"fadf0cdc-b09f-447b-aae1-b43cd88a6735","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"29e306d7-70e0-405f-8817-f312f8a3ae04","name":"29e306d7-70e0-405f-8817-f312f8a3ae04","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"fe85ed4e-0dff-41a3-9171-729d8f24c02f","name":"fe85ed4e-0dff-41a3-9171-729d8f24c02f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"fa27f2a3-2e34-49a3-b180-86e34ed60b90","name":"fa27f2a3-2e34-49a3-b180-86e34ed60b90","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"db4130a8-0f1e-4aeb-b639-86df20c7056a","name":"db4130a8-0f1e-4aeb-b639-86df20c7056a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"8f63be83-17c4-4c50-b158-160a00d4c9c4","name":"8f63be83-17c4-4c50-b158-160a00d4c9c4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"07d8be13-69a4-4d24-ba25-3bf779e49dd3","name":"07d8be13-69a4-4d24-ba25-3bf779e49dd3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"62c09a76-8a1f-43b0-b9d8-aa81282b0ae4","name":"62c09a76-8a1f-43b0-b9d8-aa81282b0ae4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f20c293c-e842-404c-9c61-2c9fc90a8925","name":"f20c293c-e842-404c-9c61-2c9fc90a8925","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1e49d045-30ab-4ddc-b6a3-70875c03f45c","name":"1e49d045-30ab-4ddc-b6a3-70875c03f45c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":49,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","blendMode":0,"displayName":"default","isLocked":false,"name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"c0e79f43-cb14-4f3d-947e-2653ca2c8f7a","blendMode":0,"displayName":"default","isLocked":false,"name":"c0e79f43-cb14-4f3d-947e-2653ca2c8f7a","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Kirby_Hat_Earmuffs_Success",
   "nineSlice":null,
@@ -54,7 +63,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":10.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +83,35 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","path":"sprites/spr_KSW_Player_Kirby_Hat_Earmuffs_Success/spr_KSW_Player_Kirby_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"dc32dee9-d07d-4fb1-8bcb-908e1a3a05d6","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"fadf0cdc-b09f-447b-aae1-b43cd88a6735","path":"sprites/spr_KSW_Player_Kirby_Hat_Earmuffs_Success/spr_KSW_Player_Kirby_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"2df7a330-debf-4d30-96af-aa184f16ed29","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"29e306d7-70e0-405f-8817-f312f8a3ae04","path":"sprites/spr_KSW_Player_Kirby_Hat_Earmuffs_Success/spr_KSW_Player_Kirby_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"c1d53b3f-5235-4abf-a406-dd694fcc579b","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"fe85ed4e-0dff-41a3-9171-729d8f24c02f","path":"sprites/spr_KSW_Player_Kirby_Hat_Earmuffs_Success/spr_KSW_Player_Kirby_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"135eda90-354f-4bfd-af35-6ea43da70069","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"fa27f2a3-2e34-49a3-b180-86e34ed60b90","path":"sprites/spr_KSW_Player_Kirby_Hat_Earmuffs_Success/spr_KSW_Player_Kirby_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"25f2c528-58a9-4e86-974c-a01878685088","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"db4130a8-0f1e-4aeb-b639-86df20c7056a","path":"sprites/spr_KSW_Player_Kirby_Hat_Earmuffs_Success/spr_KSW_Player_Kirby_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b3b95966-07cf-49bf-bcf5-506f0c018001","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8f63be83-17c4-4c50-b158-160a00d4c9c4","path":"sprites/spr_KSW_Player_Kirby_Hat_Earmuffs_Success/spr_KSW_Player_Kirby_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d4294f48-98e6-40c2-9229-8cbc8290797d","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"07d8be13-69a4-4d24-ba25-3bf779e49dd3","path":"sprites/spr_KSW_Player_Kirby_Hat_Earmuffs_Success/spr_KSW_Player_Kirby_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8bbde190-a28d-44c1-a656-ee1e79ea90bf","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"62c09a76-8a1f-43b0-b9d8-aa81282b0ae4","path":"sprites/spr_KSW_Player_Kirby_Hat_Earmuffs_Success/spr_KSW_Player_Kirby_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"8104ba37-dbee-4ef7-932d-22004ccdd012","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f20c293c-e842-404c-9c61-2c9fc90a8925","path":"sprites/spr_KSW_Player_Kirby_Hat_Earmuffs_Success/spr_KSW_Player_Kirby_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3ea395d3-9e9d-440e-b8a3-001e6d779d0d","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1e49d045-30ab-4ddc-b6a3-70875c03f45c","path":"sprites/spr_KSW_Player_Kirby_Hat_Earmuffs_Success/spr_KSW_Player_Kirby_Hat_Earmuffs_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"eba83954-77bb-4067-a331-24c0789a7603","IsCreationKey":false,"Key":9.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

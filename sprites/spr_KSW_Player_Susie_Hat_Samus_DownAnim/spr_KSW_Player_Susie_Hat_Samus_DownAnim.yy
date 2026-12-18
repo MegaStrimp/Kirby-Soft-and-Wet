@@ -13,16 +13,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"1eba5244-50df-44de-a9be-c9cb85339a2b","name":"1eba5244-50df-44de-a9be-c9cb85339a2b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"bfaf3ab7-aec9-4833-960a-1359350ac316","name":"bfaf3ab7-aec9-4833-960a-1359350ac316","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"828cdd86-ee64-42e5-b526-fdae7b5fabfd","name":"828cdd86-ee64-42e5-b526-fdae7b5fabfd","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"53560f11-ea87-4814-a92c-45bdcddf38bc","name":"53560f11-ea87-4814-a92c-45bdcddf38bc","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"b8e1625c-b723-442c-89da-f93d25dd56ab","name":"b8e1625c-b723-442c-89da-f93d25dd56ab","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"42e78e07-bb1a-4752-bcdb-16ba314b7d10","name":"42e78e07-bb1a-4752-bcdb-16ba314b7d10","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":63,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"a49f9a42-c01f-42d7-9cc6-18eba9ca0721","blendMode":0,"displayName":"default","isLocked":false,"name":"a49f9a42-c01f-42d7-9cc6-18eba9ca0721","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"1cd165bb-c305-47b6-9811-8fbaaa06c924","blendMode":0,"displayName":"default","isLocked":false,"name":"1cd165bb-c305-47b6-9811-8fbaaa06c924","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Susie_Hat_Samus_DownAnim",
   "nineSlice":null,
@@ -72,14 +72,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1eba5244-50df-44de-a9be-c9cb85339a2b","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_DownAnim/spr_KSW_Player_Susie_Hat_Samus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"5bce1f92-70aa-49ba-8c86-a176b3ae046a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"53560f11-ea87-4814-a92c-45bdcddf38bc","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_DownAnim/spr_KSW_Player_Susie_Hat_Samus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"f1a3a5ab-2008-4d9c-9f01-89122b9f03b3","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"bfaf3ab7-aec9-4833-960a-1359350ac316","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_DownAnim/spr_KSW_Player_Susie_Hat_Samus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"1bda9f79-1fbc-423f-9c67-a13cf5ac33af","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b8e1625c-b723-442c-89da-f93d25dd56ab","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_DownAnim/spr_KSW_Player_Susie_Hat_Samus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"532a1b5d-803d-4a57-aea2-9a5bfde00f8d","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"828cdd86-ee64-42e5-b526-fdae7b5fabfd","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_DownAnim/spr_KSW_Player_Susie_Hat_Samus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"c29655dc-634a-4c26-b132-15a3a479920c","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"42e78e07-bb1a-4752-bcdb-16ba314b7d10","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_DownAnim/spr_KSW_Player_Susie_Hat_Samus_DownAnim.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6bf683b1-b5c6-4949-9dee-f9b08ecb372d","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

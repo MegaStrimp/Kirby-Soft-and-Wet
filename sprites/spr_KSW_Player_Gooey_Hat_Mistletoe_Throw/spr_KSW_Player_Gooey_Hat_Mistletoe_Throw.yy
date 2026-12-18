@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Gooey_Hat_Mistletoe_Throw",
   "bboxMode":0,
-  "bbox_bottom":30,
-  "bbox_left":13,
-  "bbox_right":34,
-  "bbox_top":15,
+  "bbox_bottom":24,
+  "bbox_left":11,
+  "bbox_right":29,
+  "bbox_top":12,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,21 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"76aa868e-3b4b-46c3-afd2-b46408796ab2","name":"76aa868e-3b4b-46c3-afd2-b46408796ab2","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"a3926b35-bd2e-410f-816a-033e87fda3ca","name":"a3926b35-bd2e-410f-816a-033e87fda3ca","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"3d6532ec-dcc8-4d10-9202-9f7942eba51e","name":"3d6532ec-dcc8-4d10-9202-9f7942eba51e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6eafef25-fbba-4f46-9140-a6ceecef1c47","name":"6eafef25-fbba-4f46-9140-a6ceecef1c47","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"c18aafab-a750-4fdc-8cac-199d98d2ecd5","name":"c18aafab-a750-4fdc-8cac-199d98d2ecd5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"05ee2937-38f2-4184-b04e-8a05e35754ac","name":"05ee2937-38f2-4184-b04e-8a05e35754ac","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"32a4b58a-f7cd-4d97-8cde-788230906f16","name":"32a4b58a-f7cd-4d97-8cde-788230906f16","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"2738fc70-3e76-42cd-a2d9-227d992d0581","name":"2738fc70-3e76-42cd-a2d9-227d992d0581","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":32,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"fcc15515-6746-4ce2-85a8-dceea70edc81","blendMode":0,"displayName":"default","isLocked":false,"name":"fcc15515-6746-4ce2-85a8-dceea70edc81","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"3a26c373-acbc-4b53-9cc5-f606f7ff9a42","blendMode":0,"displayName":"default","isLocked":false,"name":"3a26c373-acbc-4b53-9cc5-f606f7ff9a42","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Gooey_Hat_Mistletoe_Throw",
   "nineSlice":null,
@@ -54,7 +61,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":8.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -76,8 +83,29 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"d2e65ba0-a4c0-4660-9ed1-b8196198bc7a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"76aa868e-3b4b-46c3-afd2-b46408796ab2","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"94a389ad-1833-4be0-8169-4af133322ca1","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a3926b35-bd2e-410f-816a-033e87fda3ca","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"9fb81987-0408-4bf9-97d2-134e1d655410","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3d6532ec-dcc8-4d10-9202-9f7942eba51e","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3bbc195e-dbb3-42d9-8127-9b384d0a14e4","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6eafef25-fbba-4f46-9140-a6ceecef1c47","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3de28a31-5ecf-4ed0-b6bc-a4bee447ac00","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c18aafab-a750-4fdc-8cac-199d98d2ecd5","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"89fcff3b-894f-496a-ba4f-29c9330ec6a9","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"05ee2937-38f2-4184-b04e-8a05e35754ac","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"2d7746db-055a-408b-8bba-bbe2d568420f","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"32a4b58a-f7cd-4d97-8cde-788230906f16","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ae8a6b8f-a7f0-4cbb-a0a1-fc19fd5f0c0b","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2738fc70-3e76-42cd-a2d9-227d992d0581","path":"sprites/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw/spr_KSW_Player_Gooey_Hat_Mistletoe_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6d87b92b-80c5-43c4-8fb8-9091d49bae46","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

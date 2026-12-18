@@ -4,7 +4,7 @@
   "bboxMode":0,
   "bbox_bottom":47,
   "bbox_left":12,
-  "bbox_right":39,
+  "bbox_right":37,
   "bbox_top":25,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -13,14 +13,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"11d1f3b0-e21c-4414-bed5-644d01e8716b","name":"11d1f3b0-e21c-4414-bed5-644d01e8716b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"dff339e6-c57f-4e77-bca9-4d7a9faa88d1","name":"dff339e6-c57f-4e77-bca9-4d7a9faa88d1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":63,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"ff7078bc-f176-4ea0-8171-ea0665d38c29","blendMode":0,"displayName":"default","isLocked":false,"name":"ff7078bc-f176-4ea0-8171-ea0665d38c29","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"25bb0c75-e078-4f9d-8f22-c1392b75aaff","blendMode":0,"displayName":"default","isLocked":false,"name":"25bb0c75-e078-4f9d-8f22-c1392b75aaff","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Susie_Hat_Samus_Failed",
   "nineSlice":null,
@@ -70,8 +70,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"11d1f3b0-e21c-4414-bed5-644d01e8716b","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Failed/spr_KSW_Player_Susie_Hat_Samus_Failed.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"eb35cb2e-813d-435f-9d5d-bb6ac003b238","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"dff339e6-c57f-4e77-bca9-4d7a9faa88d1","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Failed/spr_KSW_Player_Susie_Hat_Samus_Failed.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"7330a1e6-2594-49c2-9f15-41fe50de0c4f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

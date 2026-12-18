@@ -4,8 +4,8 @@
   "bboxMode":0,
   "bbox_bottom":30,
   "bbox_left":13,
-  "bbox_right":34,
-  "bbox_top":15,
+  "bbox_right":32,
+  "bbox_top":8,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,21 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"2e456c43-c785-4b36-bd8c-1e28529e55f4","name":"2e456c43-c785-4b36-bd8c-1e28529e55f4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"48c45104-e1c8-48fb-b4a8-8dd0d89aefc1","name":"48c45104-e1c8-48fb-b4a8-8dd0d89aefc1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"cb4badca-5d82-4f51-98e3-9b0d38cdd8e0","name":"cb4badca-5d82-4f51-98e3-9b0d38cdd8e0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1f0dd507-52f6-45fc-b31d-1d73695ec832","name":"1f0dd507-52f6-45fc-b31d-1d73695ec832","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"cc0fcd45-f515-47dd-bb88-1aae7a4f4e43","name":"cc0fcd45-f515-47dd-bb88-1aae7a4f4e43","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"68ae6085-34d5-4609-964e-799db14f9e92","name":"68ae6085-34d5-4609-964e-799db14f9e92","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"fc7132e3-946f-4521-af9e-df23d2af637d","name":"fc7132e3-946f-4521-af9e-df23d2af637d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7561a025-0b53-43ca-946e-d3ad3a1d20cd","name":"7561a025-0b53-43ca-946e-d3ad3a1d20cd","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":32,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"fcc15515-6746-4ce2-85a8-dceea70edc81","blendMode":0,"displayName":"default","isLocked":false,"name":"fcc15515-6746-4ce2-85a8-dceea70edc81","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"0c6cb093-3c6a-4f6f-bc95-e49e20050213","blendMode":0,"displayName":"default","isLocked":false,"name":"0c6cb093-3c6a-4f6f-bc95-e49e20050213","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Gooey_Hat_Present_Throw",
   "nineSlice":null,
@@ -54,7 +61,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":8.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -76,8 +83,29 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"18f6e59e-65b9-4953-8d2a-fe29db50a58a","path":"sprites/spr_KSW_Player_Gooey_Hat_Present_Throw/spr_KSW_Player_Gooey_Hat_Present_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"d2e65ba0-a4c0-4660-9ed1-b8196198bc7a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2e456c43-c785-4b36-bd8c-1e28529e55f4","path":"sprites/spr_KSW_Player_Gooey_Hat_Present_Throw/spr_KSW_Player_Gooey_Hat_Present_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"71e686b0-cf4d-48a5-a108-898ff043ee59","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"48c45104-e1c8-48fb-b4a8-8dd0d89aefc1","path":"sprites/spr_KSW_Player_Gooey_Hat_Present_Throw/spr_KSW_Player_Gooey_Hat_Present_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6402479d-0c18-47cd-bbcd-0740d60be0cd","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cb4badca-5d82-4f51-98e3-9b0d38cdd8e0","path":"sprites/spr_KSW_Player_Gooey_Hat_Present_Throw/spr_KSW_Player_Gooey_Hat_Present_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d177089e-a780-4450-8725-86b309d8ca02","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1f0dd507-52f6-45fc-b31d-1d73695ec832","path":"sprites/spr_KSW_Player_Gooey_Hat_Present_Throw/spr_KSW_Player_Gooey_Hat_Present_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"37a572e8-27c6-4c50-9308-00be98625d11","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cc0fcd45-f515-47dd-bb88-1aae7a4f4e43","path":"sprites/spr_KSW_Player_Gooey_Hat_Present_Throw/spr_KSW_Player_Gooey_Hat_Present_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"56f16415-5003-4b59-8e27-5ac7a84d81f6","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"68ae6085-34d5-4609-964e-799db14f9e92","path":"sprites/spr_KSW_Player_Gooey_Hat_Present_Throw/spr_KSW_Player_Gooey_Hat_Present_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e6d2d573-9202-4711-ad70-5065db0f02f3","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"fc7132e3-946f-4521-af9e-df23d2af637d","path":"sprites/spr_KSW_Player_Gooey_Hat_Present_Throw/spr_KSW_Player_Gooey_Hat_Present_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0c3e61cf-db69-4696-a8c2-c93b7c597aba","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7561a025-0b53-43ca-946e-d3ad3a1d20cd","path":"sprites/spr_KSW_Player_Gooey_Hat_Present_Throw/spr_KSW_Player_Gooey_Hat_Present_Throw.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"202cd6c7-58c3-495d-8a94-24c94eca6a88","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

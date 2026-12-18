@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Kirby_Hat_Eggnog_Success",
   "bboxMode":0,
-  "bbox_bottom":47,
-  "bbox_left":5,
-  "bbox_right":27,
-  "bbox_top":29,
+  "bbox_bottom":36,
+  "bbox_left":6,
+  "bbox_right":30,
+  "bbox_top":17,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,23 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1f37d6d0-5599-4173-87b0-98ae2c7e85fd","name":"1f37d6d0-5599-4173-87b0-98ae2c7e85fd","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"11b587ab-c425-45ca-96b6-be710eb6146d","name":"11b587ab-c425-45ca-96b6-be710eb6146d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"dacbd424-a8ba-4615-b6ae-34ad437dedb1","name":"dacbd424-a8ba-4615-b6ae-34ad437dedb1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"a8d22fbe-1157-46da-803c-a39ef41ffec0","name":"a8d22fbe-1157-46da-803c-a39ef41ffec0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"9b23d6a2-a7d8-4459-bad3-484aead06d0e","name":"9b23d6a2-a7d8-4459-bad3-484aead06d0e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"4ef7a8a7-efa8-48a2-84e5-b1f527c2afb0","name":"4ef7a8a7-efa8-48a2-84e5-b1f527c2afb0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"bc2ef4b8-f935-45cc-87c7-4a85d0cd1e55","name":"bc2ef4b8-f935-45cc-87c7-4a85d0cd1e55","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"fe88fd92-fde0-42ec-9556-5063337d082a","name":"fe88fd92-fde0-42ec-9556-5063337d082a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"eec494b1-9297-496f-a1f4-77db5d59d24a","name":"eec494b1-9297-496f-a1f4-77db5d59d24a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"fc80a5ec-1d9d-4a95-b755-5e3a99e34d84","name":"fc80a5ec-1d9d-4a95-b755-5e3a99e34d84","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":49,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","blendMode":0,"displayName":"default","isLocked":false,"name":"120dc34a-b7e0-4efe-8fc5-7d4ae323b508","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"04186cab-c612-4421-bc03-d5a923fac15e","blendMode":0,"displayName":"default","isLocked":false,"name":"04186cab-c612-4421-bc03-d5a923fac15e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Kirby_Hat_Eggnog_Success",
   "nineSlice":null,
@@ -54,7 +63,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":10.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +83,35 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"198227c7-3b24-4e11-81e4-1b0fc37dde8d","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Success/spr_KSW_Player_Kirby_Hat_Eggnog_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"dc32dee9-d07d-4fb1-8bcb-908e1a3a05d6","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1f37d6d0-5599-4173-87b0-98ae2c7e85fd","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Success/spr_KSW_Player_Kirby_Hat_Eggnog_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"fc480c01-4c33-4823-91ba-09f26d8be679","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"11b587ab-c425-45ca-96b6-be710eb6146d","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Success/spr_KSW_Player_Kirby_Hat_Eggnog_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0bb812a5-1cb6-44e3-81e1-3629c969411b","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"dacbd424-a8ba-4615-b6ae-34ad437dedb1","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Success/spr_KSW_Player_Kirby_Hat_Eggnog_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0794b3ee-41cc-4e89-add5-c87766c375b3","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a8d22fbe-1157-46da-803c-a39ef41ffec0","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Success/spr_KSW_Player_Kirby_Hat_Eggnog_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e1b15578-d224-4687-bce2-1203f8b56689","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9b23d6a2-a7d8-4459-bad3-484aead06d0e","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Success/spr_KSW_Player_Kirby_Hat_Eggnog_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"bee81029-c596-4b86-9565-c82f73a3a0ef","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4ef7a8a7-efa8-48a2-84e5-b1f527c2afb0","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Success/spr_KSW_Player_Kirby_Hat_Eggnog_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"4b22b90f-531b-477e-baf8-792b0246f309","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"bc2ef4b8-f935-45cc-87c7-4a85d0cd1e55","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Success/spr_KSW_Player_Kirby_Hat_Eggnog_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"7311c2a0-d4f0-413e-adb0-b18438ce1d45","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"fe88fd92-fde0-42ec-9556-5063337d082a","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Success/spr_KSW_Player_Kirby_Hat_Eggnog_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"27a4868e-13f5-4f3e-b4c8-0ceff28f3d93","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"eec494b1-9297-496f-a1f4-77db5d59d24a","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Success/spr_KSW_Player_Kirby_Hat_Eggnog_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"7a230f64-465d-409f-8bda-bb854a79bbe4","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"fc80a5ec-1d9d-4a95-b755-5e3a99e34d84","path":"sprites/spr_KSW_Player_Kirby_Hat_Eggnog_Success/spr_KSW_Player_Kirby_Hat_Eggnog_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"bf0c0bef-1926-4da1-b363-a3962e9aeecb","IsCreationKey":false,"Key":9.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

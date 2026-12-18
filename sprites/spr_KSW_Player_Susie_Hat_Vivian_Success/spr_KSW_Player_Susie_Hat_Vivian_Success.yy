@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Susie_Hat_Vivian_Success",
   "bboxMode":0,
-  "bbox_bottom":47,
-  "bbox_left":11,
-  "bbox_right":38,
-  "bbox_top":25,
+  "bbox_bottom":33,
+  "bbox_left":9,
+  "bbox_right":41,
+  "bbox_top":11,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,25 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"7af13aa8-550a-4abd-ad5b-55268d082526","name":"7af13aa8-550a-4abd-ad5b-55268d082526","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"89f255b7-b88e-44e1-91a5-fd39e581300f","name":"89f255b7-b88e-44e1-91a5-fd39e581300f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f790fa2e-c02f-434f-8f99-b8c025373de3","name":"f790fa2e-c02f-434f-8f99-b8c025373de3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"3f6dc074-d713-4aa3-bce0-8aeca8a5b570","name":"3f6dc074-d713-4aa3-bce0-8aeca8a5b570","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6cb3c66d-6a22-4d02-b875-48e58efd12ab","name":"6cb3c66d-6a22-4d02-b875-48e58efd12ab","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"7fdd69bb-f221-47e8-b9d9-3e538b0716ef","name":"7fdd69bb-f221-47e8-b9d9-3e538b0716ef","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"019fa58b-bc81-4c49-bdc0-bad1b40d0fb6","name":"019fa58b-bc81-4c49-bdc0-bad1b40d0fb6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"65baf04a-9e6c-4d6d-9580-3daa726bcad3","name":"65baf04a-9e6c-4d6d-9580-3daa726bcad3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0d91df5a-5026-4969-8e1a-a6422a420678","name":"0d91df5a-5026-4969-8e1a-a6422a420678","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"dff3da5f-a793-4d24-8c60-b675d44d6797","name":"dff3da5f-a793-4d24-8c60-b675d44d6797","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"efa1d5d0-c831-454b-8f70-b2afef4db023","name":"efa1d5d0-c831-454b-8f70-b2afef4db023","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"cdc113f7-a8b1-48b5-9804-12d079825d3c","name":"cdc113f7-a8b1-48b5-9804-12d079825d3c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f1868c66-5049-4195-bb58-f5c567779523","name":"f1868c66-5049-4195-bb58-f5c567779523","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":63,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"8a86f928-12aa-4f61-9eb3-02cd241ebc88","blendMode":0,"displayName":"default","isLocked":false,"name":"8a86f928-12aa-4f61-9eb3-02cd241ebc88","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"4ae9a289-fb53-44ff-a1f7-9b3c89c7e8ed","blendMode":0,"displayName":"default","isLocked":false,"name":"4ae9a289-fb53-44ff-a1f7-9b3c89c7e8ed","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Susie_Hat_Vivian_Success",
   "nineSlice":null,
@@ -54,7 +65,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":12.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +85,41 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7af13aa8-550a-4abd-ad5b-55268d082526","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"162cd016-05b1-4dcb-b041-6fff1a589b7f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"89f255b7-b88e-44e1-91a5-fd39e581300f","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0527e335-73c5-4a09-b5a6-c633f0bd9531","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f790fa2e-c02f-434f-8f99-b8c025373de3","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3e163391-eea0-4bc9-9d58-03e48116f697","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"3f6dc074-d713-4aa3-bce0-8aeca8a5b570","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"5f495090-13ce-4dc3-9092-78e1deee5151","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6cb3c66d-6a22-4d02-b875-48e58efd12ab","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"627861dc-60ae-436e-bb52-5672d5f403d2","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7fdd69bb-f221-47e8-b9d9-3e538b0716ef","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6a23c0c4-0497-4493-b418-122a91707201","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"019fa58b-bc81-4c49-bdc0-bad1b40d0fb6","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"935c5930-640a-451a-8e15-6d20b0795848","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"65baf04a-9e6c-4d6d-9580-3daa726bcad3","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"fc7ee433-e9fc-44a0-8c9a-1b10be07be5d","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0d91df5a-5026-4969-8e1a-a6422a420678","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"58642540-6290-469e-bd91-c89a54182390","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"dff3da5f-a793-4d24-8c60-b675d44d6797","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b30c10cb-5650-43b2-962d-1169c0be5d21","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"efa1d5d0-c831-454b-8f70-b2afef4db023","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"135aac38-813c-4fa5-b7a4-07a9dca5b311","IsCreationKey":false,"Key":9.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cdc113f7-a8b1-48b5-9804-12d079825d3c","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6a7c0295-6dc4-4583-a2ad-49b5c571e095","IsCreationKey":false,"Key":10.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f1868c66-5049-4195-bb58-f5c567779523","path":"sprites/spr_KSW_Player_Susie_Hat_Vivian_Success/spr_KSW_Player_Susie_Hat_Vivian_Success.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"908f5463-bb25-48dd-b251-fb0d05f3b25d","IsCreationKey":false,"Key":11.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

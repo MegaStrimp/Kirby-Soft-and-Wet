@@ -13,14 +13,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"dc9e6368-363b-403b-ad43-14d4ec676328","name":"dc9e6368-363b-403b-ad43-14d4ec676328","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"8a77f670-9b4a-44cd-a00a-719aa70c4a10","name":"8a77f670-9b4a-44cd-a00a-719aa70c4a10","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":63,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"f7edad4b-f820-4016-82a2-bd478a323694","blendMode":0,"displayName":"default","isLocked":false,"name":"f7edad4b-f820-4016-82a2-bd478a323694","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"b59a6233-74a7-4734-a65e-ed81f0cd5193","blendMode":0,"displayName":"default","isLocked":false,"name":"b59a6233-74a7-4734-a65e-ed81f0cd5193","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Susie_Hat_Samus_Down",
   "nineSlice":null,
@@ -70,8 +70,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"dc9e6368-363b-403b-ad43-14d4ec676328","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Down/spr_KSW_Player_Susie_Hat_Samus_Down.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"307c67b1-8b30-4e45-b5c5-5aca7ea8b0e1","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8a77f670-9b4a-44cd-a00a-719aa70c4a10","path":"sprites/spr_KSW_Player_Susie_Hat_Samus_Down/spr_KSW_Player_Susie_Hat_Samus_Down.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"085550cc-a05f-4048-9b05-c4daa2e4da91","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

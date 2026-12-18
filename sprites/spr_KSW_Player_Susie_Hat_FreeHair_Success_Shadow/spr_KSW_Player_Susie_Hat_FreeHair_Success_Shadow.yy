@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow",
   "bboxMode":0,
-  "bbox_bottom":47,
-  "bbox_left":11,
-  "bbox_right":38,
-  "bbox_top":25,
+  "bbox_bottom":56,
+  "bbox_left":9,
+  "bbox_right":37,
+  "bbox_top":21,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,14 +17,25 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"7af13aa8-550a-4abd-ad5b-55268d082526","name":"7af13aa8-550a-4abd-ad5b-55268d082526","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"d5ba0c61-0758-40db-b70f-fe41b4730ef0","name":"d5ba0c61-0758-40db-b70f-fe41b4730ef0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"361661e6-f57d-488c-baa5-c464ed55c97b","name":"361661e6-f57d-488c-baa5-c464ed55c97b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"77de76af-7b6d-455f-a585-f8fc656fb349","name":"77de76af-7b6d-455f-a585-f8fc656fb349","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"2995bdd2-1fca-4075-98aa-025764e45a65","name":"2995bdd2-1fca-4075-98aa-025764e45a65","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"2b3a8576-2c42-4792-a8ea-aa0cc0b6abda","name":"2b3a8576-2c42-4792-a8ea-aa0cc0b6abda","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"4f1e633c-f426-4dab-8eac-b15b196eef16","name":"4f1e633c-f426-4dab-8eac-b15b196eef16","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"267ede5c-3959-41ea-911d-7fec3c178cc3","name":"267ede5c-3959-41ea-911d-7fec3c178cc3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"55932316-8624-4df0-a1e7-d4f869b622d5","name":"55932316-8624-4df0-a1e7-d4f869b622d5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"8fbd2c57-5cd1-4ac2-8225-07646abb8c6c","name":"8fbd2c57-5cd1-4ac2-8225-07646abb8c6c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"be550570-1b67-43ce-b893-4da51b81d98a","name":"be550570-1b67-43ce-b893-4da51b81d98a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"96e40493-4df2-4d8a-873a-46b72a9a6b48","name":"96e40493-4df2-4d8a-873a-46b72a9a6b48","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"d0b94fe4-0cd8-4bcf-80a9-4846e31ea0a1","name":"d0b94fe4-0cd8-4bcf-80a9-4846e31ea0a1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":63,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"8a86f928-12aa-4f61-9eb3-02cd241ebc88","blendMode":0,"displayName":"default","isLocked":false,"name":"8a86f928-12aa-4f61-9eb3-02cd241ebc88","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"4cc05bc8-4c1a-485c-a08d-9485fa205a13","blendMode":0,"displayName":"default","isLocked":false,"name":"4cc05bc8-4c1a-485c-a08d-9485fa205a13","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow",
   "nineSlice":null,
@@ -54,7 +65,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":12.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -74,8 +85,41 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7af13aa8-550a-4abd-ad5b-55268d082526","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"162cd016-05b1-4dcb-b041-6fff1a589b7f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d5ba0c61-0758-40db-b70f-fe41b4730ef0","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"1be72ba2-4f8b-4152-b3d7-16889d7af552","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"361661e6-f57d-488c-baa5-c464ed55c97b","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"c8075e3f-d0c2-45bb-8b41-cb51d40ecacb","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"77de76af-7b6d-455f-a585-f8fc656fb349","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"4fd7b6b3-1fe1-45f5-b25d-23be3b60d5f0","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2995bdd2-1fca-4075-98aa-025764e45a65","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"150200c5-cf24-4c28-a373-8f653d08af11","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2b3a8576-2c42-4792-a8ea-aa0cc0b6abda","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"31c489a1-d71d-4762-acfd-7a65c48ed1af","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4f1e633c-f426-4dab-8eac-b15b196eef16","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"22f7db79-a763-4003-8f7f-cff3f24291bc","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"267ede5c-3959-41ea-911d-7fec3c178cc3","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"f126ce5c-695a-4384-856b-4586954c283d","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"55932316-8624-4df0-a1e7-d4f869b622d5","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"1f02df3b-3727-4d87-86d7-8ffc2788cbd5","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8fbd2c57-5cd1-4ac2-8225-07646abb8c6c","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"477994d9-4b0e-42bc-b172-0be114a93e2c","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"be550570-1b67-43ce-b893-4da51b81d98a","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"85e6bc94-c64d-41ac-a91d-83c26d6fea92","IsCreationKey":false,"Key":9.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"96e40493-4df2-4d8a-873a-46b72a9a6b48","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"c2018758-58cb-4e75-8cc2-a46d88115ecf","IsCreationKey":false,"Key":10.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d0b94fe4-0cd8-4bcf-80a9-4846e31ea0a1","path":"sprites/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow/spr_KSW_Player_Susie_Hat_FreeHair_Success_Shadow.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"cc73c53d-84aa-4caf-9160-750af945c000","IsCreationKey":false,"Key":11.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
