@@ -167,8 +167,17 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("lifeblood","Lifeblood Lure",spr_KSW_Bobber_Lifeblood,spr_KSW_Bobber_Lifeblood_Pal,mage,75,,0,-3);
 	scr_KSW_AddBobber("day","Day",spr_KSW_Bobber_Day,spr_KSW_Bobber_Day_Pal,borange,75,,0,0);
 	scr_KSW_AddBobber("afternoon","Afternoon",spr_KSW_Bobber_Afternoon,spr_KSW_Bobber_Afternoon_Pal,candy,75,,0,0);
-	scr_KSW_AddBobber("night","Night",spr_KSW_Bobber_Night,spr_KSW_Bobber_Night_Pal,mage,75,,0,0);
+	scr_KSW_AddBobber("night","Night",spr_KSW_Bobber_Night,spr_KSW_Bobber_Night_Pal,mage,75,,-1,1);
 	scr_KSW_AddBobber("tvtime","TV Time",spr_KSW_Bobber_TVTime,spr_KSW_Bobber_TVTime_Pal,mage,75,snd_KSW_Bobber_TVTime,0,0);
+	scr_KSW_AddBobber("kingSlime","King Slime",spr_KSW_Bobber_King_Slime,spr_KSW_Bobber_King_Slime_Pal,mage,75,,0,-1);
+	scr_KSW_AddBobber("eyeOfCthulhu","Eye of Cthulhu",spr_KSW_Bobber_Eye_Of_Cthulhu,spr_KSW_Bobber_Eye_Of_Cthulhu_Pal,candy,75,snd_KSW_Bobber_EyeOfCthluhu,0,-3);
+	scr_KSW_AddBobber("eaterOfWorlds","Eater of Worlds",spr_KSW_Bobber_Eater_Of_Worlds,spr_KSW_Bobber_Eater_Of_Worlds_Pal,legion,75,,0,-3);
+	scr_KSW_AddBobber("brainOfCthulhu","Brain of Cthulhu",spr_KSW_Bobber_Brain_Of_Cthulhu,spr_KSW_Bobber_Brain_Of_Cthulhu_Pal,candy,75,,0,-3);
+	scr_KSW_AddBobber("queenBee","Queen Bee",spr_KSW_Bobber_Queen_Bee,spr_KSW_Bobber_Queen_Bee_Pal,glimmer,75,snd_KSW_Bobber_QueenBee,1,-3);
+	scr_KSW_AddBobber("deerclops","Deerclops",spr_KSW_Bobber_Deerclops,spr_KSW_Bobber_Deerclops_Pal,legion,75,snd_KSW_Bobber_Deerclops,0,-3);
+	scr_KSW_AddBobber("skeletron","Skeletron",spr_KSW_Bobber_Skeletron,spr_KSW_Bobber_Skeletron_Pal,legion,75,snd_KSW_Bobber_EyeOfCthluhu,0,0);
+	scr_KSW_AddBobber("wallOfFlesh","Wall of Flesh",spr_KSW_Bobber_WallOfFlesh,spr_KSW_Bobber_WallOfFlesh_Pal,candy,75,snd_KSW_Bobber_WallOfFlesh,0,0);
+	scr_KSW_AddBobber("queenSlime","Queen Slime",spr_KSW_Bobber_QueenSlime,spr_KSW_Bobber_QueenSlime_Pal,glimmer,75,,0,0);
 	
 	scr_KSW_AddBobber("star","Star",spr_KSW_Bobber_Star,spr_KSW_Bobber_Star_Pal,glimmer,0,snd_KSW_Bobber_Star,0,-4);
 	scr_KSW_AddBobber("darkMind","Dark Mind",spr_KSW_Bobber_DarkMind,spr_KSW_Bobber_DarkMind_Pal,borange,0,,0,-7);
@@ -188,14 +197,14 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("classicKirby","Classic Kirby",spr_KSW_Bobber_Classic_Kirby,spr_KSW_Bobber_Classic_Kirby_Pal,candy,0,,0,-5);
 	scr_KSW_AddBobber("gooey","Gooey",spr_KSW_Bobber_Gooey,spr_KSW_Bobber_Gooey_Pal,mage,0,,0,0);
 	scr_KSW_AddBobber("elfilin","Elfilin",spr_KSW_Bobber_Elfilin,spr_KSW_Bobber_Elfilin_Pal,mage,0,,1,2);
-	scr_KSW_AddBobber("marx","Marx",spr_KSW_Bobber_Marx,spr_KSW_Bobber_Marx_Pal,flux,0,,0,0);
+	scr_KSW_AddBobber("marx","Marx",spr_KSW_Bobber_Marx,spr_KSW_Bobber_Marx_Pal,flux,0,snd_KSW_Bobber_Marx,0,0);
 	scr_KSW_AddBobber("waddleDee","Waddle Dee",spr_KSW_Bobber_Waddle_Dee,spr_KSW_Bobber_Waddle_Dee_Pal,borange,0,,0,-5);
 	scr_KSW_AddBobber("susie","Susie",spr_KSW_Bobber_Susie,spr_KSW_Bobber_Susie_Pal,candy,0,,0,-3);
 	scr_KSW_AddBobber("ybrik","Ybrik",spr_KSW_Bobber_Ybrik,spr_KSW_Bobber_Ybrik_Pal,borange,0,,0,-5);
 	scr_KSW_AddBobber("chip","Chip",spr_KSW_Bobber_Chip,spr_KSW_Bobber_Chip_Pal,glimmer,0,,-1,-2);
 	scr_KSW_AddBobber("kracko","Kracko",spr_KSW_Bobber_Kracko,spr_KSW_Bobber_Kracko_Pal,mage,0,,0,-3);
 	scr_KSW_AddBobber("nz","N-Z",spr_KSW_Bobber_NZ,spr_KSW_Bobber_NZ_Pal,legion,0,,0,-3);
-	scr_KSW_AddBobber("gordo","Gordo",spr_KSW_Bobber_Gordo,spr_KSW_Bobber_Gordo_Pal,borange,0,,0,0);
+	scr_KSW_AddBobber("gordo","Gordo",spr_KSW_Bobber_Gordo,spr_KSW_Bobber_Gordo_Pal,borange,0,,0,-4);
 	scr_KSW_AddBobber("starman","Starman",spr_KSW_Bobber_Starman,spr_KSW_Bobber_Starman_Pal,glimmer,0,,1,0);
 	scr_KSW_AddBobber("chilly","Chilly",spr_KSW_Bobber_Chilly,spr_KSW_Bobber_Chilly_Pal,mage,0,,0,1);
 	scr_KSW_AddBobber("maskedDedede","Masked Dedede",spr_KSW_Bobber_Masked_Dedede,spr_KSW_Bobber_Masked_Dedede_Pal,borange,0,,0,-9);

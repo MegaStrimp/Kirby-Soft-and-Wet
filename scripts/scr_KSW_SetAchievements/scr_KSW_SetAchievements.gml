@@ -75,7 +75,7 @@ function scr_KSW_SetAchievements()
 	{
 		return (global.KSW_CaughtTotalFishCount_Day >= 1000);
 	};
-	scr_KSW_AddAchievement("catchDay1000","True Beach Boy","Catch 500 Fish at Daytime",spr_KSW_Achievement_Icon_TrueBeachBoy,achievementUnlockMethod,global.KSW_BobberIDs[? "darkMind"]);
+	scr_KSW_AddAchievement("catchDay1000","True Beach Boy","Catch 1000 Fish at Daytime",spr_KSW_Achievement_Icon_TrueBeachBoy,achievementUnlockMethod,global.KSW_BobberIDs[? "darkMind"]);
 	#endregion
 	#endregion
 	
@@ -93,7 +93,7 @@ function scr_KSW_SetAchievements()
 	{
 		return (global.KSW_CaughtTotalFishCount_Afternoon >= 1000);
 	};
-	scr_KSW_AddAchievement("catchAfternoon1000","True Romantic","Catch 500 Fish at Afternoon",spr_KSW_Achievement_Icon_TrueRomantic,achievementUnlockMethod,global.KSW_BobberIDs[? "starDream"]);
+	scr_KSW_AddAchievement("catchAfternoon1000","True Romantic","Catch 1000 Fish at Afternoon",spr_KSW_Achievement_Icon_TrueRomantic,achievementUnlockMethod,global.KSW_BobberIDs[? "starDream"]);
 	#endregion
 	#endregion
 	
@@ -111,7 +111,7 @@ function scr_KSW_SetAchievements()
 	{
 		return (global.KSW_CaughtTotalFishCount_Night >= 1000);
 	};
-	scr_KSW_AddAchievement("catchNight1000","True Moonlight","Catch 500 Fish at Midnight",spr_KSW_Achievement_Icon_TrueMoonlight,achievementUnlockMethod,global.KSW_BobberIDs[? "nightmareOrb"]);
+	scr_KSW_AddAchievement("catchNight1000","True Moonlight","Catch 1000 Fish at Midnight",spr_KSW_Achievement_Icon_TrueMoonlight,achievementUnlockMethod,global.KSW_BobberIDs[? "nightmareOrb"]);
 	#endregion
 	#endregion
 	
