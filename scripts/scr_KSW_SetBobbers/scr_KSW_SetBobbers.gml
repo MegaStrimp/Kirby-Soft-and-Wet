@@ -175,9 +175,9 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("brainOfCthulhu","Brain of Cthulhu",spr_KSW_Bobber_Brain_Of_Cthulhu,spr_KSW_Bobber_Brain_Of_Cthulhu_Pal,candy,75,,0,-3);
 	scr_KSW_AddBobber("queenBee","Queen Bee",spr_KSW_Bobber_Queen_Bee,spr_KSW_Bobber_Queen_Bee_Pal,glimmer,75,snd_KSW_Bobber_QueenBee,1,-3);
 	scr_KSW_AddBobber("deerclops","Deerclops",spr_KSW_Bobber_Deerclops,spr_KSW_Bobber_Deerclops_Pal,legion,75,snd_KSW_Bobber_Deerclops,0,-3);
-	scr_KSW_AddBobber("skeletron","Skeletron",spr_KSW_Bobber_Skeletron,spr_KSW_Bobber_Skeletron_Pal,legion,75,snd_KSW_Bobber_EyeOfCthluhu,0,0);
-	scr_KSW_AddBobber("wallOfFlesh","Wall of Flesh",spr_KSW_Bobber_WallOfFlesh,spr_KSW_Bobber_WallOfFlesh_Pal,candy,75,snd_KSW_Bobber_WallOfFlesh,0,0);
-	scr_KSW_AddBobber("queenSlime","Queen Slime",spr_KSW_Bobber_QueenSlime,spr_KSW_Bobber_QueenSlime_Pal,glimmer,75,,0,0);
+	scr_KSW_AddBobber("skeletron","Skeletron",spr_KSW_Bobber_Skeletron,spr_KSW_Bobber_Skeletron_Pal,legion,75,snd_KSW_Bobber_EyeOfCthluhu,0,-4);
+	scr_KSW_AddBobber("wallOfFlesh","Wall of Flesh",spr_KSW_Bobber_WallOfFlesh,spr_KSW_Bobber_WallOfFlesh_Pal,candy,75,snd_KSW_Bobber_WallOfFlesh,1,-3);
+	scr_KSW_AddBobber("queenSlime","Queen Slime",spr_KSW_Bobber_QueenSlime,spr_KSW_Bobber_QueenSlime_Pal,glimmer,75,,0,-2);
 	
 	scr_KSW_AddBobber("star","Star",spr_KSW_Bobber_Star,spr_KSW_Bobber_Star_Pal,glimmer,0,snd_KSW_Bobber_Star,0,-4);
 	scr_KSW_AddBobber("darkMind","Dark Mind",spr_KSW_Bobber_DarkMind,spr_KSW_Bobber_DarkMind_Pal,borange,0,,0,-7);
