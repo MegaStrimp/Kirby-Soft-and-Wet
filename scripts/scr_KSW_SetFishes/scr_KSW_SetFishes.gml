@@ -3815,5 +3815,6 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Millenium",spr_KSW_Fish_Millenium,spr_KSW_Fish_Millenium_Pal,series_frlgips,legion,2,hallowReen,KSW_Phases.none,40006,-36,-14,,snd_KSW_Fish_Millenium);
 	scr_KSW_AddFish("Ruin",spr_KSW_Fish_Ruin,spr_KSW_Fish_Ruin_Pal,series_frlgips,legion,3,hallowReen,KSW_Phases.night,60010,-36,-14,,snd_KSW_Fish_Ruin);
 	scr_KSW_AddFish("Nightmare (FRLG.IPS)",spr_KSW_Fish_Nightmarefrlgips,spr_KSW_Fish_Nightmarefrlgips_Pal,series_frlgips,flux,3,hallowReen,KSW_Phases.night,66666,-27,-22,,snd_KSW_Fish_Nightmare);
+	scr_KSW_AddFish("Dancing Santa",spr_KSW_Fish_Dancing_Santa,spr_KSW_Fish_Dancing_Santa_Pal,series_Deltarune,candy,1,creamCrevasse,KSW_Phases.day,5000,-13,-14,,snd_KSW_Fish_Dancing_Santa);
 	#endregion
 	}#endregion
