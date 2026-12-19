@@ -201,11 +201,11 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("mourningWood","Mourning Wood",spr_KSW_Bobber_MourningWood,spr_KSW_Bobber_MourningWood_Pal,borange,75,snd_KSW_Bobber_MourningWood,0,0);
 	scr_KSW_AddBobber("pumpking","Pumpking",spr_KSW_Bobber_Pumpking,spr_KSW_Bobber_Pumpking_Pal,borange,75,,0,0);
 	scr_KSW_AddBobber("everscream","Everscream",spr_KSW_Bobber_Everscream,spr_KSW_Bobber_Everscream_Pal,mint,75,,0,-1);
-	scr_KSW_AddBobber("santank","Santa-NK1",spr_KSW_Bobber_Santank,spr_KSW_Bobber_Santank_Pal,candy,75,,0,0);
-	scr_KSW_AddBobber("iceQueen","Ice Queen",spr_KSW_Bobber_IceQueen,spr_KSW_Bobber_IceQueen_Pal,mage,75,,0,0);
+	scr_KSW_AddBobber("santank","Santa-NK1",spr_KSW_Bobber_Santank,spr_KSW_Bobber_Santank_Pal,candy,75,,1,0);
+	scr_KSW_AddBobber("iceQueen","Ice Queen",spr_KSW_Bobber_IceQueen,spr_KSW_Bobber_IceQueen_Pal,mage,75,,0,-1);
 	scr_KSW_AddBobber("lepus","Lepus",spr_KSW_Bobber_Lepus,spr_KSW_Bobber_Lepus_Pal,glimmer,75,,0,0);
-	scr_KSW_AddBobber("turkor","Turkor the Ungrateful",spr_KSW_Bobber_Turkor,spr_KSW_Bobber_Turkor_Pal,candy,75,,0,0);
-	scr_KSW_AddBobber("ocram","Ocram",spr_KSW_Bobber_Ocram,spr_KSW_Bobber_Ocram_Pal,legion,75,snd_KSW_Bobber_EyeOfCthluhu,0,0);
+	scr_KSW_AddBobber("turkor","Turkor the Ungrateful",spr_KSW_Bobber_Turkor,spr_KSW_Bobber_Turkor_Pal,candy,75,,0,-3);
+	scr_KSW_AddBobber("ocram","Ocram",spr_KSW_Bobber_Ocram,spr_KSW_Bobber_Ocram_Pal,legion,75,snd_KSW_Bobber_EyeOfCthluhu,0,-3);
 	
 	scr_KSW_AddBobber("star","Star",spr_KSW_Bobber_Star,spr_KSW_Bobber_Star_Pal,glimmer,0,snd_KSW_Bobber_Star,0,-4);
 	scr_KSW_AddBobber("darkMind","Dark Mind",spr_KSW_Bobber_DarkMind,spr_KSW_Bobber_DarkMind_Pal,borange,0,,0,-7);
