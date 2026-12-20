@@ -194,5 +194,6 @@ function scr_KSW_SetSeries()
 	scr_KSW_AddSeries("danganronpa","Danganronpa");
 	scr_KSW_AddSeries("frickbears","Frickbear's 3");
 	scr_KSW_AddSeries("needyStreamerOverload","Needy Streamer Overload");
+	scr_KSW_AddSeries("frlgips","FRLG.IPS");
 	#endregion
 }

@@ -197,6 +197,7 @@ function scr_KSW_SetFishes()
 	var series_Danganronpa = global.KSW_SeriesIDs[? "danganronpa"];
 	var series_Frickbears = global.KSW_SeriesIDs[? "frickbears"];
 	var series_needyStreamerOverload = global.KSW_SeriesIDs[? "needyStreamerOverload"];
+	var series_frlgips = global.KSW_SeriesIDs[? "frlgips"];
 	#endregion
 	
 	#region Stages
@@ -3809,5 +3810,11 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Seeking The Pearl",spr_KSW_Fish_SeekingThePearl,spr_KSW_Fish_SeekingThePearl_Pal,series_Umamusume,glimmer,2,creamCrevasse,KSW_Phases.night,1680);
 	scr_KSW_AddFish("Winter Melon",spr_KSW_Fish_WinterMelon,spr_KSW_Fish_WinterMelon_Pal,series_PlantsVsZombies,mage,2,creamCrevasse,KSW_Phases.afternoon,2000);
 	scr_KSW_AddFish("KAngel",spr_KSW_Fish_KAngel,spr_KSW_Fish_KAngel_Pal,series_needyStreamerOverload,glimmer,3,androidPort,KSW_Phases.none,9999);
+	scr_KSW_AddFish("There's a New Rock in the Water",spr_KSW_Fish_NewRock,spr_KSW_Fish_NewRock_Pal,series_frlgips,borange,1,grassBeach,KSW_Phases.none,666,-9,-6);
+	scr_KSW_AddFish("Rainer",spr_KSW_Fish_Rainer,spr_KSW_Fish_Rainer_Pal,series_frlgips,legion,1,hallowReen,KSW_Phases.none,40006,-36,-14,,snd_KSW_Fish_Rainer);
+	scr_KSW_AddFish("Millenium",spr_KSW_Fish_Millenium,spr_KSW_Fish_Millenium_Pal,series_frlgips,legion,2,hallowReen,KSW_Phases.none,40006,-36,-14,,snd_KSW_Fish_Millenium);
+	scr_KSW_AddFish("Ruin",spr_KSW_Fish_Ruin,spr_KSW_Fish_Ruin_Pal,series_frlgips,legion,3,hallowReen,KSW_Phases.night,60010,-36,-14,,snd_KSW_Fish_Ruin);
+	scr_KSW_AddFish("Nightmare (FRLG.IPS)",spr_KSW_Fish_Nightmarefrlgips,spr_KSW_Fish_Nightmarefrlgips_Pal,series_frlgips,flux,3,hallowReen,KSW_Phases.night,66666,-27,-22,,snd_KSW_Fish_Nightmare);
+	scr_KSW_AddFish("Dancing Santa",spr_KSW_Fish_Dancing_Santa,spr_KSW_Fish_Dancing_Santa_Pal,series_Deltarune,candy,1,creamCrevasse,KSW_Phases.day,5000,-13,-14,,snd_KSW_Fish_Dancing_Santa);
 	#endregion
 	}#endregion
