@@ -263,6 +263,14 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("abominationn","Abominationn",spr_KSW_Bobber_Abominationn,spr_KSW_Bobber_Abominationn_Pal,borange,75,,0,0);
 	scr_KSW_AddBobber("mutant","Mutant",spr_KSW_Bobber_Mutant,spr_KSW_Bobber_Mutant_Pal,candy,75,,0,0);
 	scr_KSW_AddBobber("dreamEater","Dream Eater",spr_KSW_Bobber_DreamEater,spr_KSW_Bobber_DreamEater_Pal,flux,75,,0,0);
+	scr_KSW_AddBobber("escargoon","Escargoon",spr_KSW_Bobber_Escargoon,spr_KSW_Bobber_Escargoon_Pal,flux,75,,1,-5);
+	scr_KSW_AddBobber("lum","Lum",spr_KSW_Bobber_Lum,spr_KSW_Bobber_Lum_Pal,glimmer,75,,2,-4);
+	scr_KSW_AddBobber("luma","Luma",spr_KSW_Bobber_Luma,spr_KSW_Bobber_Luma_Pal,glimmer,75,,0,-6);
+	scr_KSW_AddBobber("mistletoe","Mistletoe",spr_KSW_Bobber_Mistletoe,spr_KSW_Bobber_Mistletoe_Pal,mint,75,,0,-5);
+	scr_KSW_AddBobber("nago","Nago",spr_KSW_Bobber_Nago,spr_KSW_Bobber_Nago_Pal,borange,75,,0,-5);
+	scr_KSW_AddBobber("sunstone","Sunstone",spr_KSW_Bobber_Sunstone,spr_KSW_Bobber_Sunstone_Pal,glimmer,75,,1,-7);
+	scr_KSW_AddBobber("token","Token",spr_KSW_Bobber_Token,spr_KSW_Bobber_Token_Pal,candy,75,,1,-3);
+	scr_KSW_AddBobber("veryHungryCaterpillar","VeryHungryCaterpillar",spr_KSW_Bobber_VeryHungryCaterpillar,spr_KSW_Bobber_VeryHungryCaterpillar_Pal,mint,75,,0,-1);
 	
 	scr_KSW_AddBobber("star","Star",spr_KSW_Bobber_Star,spr_KSW_Bobber_Star_Pal,glimmer,0,snd_KSW_Bobber_Star,0,-4);
 	scr_KSW_AddBobber("darkMind","Dark Mind",spr_KSW_Bobber_DarkMind,spr_KSW_Bobber_DarkMind_Pal,borange,0,,0,-7);
@@ -282,7 +290,7 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("classicKirby","Classic Kirby",spr_KSW_Bobber_Classic_Kirby,spr_KSW_Bobber_Classic_Kirby_Pal,candy,0,,0,-5);
 	scr_KSW_AddBobber("gooey","Gooey",spr_KSW_Bobber_Gooey,spr_KSW_Bobber_Gooey_Pal,mage,0,,0,0);
 	scr_KSW_AddBobber("elfilin","Elfilin",spr_KSW_Bobber_Elfilin,spr_KSW_Bobber_Elfilin_Pal,mage,0,,1,2);
-	scr_KSW_AddBobber("marx","Marx",spr_KSW_Bobber_Marx,spr_KSW_Bobber_Marx_Pal,flux,0,snd_KSW_Bobber_Marx,0,0);
+	scr_KSW_AddBobber("marx","Marx",spr_KSW_Bobber_Marx,spr_KSW_Bobber_Marx_Pal,flux,0,snd_KSW_Bobber_Marx,1,-1);
 	scr_KSW_AddBobber("waddleDee","Waddle Dee",spr_KSW_Bobber_Waddle_Dee,spr_KSW_Bobber_Waddle_Dee_Pal,borange,0,,0,-5);
 	scr_KSW_AddBobber("susie","Susie",spr_KSW_Bobber_Susie,spr_KSW_Bobber_Susie_Pal,candy,0,,0,-3);
 	scr_KSW_AddBobber("ybrik","Ybrik",spr_KSW_Bobber_Ybrik,spr_KSW_Bobber_Ybrik_Pal,borange,0,,0,-5);

@@ -22,5 +22,8 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"snd_KSW_Bobber_LunaticCultist.ogg",
+  "tags":[
+    "Sound Effect",
+  ],
   "volume":0.5,
 }
