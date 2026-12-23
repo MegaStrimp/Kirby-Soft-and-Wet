@@ -35,11 +35,11 @@ function scr_KSW_Player_KingDedede_State_Normal_Step()
 			bobberYTarget = -100;
 			baitTexture = -1;
 			
-			if (image_index >= 2)
+			if (image_index >= 5)
 			{
 				scr_KSW_ThrowBobber();
-				rodX = x + 30;
-				rodY = y - 5;
+				rodX = x + 37;
+				rodY = y - 17;
 				
 				threwBobber = true;
 			}
@@ -48,58 +48,38 @@ function scr_KSW_Player_KingDedede_State_Normal_Step()
 		{
 			switch (floor(image_index))
 			{
-				case 2:
-				rodX = x + 30;
-				rodY = y - 5;
-				break;
-				
-				case 3:
-				rodX = x + 32;
-				rodY = y;
-				break;
-				
-				case 4:
-				rodX = x + 32;
-				rodY = y;
-				break;
-				
 				default:
-				rodX = x + 32;
-				rodY = y;
+				rodX = x + 37;
+				rodY = y - 17;
 				break;
 			}
 		}
 		break;
 		
 		case sprWait:
-		rodX = x + 15;
-		rodY = y - 14;
+		rodX = x + 25;
+		rodY = y - 21;
 		break;
 		
 		case sprFound:
 		switch (floor(image_index))
 		{
 			case 0:
-			rodX = x + 15;
-			rodY = y - 14;
-			break;
-			
-			case 1:
-			rodX = x + 17;
-			rodY = y - 13;
+			rodX = x + 25;
+			rodY = y - 21;
 			break;
 				
 			default:
-			rodX = x + 18;
-			rodY = y - 13;
+			rodX = x + 26;
+			rodY = y - 20;
 			break;
 		}
 		bobberShake = true;
 		break;
 		
 		case sprUp:
-		rodX = x + 11;
-		rodY = y - 23;
+		rodX = x - 31;
+		rodY = y - 58;
 		bobberShake = true;
 		break;
 		
@@ -107,26 +87,26 @@ function scr_KSW_Player_KingDedede_State_Normal_Step()
 		switch (floor(image_index))
 		{
 			case 0:
-			rodX = x + 11;
-			rodY = y - 23;
+			rodX = x - 29;
+			rodY = y - 31;
 			break;
 			
 			case 1:
-			rodX = x + 11;
-			rodY = y - 22;
+			rodX = x - 32;
+			rodY = y - 52;
 			break;
 			
 			default:
-			rodX = x + 11;
-			rodY = y - 23;
+			rodX = x - 31;
+			rodY = y - 58;
 			break;
 		}
 		bobberShake = true;
 		break;
 		
 		case sprDown:
-		rodX = x - 3;
-		rodY = y - 21;
+		rodX = x + 29;
+		rodY = y - 37;
 		bobberShake = true;
 		break;
 		
@@ -134,26 +114,26 @@ function scr_KSW_Player_KingDedede_State_Normal_Step()
 		switch (floor(image_index))
 		{
 			case 0:
-			rodX = x - 3;
-			rodY = y - 21;
+			rodX = x + 30;
+			rodY = y - 37;
 			break;
 			
 			case 1:
-			rodX = x - 3;
-			rodY = y - 20;
+			rodX = x + 31;
+			rodY = y - 34;
 			break;
 			
 			default:
-			rodX = x - 3;
-			rodY = y - 21;
+			rodX = x + 29;
+			rodY = y - 37;
 			break;
 		}
 		bobberShake = true;
 		break;
 		
 		case sprLeft:
-		rodX = x - 3;
-		rodY = y - 19;
+		rodX = x - 31;
+		rodY = y - 49;
 		bobberShake = true;
 		break;
 		
@@ -161,26 +141,26 @@ function scr_KSW_Player_KingDedede_State_Normal_Step()
 		switch (floor(image_index))
 		{
 			case 0:
-			rodX = x - 3;
-			rodY = y - 19;
+			rodX = x - 35;
+			rodY = y - 51;
 			break;
 			
 			case 1:
-			rodX = x + 2;
-			rodY = y - 17;
+			rodX = x - 33;
+			rodY = y - 51;
 			break;
 			
 			default:
-			rodX = x + 4;
-			rodY = y - 20;
+			rodX = x - 31;
+			rodY = y - 49;
 			break;
 		}
 		bobberShake = true;
 		break;
 		
 		case sprRight:
-		rodX = x + 22;
-		rodY = y - 21;
+		rodX = x + 27;
+		rodY = y - 23;
 		bobberShake = true;
 		break;
 		
@@ -188,18 +168,18 @@ function scr_KSW_Player_KingDedede_State_Normal_Step()
 		switch (floor(image_index))
 		{
 			case 0:
-			rodX = x + 22;
-			rodY = y - 21;
+			rodX = x + 31;
+			rodY = y - 23;
 			break;
 			
 			case 1:
-			rodX = x + 24;
-			rodY = y - 19;
+			rodX = x + 29;
+			rodY = y - 24;
 			break;
 			
 			default:
-			rodX = x + 24;
-			rodY = y - 19;
+			rodX = x + 27;
+			rodY = y - 23;
 			break;
 		}
 		bobberShake = true;

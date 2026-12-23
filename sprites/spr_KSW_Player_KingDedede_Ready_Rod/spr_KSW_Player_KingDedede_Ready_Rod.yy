@@ -2,10 +2,10 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_KingDedede_Ready_Rod",
   "bboxMode":0,
-  "bbox_bottom":41,
-  "bbox_left":10,
-  "bbox_right":24,
-  "bbox_top":24,
+  "bbox_bottom":74,
+  "bbox_left":84,
+  "bbox_right":105,
+  "bbox_top":37,
   "collisionKind":1,
   "collisionTolerance":0,
   "ConfigValues":{
@@ -17,19 +17,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"482f4ebc-8b20-4c67-8212-87992363fd22","name":"482f4ebc-8b20-4c67-8212-87992363fd22","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"a141ccda-2f66-43f6-a2b9-8e094bd5c997","name":"a141ccda-2f66-43f6-a2b9-8e094bd5c997","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"c42d1e89-601c-40fa-ad25-5bfe44b0535f","name":"c42d1e89-601c-40fa-ad25-5bfe44b0535f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"0abce0af-8379-4c52-9080-c94e7c7d3b6d","name":"0abce0af-8379-4c52-9080-c94e7c7d3b6d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"9cfb91c9-50d0-4c95-a345-4b3613ecec84","name":"9cfb91c9-50d0-4c95-a345-4b3613ecec84","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"b5620cf3-eeb9-4421-8b7e-c94eee488a57","name":"b5620cf3-eeb9-4421-8b7e-c94eee488a57","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0bb8d687-111b-4637-83bf-62772fdd98c0","name":"0bb8d687-111b-4637-83bf-62772fdd98c0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":56,
+  "height":81,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"a58d7772-d241-490c-9aa8-fe93d9afcf5e","blendMode":0,"displayName":"default","isLocked":false,"name":"a58d7772-d241-490c-9aa8-fe93d9afcf5e","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"37c7609c-8c62-4ebf-a3bb-a69672f78bd4","blendMode":0,"displayName":"default","isLocked":false,"name":"37c7609c-8c62-4ebf-a3bb-a69672f78bd4","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_KSW_Player_KingDedede_Ready_Rod",
   "nineSlice":null,
@@ -59,7 +54,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":6.0,
+    "length":1.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -69,7 +64,7 @@
     },
     "name":"spr_KSW_Player_KingDedede_Ready_Rod",
     "playback":1,
-    "playbackSpeed":0.0,
+    "playbackSpeed":10.0,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",
@@ -79,29 +74,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"482f4ebc-8b20-4c67-8212-87992363fd22","path":"sprites/spr_KSW_Player_KingDedede_Ready_Rod/spr_KSW_Player_KingDedede_Ready_Rod.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"d5cc1487-08bc-438c-974a-0ed751e69f69","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a141ccda-2f66-43f6-a2b9-8e094bd5c997","path":"sprites/spr_KSW_Player_KingDedede_Ready_Rod/spr_KSW_Player_KingDedede_Ready_Rod.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"b529cad1-e0e8-4422-b1cd-68b0e5e29445","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c42d1e89-601c-40fa-ad25-5bfe44b0535f","path":"sprites/spr_KSW_Player_KingDedede_Ready_Rod/spr_KSW_Player_KingDedede_Ready_Rod.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"faf061c3-2499-483f-a7ec-f06f2d68f78c","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0abce0af-8379-4c52-9080-c94e7c7d3b6d","path":"sprites/spr_KSW_Player_KingDedede_Ready_Rod/spr_KSW_Player_KingDedede_Ready_Rod.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"da4abf2b-4d02-4d18-8357-66d78dc0fa79","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9cfb91c9-50d0-4c95-a345-4b3613ecec84","path":"sprites/spr_KSW_Player_KingDedede_Ready_Rod/spr_KSW_Player_KingDedede_Ready_Rod.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"f5363fae-cf5e-460e-aa3a-4c47a12c6d98","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b5620cf3-eeb9-4421-8b7e-c94eee488a57","path":"sprites/spr_KSW_Player_KingDedede_Ready_Rod/spr_KSW_Player_KingDedede_Ready_Rod.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"bc8cf4ff-2722-49fa-9a64-c467ec62d741","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0bb8d687-111b-4637-83bf-62772fdd98c0","path":"sprites/spr_KSW_Player_KingDedede_Ready_Rod/spr_KSW_Player_KingDedede_Ready_Rod.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"76a60913-5d71-4462-aee4-4375e5326ffc","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
     "volume":1.0,
-    "xorigin":31,
-    "yorigin":48,
+    "xorigin":80,
+    "yorigin":60,
   },
   "swatchColours":null,
   "swfPrecision":0.5,
@@ -111,5 +91,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":66,
+  "width":119,
 }
