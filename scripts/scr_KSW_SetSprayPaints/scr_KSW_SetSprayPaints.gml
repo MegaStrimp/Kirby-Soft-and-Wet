@@ -653,6 +653,11 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "Green",playerID,"Green",spr_KSW_Player_KingDedede_SprayPaint_Green,mint,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Blue",playerID,"Blue",spr_KSW_Player_KingDedede_SprayPaint_Blue,mage,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Delirious",playerID,"Delirious",spr_KSW_Player_KingDedede_SprayPaint_Delirious,glimmer,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "TrophyGold",playerID,"Trophy Gold",spr_KSW_Player_KingDedede_SprayPaint_TrophyGold,glimmer,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Concert",playerID,"Concert",spr_KSW_Player_KingDedede_SprayPaint_Concert,mage,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "NecroNebula",playerID,"Necro Nebula",spr_KSW_Player_KingDedede_SprayPaint_NecroNebula,flux,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Phantom",playerID,"Phantom",spr_KSW_Player_KingDedede_SprayPaint_Phantom,mage,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "AirRidersBlue",playerID,"Air Riders Blue",spr_KSW_Player_KingDedede_SprayPaint_AirRidersBlue,mage,100);
 	#endregion
 	#endregion
 }
