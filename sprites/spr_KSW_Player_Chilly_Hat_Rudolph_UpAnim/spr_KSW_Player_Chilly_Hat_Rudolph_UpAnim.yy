@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_KSW_Player_Chilly_Hat_Rudolph_UpAnim",
   "bboxMode":0,
-  "bbox_bottom":28,
+  "bbox_bottom":27,
   "bbox_left":8,
   "bbox_right":28,
   "bbox_top":15,

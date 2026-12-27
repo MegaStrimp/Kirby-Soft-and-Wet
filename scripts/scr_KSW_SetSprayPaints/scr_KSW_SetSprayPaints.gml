@@ -632,12 +632,23 @@ function scr_KSW_SetSprayPaints()
 	var playerID = "chilly";
 	
 	scr_KSW_AddSprayPaint(playerID + "_" + "Freeze",playerID,"Freeze",spr_KSW_Player_Chilly_SprayPaint_Freeze,mage,0,true);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Cirno",playerID,"Cirno",spr_KSW_Player_Chilly_SprayPaint_Cirno,mage,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Delirious",playerID,"Delirious",spr_KSW_Player_Chilly_SprayPaint_Delirious,glimmer,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Enemy",playerID,"Enemy",spr_KSW_Player_Chilly_SprayPaint_Enemy,mage,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "HelperToHero",playerID,"Helper to Hero",spr_KSW_Player_Chilly_SprayPaint_HelperToHero,mint,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Jolli",playerID,"Jolli",spr_KSW_Player_Chilly_SprayPaint_Jolli,candy,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "MilkyWay",playerID,"Milky Way",spr_KSW_Player_Chilly_SprayPaint_MilkyWay,mint,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Orchestra",playerID,"Orchestra",spr_KSW_Player_Chilly_SprayPaint_Orchestra,candy,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "RainbowResort",playerID,"Rainbow Resort",spr_KSW_Player_Chilly_SprayPaint_RainbowResort,flux,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Sandman",playerID,"Sandman",spr_KSW_Player_Chilly_SprayPaint_Sandman,glimmer,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Sunday",playerID,"Sunday",spr_KSW_Player_Chilly_SprayPaint_Sunday,borange,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Unused",playerID,"Unused",spr_KSW_Player_Chilly_SprayPaint_Unused,borange,100);
 	#endregion
 	
 	#region King Dedede
 	var playerID = "kingDedede";
 	
-	scr_KSW_AddSprayPaint(playerID + "_" + "Royal",playerID,"Royal",spr_KSW_Player_KingDedede_SprayPaint_Royal,candy,0,true);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Royal",playerID,"Royal",spr_KSW_Player_KingDedede_SprayPaint_Royal,borange,0,true);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Yellow",playerID,"Yellow",spr_KSW_Player_KingDedede_SprayPaint_Yellow,glimmer,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Green",playerID,"Green",spr_KSW_Player_KingDedede_SprayPaint_Green,mint,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Blue",playerID,"Blue",spr_KSW_Player_KingDedede_SprayPaint_Blue,mage,100);
