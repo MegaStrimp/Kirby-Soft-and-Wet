@@ -195,5 +195,9 @@ function scr_KSW_SetSeries()
 	scr_KSW_AddSeries("frickbears","Frickbear's 3");
 	scr_KSW_AddSeries("needyStreamerOverload","Needy Streamer Overload");
 	scr_KSW_AddSeries("frlgips","FRLG.IPS");
+	scr_KSW_AddSeries("bugfables","Bug Fables");
+	scr_KSW_AddSeries("mariomysterymeat","Mario's Mystery Meat");
+	scr_KSW_AddSeries("granddad","7 Grand Dad");
+	scr_KSW_AddSeries("iwannabetheguy","I Wanna Be The Guy");
 	#endregion
 }
