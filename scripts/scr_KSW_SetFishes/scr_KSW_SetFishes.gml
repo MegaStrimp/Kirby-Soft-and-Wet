@@ -198,6 +198,10 @@ function scr_KSW_SetFishes()
 	var series_Frickbears = global.KSW_SeriesIDs[? "frickbears"];
 	var series_needyStreamerOverload = global.KSW_SeriesIDs[? "needyStreamerOverload"];
 	var series_frlgips = global.KSW_SeriesIDs[? "frlgips"];
+	var series_bugfables = global.KSW_SeriesIDs[? "bugfables"];
+	var series_mariomysterymeat = global.KSW_SeriesIDs[? "mariomysterymeat"];
+	var series_granddad = global.KSW_SeriesIDs[? "granddad"];
+	var series_iwannabetheguy = global.KSW_SeriesIDs[? "iwannabetheguy"];
 	#endregion
 	
 	#region Stages
@@ -2484,7 +2488,7 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Tattered Nautical Chart",spr_KSW_Fish_TatteredNauticalChart,spr_KSW_Fish_TatteredNauticalChart_Pal,series_mabinogi,borange,1,grassBeach,KSW_Phases.none,50,-20,-16);
 	scr_KSW_AddFish("Yellowfin Tuna",spr_KSW_Fish_YellowfinTuna,spr_KSW_Fish_YellowfinTuna_Pal,series_mabinogi,mint,1,grassBeach,KSW_Phases.none,150000,-12,-9);
 	scr_KSW_AddFish("Aquatic Mine",spr_KSW_Fish_AquaticMine,spr_KSW_Fish_AquaticMine_Pal,series_Pikmin,borange,1,grassBeach,KSW_Phases.none,300,-7,-7);
-	scr_KSW_AddFish("Blue Pikmin",spr_KSW_Fish_BluePikmin,spr_KSW_Fish_BluePikmin_Pal,series_Pikmin,legion,1,anyStage,KSW_Phases.none,100,-4,-8);
+	scr_KSW_AddFish("Blue Pikmin",spr_KSW_Fish_BluePikmin,spr_KSW_Fish_BluePikmin_Pal,series_Pikmin,legion,1,anyStage,KSW_Phases.none,100,-4,-7);
 	scr_KSW_AddFish("Chocolate Cushion",spr_KSW_Fish_ChocolateCushion,spr_KSW_Fish_ChocolateCushion_Pal,series_Pikmin,borange,1,serranoSprings,KSW_Phases.none,1000,-8,-5);
 	scr_KSW_AddFish("Colossal Fossil",spr_KSW_Fish_ColossalFossil,spr_KSW_Fish_ColossalFossil_Pal,series_Pikmin,borange,1,serranoSprings,KSW_Phases.none,2000,-8,-5);
 	scr_KSW_AddFish("Heavy-duty Magnetizer",spr_KSW_Fish_HeavyDutyMagnetizer,spr_KSW_Fish_HeavyDutyMagnetizer_Pal,series_Pikmin,candy,1,serranoSprings,KSW_Phases.none,1000,-8,-7);
@@ -3816,5 +3820,46 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Ruin",spr_KSW_Fish_Ruin,spr_KSW_Fish_Ruin_Pal,series_frlgips,legion,3,hallowReen,KSW_Phases.night,60010,-36,-14,,snd_KSW_Fish_Ruin);
 	scr_KSW_AddFish("Nightmare (FRLG.IPS)",spr_KSW_Fish_Nightmarefrlgips,spr_KSW_Fish_Nightmarefrlgips_Pal,series_frlgips,flux,3,hallowReen,KSW_Phases.night,66666,-27,-22,,snd_KSW_Fish_Nightmare);
 	scr_KSW_AddFish("Dancing Santa",spr_KSW_Fish_Dancing_Santa,spr_KSW_Fish_Dancing_Santa_Pal,series_Deltarune,candy,1,creamCrevasse,KSW_Phases.day,5000,-13,-14,,snd_KSW_Fish_Dancing_Santa);
+	scr_KSW_AddFish("Ampersand",spr_KSW_Fish_Ampersand,spr_KSW_Fish_Ampersand_Pal,series_Misc,legion,0,androidPort,KSW_Phases.none,3000,-21,-28);
+	scr_KSW_AddFish("Vi",spr_KSW_Fish_Vi,spr_KSW_Fish_Vi_Pal,series_bugfables,glimmer,2,serranoSprings,KSW_Phases.day,3000,0,0);
+	scr_KSW_AddFish("Kabbu",spr_KSW_Fish_Kabbu,spr_KSW_Fish_Kabbu_Pal,series_bugfables,mint,2,grassBeach,KSW_Phases.none,5000,0,0);
+	scr_KSW_AddFish("Leif",spr_KSW_Fish_Leif,spr_KSW_Fish_Leif_Pal,series_bugfables,mage,2,creamCrevasse,KSW_Phases.night,4000,0,0);
+	scr_KSW_AddFish("Chompy",spr_KSW_Fish_Chompy,spr_KSW_Fish_Chompy_Pal,series_bugfables,candy,1,grassBeach,KSW_Phases.day,1000,3,0);
+	scr_KSW_AddFish("Chompy's Ribbon",spr_KSW_Fish_ChompyRibbon,spr_KSW_Fish_ChompyRibbon_Pal,series_bugfables,candy,0,grassBeach,KSW_Phases.none,100,0,0);
+	scr_KSW_AddFish("Sponge",spr_KSW_Fish_Sponge,spr_KSW_Fish_Sponge_Pal,series_mariomysterymeat,borange,2,hallowReen,KSW_Phases.day,7000,0,0);
+	scr_KSW_AddFish("Toe Jammer",spr_KSW_Fish_Toe_Jammer,spr_KSW_Fish_Toe_Jammer_Pal,series_msm,mage,0,grassBeach,KSW_Phases.none,800,0,0,,snd_KSW_Fish_ToeJammer);
+	scr_KSW_AddFish("Lily Pad",spr_KSW_Fish_Lily_Pad,spr_KSW_Fish_Lily_Pad_Pal,series_PlantsVsZombies,mint,0,grassBeach,KSW_Phases.none,300,2,0);
+	scr_KSW_AddFish("Grand Dad",spr_KSW_Fish_Grand_Dad,spr_KSW_Fish_Grand_Dad_Pal,series_granddad,candy,2,androidPort,KSW_Phases.none,7777,2,0,,snd_KSW_Fish_GrandDad);
+	scr_KSW_AddFish("The Kid",spr_KSW_Fish_The_Kid,spr_KSW_Fish_The_Kid_Pal,series_iwannabetheguy,borange,1,androidPort,KSW_Phases.none,2500,2,0);
+	scr_KSW_AddFish("Captain Olimar",spr_KSW_Fish_Olimar,spr_KSW_Fish_Olimar_Pal,series_Pikmin,candy,1,grassBeach,KSW_Phases.day,3000,-12,-13); //Starry Shores
+	scr_KSW_AddFish("Louie",spr_KSW_Fish_Louie,spr_KSW_Fish_Louie_Pal,series_Pikmin,mage,2,grassBeach,KSW_Phases.night,3500,-8,-13); //Starry Shores
+	scr_KSW_AddFish("President Chacho",spr_KSW_Fish_President,spr_KSW_Fish_President_Pal,series_Pikmin,flux,3,grassBeach,KSW_Phases.afternoon,5500,-12,-13); //Starry Shores
+	scr_KSW_AddFish("Red Pikmin",spr_KSW_Fish_Red_Pikmin,spr_KSW_Fish_Red_Pikmin_Pal,series_Pikmin,candy,1,serranoSprings,KSW_Phases.none,100,-4,-8);
+	scr_KSW_AddFish("Yellow Pikmin",spr_KSW_Fish_Yellow_Pikmin,spr_KSW_Fish_Yellow_Pikmin_Pal,series_Pikmin,glimmer,1,androidPort,KSW_Phases.none,100,-4,-7);
+	scr_KSW_AddFish("Purple Pikmin",spr_KSW_Fish_Purple_Pikmin,spr_KSW_Fish_Purple_Pikmin_Pal,series_Pikmin,flux,2,creamCrevasse,KSW_Phases.none,1000,-5,-7);
+	scr_KSW_AddFish("White Pikmin",spr_KSW_Fish_White_Pikmin,spr_KSW_Fish_White_Pikmin_Pal,series_Pikmin,legion,1,cloudyPark,KSW_Phases.none,100,-4,-8); //Starry Shores
+	scr_KSW_AddFish("Ghost Pikmin",spr_KSW_Fish_Ghost_Pikmin,spr_KSW_Fish_Ghost_Pikmin_Pal,series_Pikmin,legion,1,hallowReen,KSW_Phases.none,100,-4,-10,,snd_KSW_Fish_PikminGhost);
+	scr_KSW_AddFish("Goombella",spr_KSW_Fish_Goombella,spr_KSW_Fish_Goombella_Pal,series_SuperMario,borange,1,serranoSprings,KSW_Phases.day,4000,-8,-6);
+	scr_KSW_AddFish("Koops",spr_KSW_Fish_Koops,spr_KSW_Fish_Koops_Pal,series_SuperMario,mint,1,grassBeach,KSW_Phases.day,4500,-8,-6);
+	scr_KSW_AddFish("Flurrie",spr_KSW_Fish_Flurrie,spr_KSW_Fish_Flurrie_Pal,series_SuperMario,flux,1,cloudyPark,KSW_Phases.day,1000,-8,-6);
+	scr_KSW_AddFish("Yoshi Kid",spr_KSW_Fish_Yoshi_Kid,spr_KSW_Fish_Yoshi_Kid_Pal,series_SuperMario,mint,1,serranoSprings,KSW_Phases.none,2000,-8,-6);
+	scr_KSW_AddFish("Vivian",spr_KSW_Fish_Vivian,spr_KSW_Fish_Vivian_Pal,series_SuperMario,flux,2,hallowReen,KSW_Phases.none,6000,-8,-6);
+	scr_KSW_AddFish("Bobbery",spr_KSW_Fish_Bobbery,spr_KSW_Fish_Bobbery_Pal,series_SuperMario,borange,2,serranoSprings,KSW_Phases.day,5500,-8,-6);
+	scr_KSW_AddFish("Ms. Mowz",spr_KSW_Fish_Mowz,spr_KSW_Fish_Mowz_Pal,series_SuperMario,candy,2,creamCrevasse,KSW_Phases.night,5000,-8,-6);
+	scr_KSW_AddFish("Kris",spr_KSW_Fish_Kris,spr_KSW_Fish_Kris_Pal,series_Deltarune,mage,1,hallowReen,KSW_Phases.none,8500,-14,-13);
+	scr_KSW_AddFish("Susie",spr_KSW_Fish_Susie,spr_KSW_Fish_Susie_Pal,series_Deltarune,flux,2,serranoSprings,KSW_Phases.none,9500,-38,-13);
+	scr_KSW_AddFish("Ralsei (Hatted)",spr_KSW_Fish_RalseiHatted,spr_KSW_Fish_RalseiHatted_Pal,series_Deltarune,mint,1,creamCrevasse,KSW_Phases.night,6500,-16,-16);
+	scr_KSW_AddFish("Ralsei",spr_KSW_Fish_Ralsei,spr_KSW_Fish_Ralsei_Pal,series_Deltarune,mint,1,creamCrevasse,KSW_Phases.day,6500,-16,-13);
+	scr_KSW_AddFish("Noelle",spr_KSW_Fish_Noelle,spr_KSW_Fish_Noelle_Pal,series_Deltarune,legion,2,creamCrevasse,KSW_Phases.none,7500,-13,-15);
+	scr_KSW_AddFish("Berdly",spr_KSW_Fish_Berdly,spr_KSW_Fish_Berdly_Pal,series_Deltarune,mage,2,androidPort,KSW_Phases.none,8500,-17,-15);
+	scr_KSW_AddFish("Lancer",spr_KSW_Fish_Lancer,spr_KSW_Fish_Lancer_Pal,series_Deltarune,mage,3,androidPort,KSW_Phases.none,12500,-39,-15,,snd_KSW_Fish_Lancer);
+	scr_KSW_AddFish("Seth",spr_KSW_Fish_Seth,spr_KSW_Fish_Seth_Pal,series_Deltarune,flux,2,androidPort,KSW_Phases.day,7500,-12,-12);
+	scr_KSW_AddFish("Green",spr_KSW_Fish_Green,spr_KSW_Fish_Green_Pal,series_Deltarune,mint,2,grassBeach,KSW_Phases.day,8750,-14,-18);
+	scr_KSW_AddFish("Orange (Deltarune)",spr_KSW_Fish_OrangeDeltarune,spr_KSW_Fish_OrangeDeltarune_Pal,series_Deltarune,borange,1,serranoSprings,KSW_Phases.none,3500,-14,-6);
+	scr_KSW_AddFish("Yellow",spr_KSW_Fish_Yellow,spr_KSW_Fish_Yellow_Pal,series_Deltarune,glimmer,2,serranoSprings,KSW_Phases.day,9500,-28,-25);
+	scr_KSW_AddFish("Blue",spr_KSW_Fish_Blue,spr_KSW_Fish_Blue_Pal,series_Deltarune,mage,2,creamCrevasse,KSW_Phases.night,8500,-21,-17);
+	scr_KSW_AddFish("Flowery",spr_KSW_Fish_Flowery,spr_KSW_Fish_Flowery_Pal,series_Deltarune,glimmer,3,grassBeach,KSW_Phases.day,8500,-10,-17,,snd_KSW_Fish_Flowery);
+	scr_KSW_AddFish("Pink",spr_KSW_Fish_Pink,spr_KSW_Fish_Pink_Pal,series_Deltarune,glimmer,3,androidPort,KSW_Phases.day,10500,-16,-17,,snd_KSW_Fish_Pink);
+	scr_KSW_AddFish("Pink's Ghost",spr_KSW_Fish_Pink_Ghost,spr_KSW_Fish_Pink_Ghost_Pal,series_Deltarune,flux,3,androidPort,KSW_Phases.night,9500,-16,-17,,snd_KSW_Fish_Pink);
 	#endregion
 	}#endregion
