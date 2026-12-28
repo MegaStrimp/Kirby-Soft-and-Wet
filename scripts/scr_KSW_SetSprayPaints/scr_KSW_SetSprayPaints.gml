@@ -653,6 +653,9 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "Green",playerID,"Green",spr_KSW_Player_KingDedede_SprayPaint_Green,mint,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Blue",playerID,"Blue",spr_KSW_Player_KingDedede_SprayPaint_Blue,mage,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Delirious",playerID,"Delirious",spr_KSW_Player_KingDedede_SprayPaint_Delirious,glimmer,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Shadow",playerID,"Shadow",spr_KSW_Player_KingDedede_SprayPaint_Shadow,flux,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Parallel",playerID,"Parallel",spr_KSW_Player_KingDedede_SprayPaint_Parallel,flux,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Nostalgic",playerID,"Nostalgic",spr_KSW_Player_KingDedede_SprayPaint_Nostalgic,legion,100);
 	#endregion
 	#endregion
 }
