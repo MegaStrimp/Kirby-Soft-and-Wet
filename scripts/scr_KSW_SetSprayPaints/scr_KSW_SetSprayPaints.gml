@@ -643,6 +643,7 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "Sandman",playerID,"Sandman",spr_KSW_Player_Chilly_SprayPaint_Sandman,glimmer,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Sunday",playerID,"Sunday",spr_KSW_Player_Chilly_SprayPaint_Sunday,borange,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Unused",playerID,"Unused",spr_KSW_Player_Chilly_SprayPaint_Unused,borange,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "BlackFrost",playerID,"Black Frost",spr_KSW_Player_Chilly_SprayPaint_BlackFrost,flux,100);
 	#endregion
 	
 	#region King Dedede
