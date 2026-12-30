@@ -643,6 +643,7 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "Sandman",playerID,"Sandman",spr_KSW_Player_Chilly_SprayPaint_Sandman,glimmer,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Sunday",playerID,"Sunday",spr_KSW_Player_Chilly_SprayPaint_Sunday,borange,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Unused",playerID,"Unused",spr_KSW_Player_Chilly_SprayPaint_Unused,borange,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "BlackFrost",playerID,"Black Frost",spr_KSW_Player_Chilly_SprayPaint_BlackFrost,flux,100);
 	#endregion
 	
 	#region King Dedede
@@ -658,6 +659,9 @@ function scr_KSW_SetSprayPaints()
 	scr_KSW_AddSprayPaint(playerID + "_" + "NecroNebula",playerID,"Necro Nebula",spr_KSW_Player_KingDedede_SprayPaint_NecroNebula,flux,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "Phantom",playerID,"Phantom",spr_KSW_Player_KingDedede_SprayPaint_Phantom,mage,100);
 	scr_KSW_AddSprayPaint(playerID + "_" + "AirRidersBlue",playerID,"Air Riders Blue",spr_KSW_Player_KingDedede_SprayPaint_AirRidersBlue,mage,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Shadow",playerID,"Shadow",spr_KSW_Player_KingDedede_SprayPaint_Shadow,flux,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Parallel",playerID,"Parallel",spr_KSW_Player_KingDedede_SprayPaint_Parallel,flux,100);
+	scr_KSW_AddSprayPaint(playerID + "_" + "Nostalgic",playerID,"Nostalgic",spr_KSW_Player_KingDedede_SprayPaint_Nostalgic,legion,100);
 	#endregion
 	#endregion
 }
