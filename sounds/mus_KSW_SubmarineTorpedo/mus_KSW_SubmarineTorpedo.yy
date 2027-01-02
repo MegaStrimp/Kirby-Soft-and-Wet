@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":103.723015,
+  "duration":0.0,
   "exportDir":"",
   "name":"mus_KSW_SubmarineTorpedo",
   "parent":{

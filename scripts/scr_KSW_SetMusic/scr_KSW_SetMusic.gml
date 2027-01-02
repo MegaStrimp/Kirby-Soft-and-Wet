@@ -38,6 +38,7 @@ function scr_KSW_SetMusic()
 	scr_KSW_AddMusic("junkyardIsles","Junkyard Isles","Skylanders Giants",KSW_Phases.day,mus_KSW_JunkyardIsles);
 	scr_KSW_AddMusic("ghostIsland","Ghost Island","Pac-Man World",KSW_Phases.day,mus_KSW_GhostIsland);
 	scr_KSW_AddMusic("pacVillage","Pac-Village","Pac-Man World 2",KSW_Phases.day,mus_KSW_PacVillage);
+	scr_KSW_AddMusic("fishingMorning","Fishing (Morning)","Endacopia",KSW_Phases.day,mus_KSW_FishingMorning);
 	#endregion
 	
 	#region Afternoon
@@ -80,6 +81,7 @@ function scr_KSW_SetMusic()
 	scr_KSW_AddMusic("aquariaTowers","Aquaria Towers","Spyro 2: Ripto's Rage",KSW_Phases.night,mus_KSW_AquariaTowers);
 	scr_KSW_AddMusic("eveningLake","Evening Lake","Spyro: Year of The Dragon",KSW_Phases.night,mus_KSW_EveningLake);
 	scr_KSW_AddMusic("imSomewhereElse","I'm Somewhere Else","Pronoun Palace",KSW_Phases.night,mus_KSW_ImSomewhereElse);
+	scr_KSW_AddMusic("fishingNight","Fishing (Night)","Endacopia",KSW_Phases.night,mus_KSW_FishingNight);
 	#endregion
 	
 	#region Any

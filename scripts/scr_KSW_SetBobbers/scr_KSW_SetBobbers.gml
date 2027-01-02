@@ -271,6 +271,16 @@ function scr_KSW_SetBobbers()
 	scr_KSW_AddBobber("sunstone","Sunstone",spr_KSW_Bobber_Sunstone,spr_KSW_Bobber_Sunstone_Pal,glimmer,75,,1,-7);
 	scr_KSW_AddBobber("token","Token",spr_KSW_Bobber_Token,spr_KSW_Bobber_Token_Pal,candy,75,,1,-3);
 	scr_KSW_AddBobber("veryHungryCaterpillar","VeryHungryCaterpillar",spr_KSW_Bobber_VeryHungryCaterpillar,spr_KSW_Bobber_VeryHungryCaterpillar_Pal,mint,75,,0,-1);
+	scr_KSW_AddBobber("yellowPigment","Yellow Pigment",spr_KSW_Bobber_YellowPigment,spr_KSW_Bobber_YellowPigment_Pal,glimmer,75,,0,0);
+	scr_KSW_AddBobber("bluePigment","Blue Pigment",spr_KSW_Bobber_BluePigment,spr_KSW_Bobber_BluePigment_Pal,mage,75,,0,0);
+	scr_KSW_AddBobber("redPigment","Red Pigment",spr_KSW_Bobber_RedPigment,spr_KSW_Bobber_RedPigment_Pal,candy,75,,0,0);
+	scr_KSW_AddBobber("purplePigment","Purple Pigment",spr_KSW_Bobber_PurplePigment,spr_KSW_Bobber_PurplePigment_Pal,flux,75,,0,0);
+	scr_KSW_AddBobber("quality0","Quality 0",spr_KSW_Bobber_Quality0,spr_KSW_Bobber_Quality0_Pal,legion,75,,0,0);
+	scr_KSW_AddBobber("quality1","Quality 1",spr_KSW_Bobber_Quality1,spr_KSW_Bobber_Quality1_Pal,mint,75,,0,0);
+	scr_KSW_AddBobber("quality2","Quality 2",spr_KSW_Bobber_Quality2,spr_KSW_Bobber_Quality2_Pal,mage,75,,0,0);
+	scr_KSW_AddBobber("quality3","Quality 3",spr_KSW_Bobber_Quality3,spr_KSW_Bobber_Quality3_Pal,flux,75,,0,0);
+	scr_KSW_AddBobber("quality4","Quality 4",spr_KSW_Bobber_Quality4,spr_KSW_Bobber_Quality4_Pal,glimmer,75,,0,0);
+	scr_KSW_AddBobber("theBlueBerry","The Blue Berry",spr_KSW_Bobber_TheBlueBerry,spr_KSW_Bobber_TheBlueBerry_Pal,mage,75,,0,0);
 	
 	scr_KSW_AddBobber("star","Star",spr_KSW_Bobber_Star,spr_KSW_Bobber_Star_Pal,glimmer,0,snd_KSW_Bobber_Star,0,-4);
 	scr_KSW_AddBobber("darkMind","Dark Mind",spr_KSW_Bobber_DarkMind,spr_KSW_Bobber_DarkMind_Pal,borange,0,,0,-7);
