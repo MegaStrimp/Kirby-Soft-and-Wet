@@ -3861,5 +3861,16 @@ function scr_KSW_SetFishes()
 	scr_KSW_AddFish("Flowery",spr_KSW_Fish_Flowery,spr_KSW_Fish_Flowery_Pal,series_Deltarune,glimmer,3,grassBeach,KSW_Phases.day,8500,-10,-17,,snd_KSW_Fish_Flowery);
 	scr_KSW_AddFish("Pink",spr_KSW_Fish_Pink,spr_KSW_Fish_Pink_Pal,series_Deltarune,glimmer,3,androidPort,KSW_Phases.day,10500,-16,-17,,snd_KSW_Fish_Pink);
 	scr_KSW_AddFish("Pink's Ghost",spr_KSW_Fish_Pink_Ghost,spr_KSW_Fish_Pink_Ghost_Pal,series_Deltarune,flux,3,androidPort,KSW_Phases.night,9500,-16,-17,,snd_KSW_Fish_Pink);
+	scr_KSW_AddFish("Clive",spr_KSW_Fish_Clive,spr_KSW_Fish_Clive_Pal,series_BrutalOrchestra,borange,2,anyStage,KSW_Phases.none,2500);
+	scr_KSW_AddFish("Kleiver",spr_KSW_Fish_Kleiver,spr_KSW_Fish_Kleiver_Pal,series_BrutalOrchestra,borange,2,anyStage,KSW_Phases.none,2500);
+	scr_KSW_AddFish("Cranes",spr_KSW_Fish_Cranes,spr_KSW_Fish_Cranes_Pal,series_BrutalOrchestra,mage,2,anyStage,KSW_Phases.none,2000);
+	scr_KSW_AddFish("Agon",spr_KSW_Fish_Agon,spr_KSW_Fish_Agon_Pal,series_BrutalOrchestra,mage,2,anyStage,KSW_Phases.none,2000);
+	scr_KSW_AddFish("Rags",spr_KSW_Fish_Rags,spr_KSW_Fish_Rags_Pal,series_BrutalOrchestra,legion,2,anyStage,KSW_Phases.none,2000);
+	scr_KSW_AddFish("Smokestacks",spr_KSW_Fish_Smokestacks,spr_KSW_Fish_Smokestacks_Pal,series_BrutalOrchestra,mage,2,anyStage,KSW_Phases.none,2000);
+	scr_KSW_AddFish("Leviat",spr_KSW_Fish_Leviat,spr_KSW_Fish_Leviat_Pal,series_BrutalOrchestra,candy,3,anyStage,KSW_Phases.none,5000);
+	scr_KSW_AddFish("Bimini",spr_KSW_Fish_Bimini,spr_KSW_Fish_Bimini_Pal,series_BrutalOrchestra,mage,3,anyStage,KSW_Phases.none,1500);
+	scr_KSW_AddFish("Formosus",spr_KSW_Fish_Formosus,spr_KSW_Fish_Formosus_Pal,series_BrutalOrchestra,borange,3,anyStage,KSW_Phases.none,1500);
+	scr_KSW_AddFish("Gospel",spr_KSW_Fish_Gospel,spr_KSW_Fish_Gospel_Pal,series_BrutalOrchestra,flux,3,anyStage,KSW_Phases.none,10000);
+	scr_KSW_AddFish("Mordrake",spr_KSW_Fish_Mordrake,spr_KSW_Fish_Mordrake_Pal,series_BrutalOrchestra,borange,3,anyStage,KSW_Phases.none,1000);
 	#endregion
 	}#endregion
