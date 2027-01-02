@@ -1,0 +1,29 @@
+{
+  "$GMSound":"v2",
+  "%Name":"mus_KSW_ImSomewhereElse",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":1,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":135.048,
+  "exportDir":"",
+  "name":"mus_KSW_ImSomewhereElse",
+  "parent":{
+    "name":"Night",
+    "path":"folders/Kirby ~ Soft & Wet/Music/Gameplay/Night.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mus_KSW_ImSomewhereElse.ogg",
+  "tags":[
+    "Music",
+  ],
+  "volume":1.0,
+}
